@@ -133,7 +133,7 @@ August Nitz, seminarium Marienburg i 54 dzieci. S. 82, powiatowa inspekcja szkol
 
 ### Którego roku ruszyła stacja?
 
-W październiku 1877 roku na jednej stronie pruskiego dziennika urzędowego aż trzy drogi prowadzą do Domisławia. Linia kolejowa przecinała drogę z Wyczechów w kilometrze 110,53, z Raciniewa w kilometrze 111,99, a od strony Bärenwalder Glashütte w kilometrze 114,14. Całą linię z Chojnic do Runowa uruchomiono 15 maja 1878 roku. Do ustalenia pierwszego postoju w samej wsi potrzebny jest jeszcze inny dokument. [12](https://pbc.gda.pl/Content/75184/Nr_41.pdf#page=5) [13](https://zrr.ug.edu.pl/wp-content/uploads/regiony27.pdf#page=19)
+W październiku 1877 roku na jednej stronie pruskiego dziennika urzędowego aż trzy drogi prowadzą do Domisławia. Linia kolejowa przecinała drogę z Wyczech w kilometrze 110,53, z Raciniewa w kilometrze 111,99, a od strony Bärenwalder Glashütte w kilometrze 114,14. Całą linię z Chojnic do Runowa uruchomiono 15 maja 1878 roku. Do ustalenia pierwszego postoju w samej wsi potrzebny jest jeszcze inny dokument. [12](https://pbc.gda.pl/Content/75184/Nr_41.pdf#page=5) [13](https://zrr.ug.edu.pl/wp-content/uploads/regiony27.pdf#page=19)
 
 ![Ruthenberg – Domslaw](assets/amt.jpg)
 
@@ -163,7 +163,7 @@ Gminny program podaje, że w latach 1890–1918 między Górnym a Dolnym transpo
 
 ## 1900–1945 · Wspólna stacja kilku wsi
 
-Gdzie kończyła się droga do pociągu z Łoży i Wyczechów? W obu hasłach leksykonu Meyersa podano Domslaff. Z Łoży cztery kilometry, z Wyczechów nieco mniej. [26](https://www.meyersgaz.org/place/20095045) [27](https://www.meyersgaz.org/place/10549038)
+Gdzie kończyła się droga do pociągu z Łoży i Wyczech? W obu hasłach leksykonu Meyersa podano Domslaff. Z Łoży cztery kilometry, z Wyczech nieco mniej. [26](https://www.meyersgaz.org/place/20095045) [27](https://www.meyersgaz.org/place/10549038)
 
 ![Z Łoży na kolej](assets/meyers.webp)
 
@@ -288,7 +288,7 @@ W lipcu 2002 roku gospodarze wygrali turniej sołectw. Dzieci pokonywały tor pr
 
 ### Do trzech różnych szkół
 
-30 września 2024 roku w tabeli dowozów z Domisławia odnotowano siedmioro dzieci do Krzemieniewa, troje do Wyczechów i czworo do Czarnego. Rok później przy Domisławiu jest po troje do Krzemieniewa i Wyczechów. Dane obejmują dowóz organizowany przez gminę. [52](https://bip.czarne.pl/pobierz/13669#page=14)
+30 września 2024 roku w tabeli dowozów z Domisławia odnotowano siedmioro dzieci do Krzemieniewa, troje do Wyczech i czworo do Czarnego. Rok później przy Domisławiu jest po troje do Krzemieniewa i Wyczech. Dane obejmują dowóz organizowany przez gminę. [52](https://bip.czarne.pl/pobierz/13669#page=14)
 
 ![Nazwy szkół w pierwszej kolumnie](assets/bus.jpg)
 
@@ -488,7 +488,7 @@ W rozkładzie ważnym od października 1899 roku następną stacją za Domisław
 
 ### Wyczechy (Geglenfelde)
 
-Na początku XX wieku leksykon podawał 3,8 km do kolei w Domisławiu. Po wojnie listy do Domisławia dostarczała poczta z Wyczechów. [27](https://www.meyersgaz.org/place/10549038) [46](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
+Na początku XX wieku leksykon podawał 3,8 km do kolei w Domisławiu. Po wojnie listy do Domisławia dostarczała poczta z Wyczech. [27](https://www.meyersgaz.org/place/10549038) [46](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
 
 ### Łoża (Loosen)
 
@@ -615,7 +615,7 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
    Wyd. 1912–1913, t. II, s. 95, drugie hasło Loosen. Skrót E i 4 km do kolei w Domslaff. — Odczyt ze skanu · XII 2026
 
 27. [Meyers Orts- und Verkehrs-Lexikon, Geglenfelde](https://www.meyersgaz.org/place/10549038) · DE  
-   Wyd. 1912, t. I, s. 549. Stacja Domslaff odległa o 3,8 km od Wyczechów. — Odczyt z kwerendy dla Wyczechów · XII 2026
+   Wyd. 1912, t. I, s. 549. Stacja Domslaff odległa o 3,8 km od Wyczech. — Odczyt z kwerendy dla Wyczech · XII 2026
 
 28. [Gemeindelexikon für den Freistaat Preußen, t. V, Grenzmark Posen-Westpreußen](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) · DE  
    Berlin 1930, s. 18, nr 20. Ludność 16 VI 1925 według stanu granic podanego w wydaniu z 1930 r. Liczba 122 wymaga porównania z innymi zestawieniami. — Odczyt ze skanu · XII 2026
