@@ -14,7 +14,7 @@ function show(title,html,wide=false){
 }
 one('#close').onclick=()=>modal.close();
 modal.onclick=e=>{if(e.target===modal){let r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}};
-one('#credit').onclick=()=>show('Mapa na okładce','<p>Domisław Górny na arkuszu Ruthenberg, numer 2368, skala 1∶25 000, wydanie z 1934 roku z uzupełnieniami z 1935 roku. Zbiory Leibniz-Institut für Länderkunde w Lipsku, skan z Archiwum Map WIG.</p><a href="#trakt">Przejdź do mapy z punktami →</a>');
+one('#credit').onclick=()=>show('O ilustracji','<p>Pociąg przy wiejskiej stacji to współczesna ilustracja wykonana z pomocą AI. Nawiązuje do stacji, o której opowiada kronika. Budynek, pociąg, postacie i krajobraz są wyobrażone.</p><a href="#trakt">Zobacz Domisław na dawnej mapie →</a>');
 const filters=all('[data-filter]'),sources=all('#zrodla li');
 const refsearch=one('#refsearch'),matches=one('#matches');
 let category='ALL';

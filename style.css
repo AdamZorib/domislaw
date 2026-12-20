@@ -107,13 +107,12 @@ dialog{background:var(--paper);width:min(620px,93vw);max-height:88dvh;max-width:
 .scan .detail+.detail{margin-top:5px;border-top:1px dashed #b29d7c}
 .scan .detail img{display:block;min-width:100%;object-fit:fill}
 
-.vista img{object-position:55% 61%;filter:saturate(.89) contrast(1.05)}
 .hero .intro h1{font-size:clamp(4.5rem,8.5vw,8.5rem)}
 .vista{left:30%;mask-image:linear-gradient(to right,transparent 0%,#0001 10%,#0006 23%,black 42%)}
 .near{font-size:.98rem;line-height:1.75;color:#f6dfa6}.near p{margin:1rem 0 0}.near a{text-decoration:underline;text-underline-offset:4px}
 #trakt .sheet{background:#e8d8bc}#trakt .sheet img{object-fit:contain;aspect-ratio:1810/1950}
 #trakt .routegrid{align-items:start}
 @media(min-width:736px) and (max-width:980px){.hero .intro h1{font-size:8.45vw}.hero .actions{gap:.65rem;font-size:.86rem}}
-@media(max-width:735px){.hero .intro h1{font-size:clamp(3.9rem,17vw,6.6rem)}.vista{left:0;mask-image:linear-gradient(to bottom,transparent,#000a 12%,#000 29%)}.vista img{object-position:55% 58%}.pin#pin0 span{left:-7px}.pin#pin5 span{left:auto}.brand{font-size:clamp(1.14rem,5.7vw,1.52rem)}.pin#pin4 span{left:0}.hero .actions a[href="opowiesc.html"]{white-space:normal}}
+@media(max-width:735px){.hero .intro h1{font-size:clamp(3.9rem,17vw,6.6rem)}.vista{left:0;mask-image:linear-gradient(to bottom,transparent,#000a 12%,#000 29%)}.pin#pin0 span{left:-7px}.pin#pin5 span{left:auto}.brand{font-size:clamp(1.14rem,5.7vw,1.52rem)}.pin#pin4 span{left:0}.hero .actions a[href="opowiesc.html"]{white-space:normal}}
 @media(max-width:385px){.hero .intro h1{font-size:17.2vw}.hero .actions{font-size:.82rem}.hero .actions svg{width:18px}.stat b{font-size:1.75rem}}
 @media print{.place[hidden]{display:block!important}.prose .scan .detail img{max-height:none}}

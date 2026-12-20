@@ -697,4 +697,4 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 20 grudnia 2026 r. Niezależna kronika lokalna. Teksty źródłowe w językach niemieckim i łacińskim omówiono po polsku. Daty gazet to daty publikacji. Pochodzenie reprodukcji podano pod skanami i w bibliografii. Na okładce fragment arkusza Ruthenberg ze zbiorów IfL w Lipsku.
+**O opracowaniu** · Wydanie pierwsze, 20 grudnia 2026 r. Niezależna kronika lokalna. Teksty źródłowe w językach niemieckim i łacińskim omówiono po polsku. Daty gazet to daty publikacji. Pochodzenie reprodukcji podano pod skanami i w bibliografii. Obraz otwierający stronę powstał z pomocą AI. Stacja, pociąg, postacie i krajobraz są wyobrażone.
