@@ -64,6 +64,10 @@ W 1751 roku Mikołaj Wejher wystawił w Gdańsku dokument zwalniający rodzinę 
 
 W czasach Aleksandra Unruha, ostatniego starosty hamersztyńskiego, wieś miała kuźnię, karczmę i folwark. Opis drugiej połowy stulecia mówi o pięciu robotnikach folwarcznych i osiemnastu rodzinach chłopskich. Dwanaście prowadziło gospodarstwa rolne, jedna hodowała pięćdziesiąt owiec, pięć nie miało ziemi. Tego zestawienia nie można dopasować osoba po osobie do pruskiego katastru. [1](https://czarne.pl/solectwo-domislaw.html) [7](https://www.odessa3.org/collections/land/wprussia/)
 
+### Domisławianin zostaje gdańszczaninem
+
+W 1746 roku prawo miejskie w Gdańsku otrzymał Johann Gottfried Dittmer z Domisławia. Zapisano go jako *Arbeitsmann*, czyli robotnika, nie kupca ani rzemieślnika. Dziewiętnaście lat wcześniej w tej samej grupie przyjęto Martina George’a Dittmara z sąsiedniego Sokola. Nazwiska są niemal takie same. Czy łączyło ich pokrewieństwo, wykaz nie mówi. [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft73.23588689/page/n127/mode/1up)
+
 ### Domslau pod lupą
 
 W indeksie Reubena Drefsa do pruskiego katastru z lat 1772–1773 wieś kryje się pod nazwą *Domslau*. Wyszukiwanie po słowie Domslaff może zupełnie ją ominąć. Przejrzeliśmy dwa zestawy wpisów oznaczone wspólnym numerem 18113044. [7](https://www.odessa3.org/collections/land/wprussia/)
@@ -121,11 +125,35 @@ W 1876 roku Max trafił do klasy oznaczonej rzymską piątką. Gdy w następny
 
 Pierwszy wiersz na stronie 15 jubileuszowego sprawozdania szkoły w Tczewie, 1902 r. Skrót Rittergutsbes. odnosi się do ojca ucznia. [54](https://kpbc.umk.pl/Content/217556/PDF/dirschau_programm_1902_330_002.pdf#page=15)
 
+### Sąd, który nosił nazwę wsi
+
+Domisław miał własny sąd patrymonialny, czyli sąd właściciela dóbr nad mieszkańcami. Statystyka z 1839 roku wymienia w powiecie człuchowskim 46 takich sądów, także w Sierpowie, Krzemieniewie, Łoży i Uniechowie. [103](https://archive.org/details/bub_gb_rdVDAAAAcAAJ/page/n127/mode/1up) Sędzia nie urzędował jednak na miejscu. W 1836 roku ogłoszenia podpisywano w Czarnem, w 1848 w Rummelsburgu, dzisiejszym Miastku. [98](https://archive.org/details/bub_gb_vKwDAAAAcAAJ) [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ)
+
+W lutym 1836 roku sąd wystawił na przymusową sprzedaż gospodarstwo nr 8. Trzymali je w wieczystej dzierżawie Andreas Rehbronn i jego żona Appollonia z domu Kluck. Wyceniono je na 500 talarów. Pierwszy termin, 18 marca, okazał się pomyłką w druku. W sprostowaniu przesunięto go na 18 maja. [98](https://archive.org/details/bub_gb_vKwDAAAAcAAJ)
+
+Dwanaście lat później przyszła kolej na numer pierwszy, gospodarstwo sołeckie Augusta Schmidta. Miało 242 morgi chełmińskie, czyli około 136 hektarów, i wartość 4158 talarów. Licytację wyznaczono na 21 grudnia 1848 roku w Domisławiu. Kto kupił oba gospodarstwa, na razie nie wiadomo. [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ)
+
+![Gospodarstwo sołtysie na sprzedaż](assets/schmidt48.webp)
+
+Ogłoszenie z 1848 r. W drugim wierszu Patrimonial-Gericht Domslaff in Rummelsburg. [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ)
+
 ### Dobra Dörschlagów pod młotkiem
 
 W maju 1841 roku G. Dörschlag podpisał w Domisławiu ogłoszenie o sprzedaży innego majątku, Gemel. W listopadzie 1857 roku w gdańskim hotelu zatrzymał się właściciel dóbr Holder-Egger, przy którym zapisano Domslaff. Sześć lat później ojcem syna urodzonego we wsi był C. Dörschlag. To on najpewniej jest także ojcem Maxa. Nie wiemy, jak dzielili się własnością ludzie wymienieni w 1841 i 1857 roku. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67174907/page/n7/mode/1up) [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67603561/page/n2/mode/1up) [73](https://archive.org/details/jbc.bj.uj.edu.pl.0453_NDIGCZAS041932_112228105/page/n7/mode/1up)
 
 W czerwcu 1874 roku Dörschlag zdobył na wystawie w Człuchowie pierwszą nagrodę za bydło, a jego owca okazała się najlepszą w swojej klasie. W kwietniu 1881 roku z powodu choroby szukał dzierżawcy na osiemnaście lat. Opisał 929 hektarów, nową gorzelnię parową, młyn i stado owiec rambouillet. Do objęcia gospodarstwa potrzeba było 50 000 talarów. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77297514/page/n2/mode/1up) [76](https://archive.org/details/jbc.bj.uj.edu.pl.0155_NDIGCZAS042923_110113695/page/n3/mode/1up)
+
+Owce były w Domisławiu ważne od dawna, na dobre i na złe. W kwietniu 1844 roku wybuchł wśród nich świerzb. Władze zamknęły miejscowość dla handlu owcami, wełną, skórami i paszą. W 1862 roku na pokazie w powiecie wyróżniono ogiera Dörschlaga, a we wrześniu 1876 roku C. Dörschlag ogłaszał w poznańskiej gazecie sprzedaż tryków francuskiej i niemiecko-francuskiej krwi. Kupujący mieli dojechać koleją do stacji Linde. [104](https://archive.org/details/pbc.gda.pl.Nr_019_74628/page/n1/mode/1up) [105](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS040439_107207401/page/n2/mode/1up) [106](https://archive.org/details/jbc.bj.uj.edu.pl.0592_NDIGCZAS040439_106772408/page/n2/mode/1up)
+
+![Tryki na sprzedaż](assets/tryki76.webp)
+
+„Posener Zeitung”, 17 września 1876 r. Pod ryciną nazwa Domslaff i podpis C. Dörschlag. [106](https://archive.org/details/jbc.bj.uj.edu.pl.0592_NDIGCZAS040439_106772408/page/n2/mode/1up)
+
+Poza dobrami Dörschlaga ktoś mógł tu kupić mniejszą posiadłość. W lipcu 1874 roku nowy właściciel dóbr Hammerstein, v. Carstenn, wystawił na sprzedaż sześć majątków. Najmniejszy leżał w Domisławiu i miał około 154 mórg, czyli niespełna 40 hektarów. We wsi stała zagroda z dziesięciomorgowym ogrodem, a reszta ziemi leżała w pobliżu w jednym kawałku. Glebę opisano jako ciężką, pszenną. Nazwiska nabywcy nie znamy. [92](https://archive.org/details/jbc.bj.uj.edu.pl.0190_NDIGCZAS040439_106756344/page/n4/mode/1up)
+
+![Domslaff wśród sześciu majątków](assets/carstenn.webp)
+
+Ogłoszenie z lipca 1874 r. Pozycja 4 opisuje zagrodę we wsi i ziemię w pobliżu. [92](https://archive.org/details/jbc.bj.uj.edu.pl.0190_NDIGCZAS040439_106756344/page/n4/mode/1up)
 
 30 stycznia 1884 roku majątek sprzedano na przymusowej licytacji za 385 000 marek. Nabył go Müller z Berlina, dawny konsul żyjący z kapitału. Gdy więc rok później rachmistrz spisywał 174 mieszkańców dóbr, właściciel był już inny. [77](https://archive.org/details/jbc.bj.uj.edu.pl.0062_NDIGCZAS042923_103076576/page/n1/mode/1up) [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
@@ -213,7 +241,25 @@ W lutym 1900 roku ten sam majątek ogłaszał sprzedaż świń hodowlanych. Ter
 
 Oba ogłoszenia wydał majątek Maxa Bernstena. W marcu 1893 roku spłonęły tu dwie duże stajnie, a w nich 125 cennych świń i krowa. Rok później, 7 maja 1894 roku, we wsi zaczęła działać agencja pocztowa. Listy docierały do niej wozem i posłańcem z Czarnego. Obsługiwała też Sierpowo i kilka mniejszych miejscowości. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.068.10132728/page/n2/mode/1up) [78](https://archive.org/details/pbc.gda.pl.Nr_19_75110/page/n14/mode/1up)
 
-W 1903 roku Bernsten miał 912 hektarów, gorzelnię parową, młyn, mleczarnię i cegielnię. O stosunkach między pracownikami mówi wiadomość z grudnia 1902 roku. Trzej oborowi od pewnego czasu żyli w niezgodzie z parobkami. Ich przełożony przywiózł z Czarnego dwa rewolwery. W domu broń wypaliła w ręku jednego z oborowych i zabiła drugiego. Nazwisk gazeta nie podała. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [84](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357443/page/n1/mode/1up)
+Kilka tygodni po pożarze zarząd dóbr poprosił o przesunięcie drogi biegnącej przy podwórzu majątku w stronę Heinrichswalde, dzisiejszego Uniechowa. Miała się odsunąć o około 18 metrów. Wniosek ogłosił 1 maja 1893 roku naczelnik okręgu Retzlaff z sąsiedniego Falkenwalde. Mieszkańcy mieli cztery tygodnie na sprzeciw. Powodu nie podano, nie wiemy też, czy drogę przełożono. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up)
+
+Bernsten był znanym hodowcą. W październiku 1892 roku, pół roku przed pożarem, minister rolnictwa przyznał mu za bydło nagrodę państwową, żelazny medalion z wizerunkami krów. W tym samym miesiącu założyciele nowego niemieckiego związku hodowców świń powierzyli mu, wraz z innymi, przygotowanie statutu. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_237_245993/page/n1/mode/1up) [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_242_245998/page/n2/mode/1up)
+
+W 1896 roku Bernsten zaszczepił swoje stado przeciw różycy, groźnej chorobie świń. Zastrzyki robił powiatowy weterynarz Peters z Człuchowa. W trzech turach dostało je 445 zwierząt, dziewięć z nich padło. Właściciel opisał próbę w prasie rolniczej, a pismo weterynaryjne streściło artykuł i wytknęło, że nie wszystkie padłe sztuki zbadano. Do lata 1898 roku zaszczepił inną surowicą, Lorenza, ponad dwa tysiące świń. Według sprawozdania ze zjazdu hodowców tym razem nie stracił żadnej. [110](https://archive.org/details/deutsche-tierarztliche-wochenschrift-5.1897) [111](https://archive.org/details/deutsche-tierarztliche-wochenschrift-6.1898/page/n364/mode/1up)
+
+Wiosną 1898 roku Bernsten zażądał, żeby piekarnie, cukiernie i gospody wywieszały informację, czy używają margaryny, czy czystego masła. Piekarz z Grudziądza odpowiedział mu w gazecie. Skoro tak, niech właściciel Domisławia ustawi przy polach tablice z informacją, czym je nawozi. Klienci rzeźników też chętnie by się dowiedzieli, czym karmi świnie. [93](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85529166/page/n2/mode/1up)
+
+Latem 1899 roku przedsiębiorca budowlany P. Tschierschke szukał od piętnastu do dwudziestu ludzi do obróbki kamienia brukowego. Pracowali w składzie Neuberge koło Domisławia. Rok wcześniej, we wrześniu 1898 roku, wolna była posada nauczyciela w miejscowej szkole ewangelickiej. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_182_259427/page/n10/mode/1up) [100](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376643/page/n2/mode/1up)
+
+### Rachmistrz, oszust i karbowy
+
+Wiosną 1901 roku Bernsten stracił pieniądze przez człowieka, któremu ufał bez zastrzeżeń. Dał rachmistrzowi Grohemu 1500 marek w banknotach do wysłania władzom w Kwidzynie. Grohe zaniósł list na dworzec i zniknął. Bernsten zapytał telegraficznie, czy przesyłka dotarła. Dotarła. Pod wieczór przyszła druga depesza. W kopercie były tylko skrawki papieru. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520490/page/n1/mode/1up)
+
+Latem tego samego roku sąd w Pile skazał na miesiąc więzienia Ernsta Hoffmanna, dwudziestodwuletniego pracownika biurowego. Do 15 czerwca 1901 roku miał on posadę w majątku. Potem mieszkał w pilskim hotelu, podawał się za prawnika i kandydata na oficera i nie płacił rachunków. Z innym zakończeniem odszedł ze służby dawny karbowy Panknin. W 1899 roku dostał państwową odznakę honorową. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520679/page/n1/mode/1up) [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_180_160946/page/n4/mode/1up)
+
+W 1903 roku Bernsten miał 912 hektarów, gorzelnię parową, młyn, mleczarnię parową i cegielnię. Na polach pracowało 68 koni. W oborach stało 251 sztuk bydła, z tego 183 krowy, do tego 509 owiec i 279 świń. [96](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) O stosunkach między pracownikami mówi wiadomość z grudnia 1902 roku. Trzej oborowi od pewnego czasu żyli w niezgodzie z parobkami. Ich przełożony przywiózł z Czarnego dwa rewolwery. W domu broń wypaliła w ręku jednego z oborowych i zabiła drugiego. Nazwisk gazeta nie podała. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [84](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357443/page/n1/mode/1up)
+
+W sierpniu 1906 roku Bernsten otrzymał tytuł radcy ekonomicznego, po niemiecku *Oekonomierat*. Gazeta nadal nazywała go właścicielem dóbr rycerskich w Domisławiu, choć dwa miesiące wcześniej pisano już o odsprzedaży majątku przez bank. [102](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592323/page/n1/mode/1up) [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3)
 
 Po sprzedaży dóbr Bernsten mieszkał w Berlinie. W czasie wojny zgłosił się na ochotnika do służby na zapleczu frontu. Zmarł w Lublinie 18 czerwca 1916 roku, mając 67 lat. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_154_169789/page/n6/mode/1up)
 
@@ -299,11 +345,15 @@ S. 57, nr 98. Dla mieszkańców majątku wymieniono te same parafie i urząd. [2
 
 ### 122 i 269
 
-W leksykonie wydanym w 1930 roku przy wsi jest 122 mieszkańców według spisu z 1925 roku. Michael Rademacher dla tego samego roku przytacza 387. Skąd tak duża różnica? Liczba 122 dotyczy samej gminy wiejskiej. Obszar dworski ma w leksykonie osobny wiersz dwie strony dalej, z 269 osobami. Razem daje to 391 mieszkańców, w tym 351 ewangelików i 40 katolików. To o cztery osoby więcej niż u Rademachera. Liczbę 269 znamy z opracowania, a dokładnie tyle samo osób dobra miały już w 1910 roku, więc ten wiersz warto jeszcze sprawdzić na skanie. Dalej podaje on 487 mieszkańców w 1933 i 512 w 1939 roku. [28](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [29](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+W leksykonie wydanym w 1930 roku przy wsi jest 122 mieszkańców według spisu z 1925 roku. Michael Rademacher dla tego samego roku przytacza 387. Skąd tak duża różnica? Liczba 122 dotyczy samej gminy wiejskiej. Obszar dworski ma w leksykonie osobny wiersz dwie strony dalej, z 269 osobami. Razem daje to 391 mieszkańców, w tym 351 ewangelików i 40 katolików. To o cztery osoby więcej niż u Rademachera. Dokładnie tyle samo osób dobra miały w 1910 roku, ale to nie pomyłka. Wiersz leksykonu z 1930 roku podaje dla nich także 16 domów i 53 gospodarstwa domowe. Dalej podaje on 487 mieszkańców w 1933 i 512 w 1939 roku. [28](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [29](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
 ![Wiersz 20, wydanie z 1930 roku](assets/lex.jpg)
 
 S. 18. Dwanaście zamieszkanych budynków, 19 gospodarstw domowych, 122 osoby, w tym 58 mężczyzn. [28](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
+![Dobra Domslaff w wierszu 77](assets/lexdobra.webp)
+
+S. 20. W spisie z 1925 roku 269 osób, z tego 238 ewangelików i 31 katolików. Pod tabelą dopisano dworzec jako osobne miejsce zamieszkania. [28](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 ### Czterdzieści trzy nowe gospodarstwa
 
@@ -495,13 +545,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1695** — Opis dochodów plebana i nabożeństw w kościele św. Katarzyny. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
 
+**1746** — Johann Gottfried Dittmer z Domisławia obywatelem Gdańska. [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft73.23588689/page/n127/mode/1up)
+
 **1751** — Uwolnienie rodziny Zalewskich z poddaństwa. [1](https://czarne.pl/solectwo-domislaw.html)
 
 **1772–1773** — Domslau w dwóch zestawieniach katastru. [7](https://www.odessa3.org/collections/land/wprussia/)
 
 **1787** — Dzierżawa ziemi plebańskiej. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
 
+**1836** — Sąd patrymonialny licytuje gospodarstwo Rehbronnów. [98](https://archive.org/details/bub_gb_vKwDAAAAcAAJ)
+
+**IV 1844** — Świerzb owiec. Miejscowość zamknięta dla handlu. [104](https://archive.org/details/pbc.gda.pl.Nr_019_74628/page/n1/mode/1up)
+
+**21 XII 1848** — Licytacja gospodarstwa sołeckiego Augusta Schmidta. [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ)
+
 **1868** — Wydany w Gdańsku podręcznik podaje 250 mieszkańców. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210)
+
+**VII 1874** — Posiadłość w Domisławiu wśród sześciu majątków na sprzedaż. [92](https://archive.org/details/jbc.bj.uj.edu.pl.0190_NDIGCZAS040439_106756344/page/n4/mode/1up)
 
 **1876** — Max Dörschlag z Domisławia trafia do szkoły w Tczewie. [54](https://kpbc.umk.pl/Content/217556/PDF/dirschau_programm_1902_330_002.pdf#page=15)
 
@@ -519,6 +579,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **16 III 1893** — Pożar dwóch stajni w majątku Bernstena. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.068.10132728/page/n2/mode/1up)
 
+**V 1893** — Wniosek o odsunięcie drogi od podwórza majątku. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up)
+
 **7 V 1894** — Początek agencji pocztowej. [78](https://archive.org/details/pbc.gda.pl.Nr_19_75110/page/n14/mode/1up)
 
 **2 IX 1897** — Majątek ogłasza sprzedaż zboża z wysyłką z Czarnego. [19](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_205_264719/page/n7/mode/1up)
@@ -527,6 +589,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 I 1898** — Początek ruchu podróżnych i bagażu. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528844/page/n5/mode/1up)
 
+**III 1898** — Spór Bernstena z piekarzem o margarynę. [93](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85529166/page/n2/mode/1up)
+
 **1 X 1899** — Pociągi przez Domslaff w rozkładzie jazdy. [21](https://jbc.bj.uj.edu.pl/Content/520751/NDIGCZAS023658_77463258.pdf#page=8)
 
 **6 II 1900** — Majątek ogłasza wysyłkę ze stacji Domisław. [22](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_030_260129/page/n6/mode/1up)
@@ -534,6 +598,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 II 1901** — Balon z czterema oficerami rozbija się przy majątku. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS025276_79635765/page/n2/mode/1up)
 
 **5 III 1901** — W Wilhelmsburgu ukazuje się wiadomość o wypadku balonu przy majątku. [55](https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344894_19010305.pdf#page=4)
+
+**IV 1901** — Rachmistrz majątku ucieka z 1500 markami. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520490/page/n1/mode/1up)
 
 **1903–1904** — Daty akt dotyczących zakupu dóbr w Domisławiu. [23](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=36&_Seria_delta=100&_Seria_id_serii=486248&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
@@ -621,6 +687,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Liczba | Podstawa |
 |---|---|---|
+| 1858 | 132 | Majątek i wieś, rok wydania książki. Liczba podejrzanie niska, może niepełna. [95](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
 | 1868 | 250 | Wieś i majątek, rok wydania książki. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210) |
 | 1885 | 254 | 80 w gminie i 174 w dobrach. [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1905 | 373 | 77 w gminie i 296 w dobrach. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) |
@@ -701,6 +768,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Ryszard Borko** — Kaplica i cmentarz · 1991, 2002
 
+**Andreas i Appollonia Rehbronn** — Gospodarstwo nr 8 · 1836
+
+**August Schmidt** — Gospodarstwo sołeckie · 1848
+
 **Max Dörschlag** — Wykaz uczniów szkoły w Tczewie · 1876
 
 **C. Dörschlag** — Właściciel dóbr · 1863–1884
@@ -712,6 +783,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Müller z Berlina** — Nabywca dóbr · 1884
 
 **Max Bernsten** — Właściciel dóbr · 1893, 1903
+
+**Grohe** — Rachmistrz majątku · 1901
 
 **Gustav Schreiber** — Nabywca majątku · 1906
 
@@ -902,7 +975,7 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
    Wyd. 1912, t. I, s. 549. Stacja Domslaff odległa o 3,8 km od Wyczech. — Odczyt z kwerendy dla Wyczech · XII 2026
 
 28. [Gemeindelexikon für den Freistaat Preußen, t. V, Grenzmark Posen-Westpreußen](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) · DE  
-   Berlin 1930, s. 18, nr 20. Ludność 16 VI 1925 według stanu granic podanego w wydaniu z 1930 r. Liczba 122 obejmuje tylko gminę wiejską. Obszar dworski, s. 20, nr 77, 269 osób, odczytano za opracowaniem z poz. 6. Tę samą liczbę dobra miały w 1910 r., dlatego wiersz trzeba jeszcze sprawdzić na skanie. — Odczyt ze skanu · XII 2026
+   Berlin 1930, s. 18, nr 20. Ludność 16 VI 1925 według stanu granic podanego w wydaniu z 1930 r. Liczba 122 obejmuje tylko gminę wiejską. Obszar dworski, s. 20, nr 77, 269 osób, w tym 135 mężczyzn, 16 domów, 53 gospodarstwa domowe i 936,3 ha. — Odczyt ze skanu · XII 2026
 
 29. [Michael Rademacher, Deutsche Verwaltungsgeschichte, Kreis Schlochau](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Pozycja 17, Domslaff. Liczby 387, 487 i 512. Dla 1925 r. o cztery osoby mniej niż suma gminy i dóbr w leksykonie. — Opracowanie statystyczne · XII 2026
@@ -1092,6 +1165,72 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 91. [Reichstelefonbuch, t. II, 1942, sieć Domslaff](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up) · DE  
    S. 1295, trzecia kolumna. Piętnastu abonentów własnej centrali. — Odczyt ze skanu · XII 2026
+
+92. [„Posener Zeitung”, nr 496, 19 VII 1874 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0190_NDIGCZAS040439_106756344/page/n4/mode/1up) · DE  
+   Obraz 4. Sprzedaż sześciu majątków należących do dóbr Hammerstein. Domslaff w pozycji 4. — Odczyt ze skanu · XII 2026
+
+93. [„Danziger Zeitung”, nr 23091, 22 III 1898 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85529166/page/n2/mode/1up) · DE  
+   Obraz 2. Odpowiedź piekarza z Grudziądza na wezwanie Bernstena. — Odczyt ze skanu · XII 2026
+
+94. [„Thorner Zeitung”, nr 102, 2 V 1901 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520490/page/n1/mode/1up) · DE  
+   Obraz 1. Korespondencja z Człuchowa z 27 kwietnia. Ucieczka rachmistrza majątku. — Odczyt ze skanu · XII 2026
+
+95. [Statistisch-topographisches Adreß-Handbuch von Westpreußen, 1858 r.](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) · DE  
+   S. 197. Domslaff, majątek i wieś, 132 osoby. — Odczyt ze skanu · XII 2026
+
+96. [Westpreußisches Güter-Adreßbuch, 1903 r.](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) · DE  
+   S. 140–141. Dobra Maxa Bernstena, obszar, inwentarz i zakłady. — Odczyt ze skanu · XII 2026
+
+97. [Amtsblatt, Marienwerder, nr 20, 17 V 1893 r.](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up) · DE  
+   Obraz 5, pkt 21. Wniosek zarządu dóbr Domslaff o przesunięcie drogi. — Odczyt ze skanu · XII 2026
+
+98. [Amtsblatt, Marienwerder, 1836 r., dodatek z ogłoszeniami](https://archive.org/details/bub_gb_vKwDAAAAcAAJ) · DE  
+   Ogłoszenie sądu patrymonialnego Domslaff z 6 II 1836 r. i późniejsze sprostowanie terminu. — Odczyt ze skanu · XII 2026
+
+99. [Amtsblatt, Marienwerder, 1848 r., dodatek z ogłoszeniami, s. 483](https://archive.org/details/bub_gb_i8sDAAAAcAAJ) · DE  
+   Poz. 28. Licytacja gospodarstwa sołeckiego nr 1 Augusta Schmidta. — Odczyt ze skanu · XII 2026
+
+100. [„Thorner Zeitung”, nr 221, 21 IX 1898 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376643/page/n2/mode/1up) · DE  
+   Obraz 2. Wolna posada nauczyciela ewangelickiego w Domslaff. — Odczyt ze skanu · XII 2026
+
+101. [„Der Gesellige”, nr 182, 5 VIII 1899 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_182_259427/page/n10/mode/1up) · DE  
+   Obraz 10. Praca przy obróbce kamienia w składzie Neuberge koło Domisławia. — Odczyt ze skanu · XII 2026
+
+102. [„Thorner Zeitung”, nr 184, 9 VIII 1906 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592323/page/n1/mode/1up) · DE  
+   Obraz 1, Personalien. Tytuł radcy ekonomicznego dla Maxa Bernstena. — Odczyt ze skanu · XII 2026
+
+103. [Beiträge zur Kenntniß der bestehenden Gerichtsverfassung, statystyka sądów pruskich, 1839 r.](https://archive.org/details/bub_gb_rdVDAAAAcAAJ/page/n127/mode/1up) · DE  
+   S. 125. Domslaff wśród 46 sądów patrymonialnych powiatu człuchowskiego. — Odczyt ze skanu · XII 2026
+
+104. [Amtsblatt, Marienwerder, nr 19, 8 V 1844 r.](https://archive.org/details/pbc.gda.pl.Nr_019_74628/page/n1/mode/1up) · DE  
+   Obraz 1, pkt V. Świerzb wśród owiec i zamknięcie miejscowości dla handlu. — Odczyt ze skanu · XII 2026
+
+105. [Landwirthschaftliches Wochenblatt für die Provinz Posen, nr 6, 8 XI 1862 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS040439_107207401/page/n2/mode/1up) · DE  
+   Obraz 2. Pokaz koni. Wyróżniony ogier Dörschlaga z Domslaff. — Odczyt ze skanu · XII 2026
+
+106. [„Posener Zeitung”, dodatek do nr 652, 17 IX 1876 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0592_NDIGCZAS040439_106772408/page/n2/mode/1up) · DE  
+   Obraz 2. C. Dörschlag sprzedaje tryki. — Odczyt ze skanu · XII 2026
+
+107. [Rolf Walther, Die Danziger Bürgerschaft im 18. Jahrhundert, Zeitschrift des Westpreußischen Geschichtsvereins 73, 1937 r.](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft73.23588689/page/n127/mode/1up) · DE  
+   S. 128, poz. 36. Johann Gottfried Dittmer z Domslaff, 1746 r. — Odczyt ze skanu · XII 2026
+
+108. [„Der Gesellige”, nr 237, 9 X 1892 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_237_245993/page/n1/mode/1up) · DE  
+   Obraz 1. Państwowa nagroda za hodowlę bydła dla Maxa Bernstena. — Odczyt ze skanu · XII 2026
+
+109. [„Der Gesellige”, nr 242, 15 X 1892 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_242_245998/page/n2/mode/1up) · DE  
+   Obraz 2. Bernsten przygotowuje statut związku hodowców świń. — Odczyt ze skanu · XII 2026
+
+110. [Deutsche Thierärztliche Wochenschrift, tom 5, 9 I 1897 r., s. 15–16](https://archive.org/details/deutsche-tierarztliche-wochenschrift-5.1897) · DE  
+   Streszczenie artykułu Bernstena o szczepieniach świń przeciw różycy w 1896 r. — Tekst cyfrowy · XII 2026
+
+111. [Deutsche Thierärztliche Wochenschrift, tom 6, 1898 r.](https://archive.org/details/deutsche-tierarztliche-wochenschrift-6.1898/page/n364/mode/1up) · DE  
+   Obraz 364. Ponad 2000 świń zaszczepionych w Domisławiu surowicą Lorenza. — Odczyt ze skanu · XII 2026
+
+112. [„Thorner Presse”, nr 180, 3 VIII 1899 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_180_160946/page/n4/mode/1up) · DE  
+   Obraz 4. Odznaczenie dawnego karbowego (Hofmeister) Panknina. — Odczyt ze skanu · XII 2026
+
+113. [„Thorner Zeitung”, nr 204, 31 VIII 1901 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520679/page/n1/mode/1up) · DE  
+   Obraz 1. Wyrok w Pile na dawnego pracownika biurowego z Domisławia. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 

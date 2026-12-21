@@ -16,8 +16,8 @@ Rozpakuj cały folder i otwórz `index.html`. Strona nie potrzebuje instalowania
 
 - `index.html` zawiera sześć części, 66 dat, indeks osób i nazw, wskazówki genealogiczne, siedem sygnatur archiwalnych oraz skrót w języku niemieckim. Wyszukiwanie otworzysz lupą lub skrótem Ctrl+K albo ⌘K.
 - `opowiesc.html` ma prolog, 28 rozdziałów i epilog. Około 7300 słów tekstu głównego daje 37 min cichej lektury w tempie 200 słów na minutę. Wydanie tekstowe bez nagrania. Przypisy prowadzą do odpowiednich źródeł na stronie głównej.
-- `style.css`, `script.js` i katalog `assets` zawierają wygląd i funkcje strony, miejscowe kopie 42 reprodukcji oraz wycinek na okładkę, fonty i pliki licencyjne. W wielu miejscach ten sam plik obrazu służy do zbliżenia i do wyświetlenia całej strony druku.
-- `Kronika.md` oraz `Zrodla.csv` są kopiami redakcyjnymi utworzonymi z głównej strony. Liczba pozycji w zestawieniu wynosi 91. Liczba obejmuje także różne części tej samej publikacji. CSV jest zapisany w UTF-8 z separatorem średnikowym.
+- `style.css`, `script.js` i katalog `assets` zawierają wygląd i funkcje strony, miejscowe kopie 46 reprodukcji oraz wycinek na okładkę, fonty i pliki licencyjne. W wielu miejscach ten sam plik obrazu służy do zbliżenia i do wyświetlenia całej strony druku.
+- `Kronika.md` oraz `Zrodla.csv` są kopiami redakcyjnymi utworzonymi z głównej strony. Liczba pozycji w zestawieniu wynosi 113. Liczba obejmuje także różne części tej samej publikacji. CSV jest zapisany w UTF-8 z separatorem średnikowym.
 - `narzedzia/eksport.py` odtwarza obie kopie po zmianach w `index.html`. `narzedzia/sprawdz.py` kontroluje m.in. pliki, kotwice, przypisy, kolejność ilustracji, spis rozdziałów i zgodność kopii. Oba skrypty korzystają ze standardowej biblioteki Pythona 3. Testy lokalne nie sprawdzają odpowiedzi zewnętrznych serwisów.
 
 ## Po zmianach redakcyjnych
@@ -32,7 +32,7 @@ python3 -B narzedzia/sprawdz.py
 ## Wskazówki do dalszej kwerendy
 
 1. **Stacja.** Otwarcie przystanku rozstrzyga prasa z 1897 r. Ładunki wagonowe od 1 XII, drobnica i zwierzęta od 15 XII, podróżni od 1 I 1898. Rok 1890 z programu gminnego jest błędny. Nadal brakuje planu kolejki dla ręcznie popychanych wózków, dlatego na mapie są cztery punkty bez domniemanej linii toru.
-2. **Nazwiska.** Domslau w indeksie katastru 1772/73. Film 6039, s. 116 i film 6041, s. 31. Sprawdź oryginały przed połączeniem osób o zbliżonych nazwiskach. W 1925 r. gmina wiejska miała 122 mieszkańców, a dobra 269. Wiersz dóbr (s. 20, nr 77) znamy z opracowania, warto obejrzeć skan.
+2. **Nazwiska.** Domslau w indeksie katastru 1772/73. Film 6039, s. 116 i film 6041, s. 31. Sprawdź oryginały przed połączeniem osób o zbliżonych nazwiskach. W 1925 r. gmina wiejska miała 122 mieszkańców, a dobra 269. Obie liczby sprawdzono na skanie (s. 18, nr 20, i s. 20, nr 77).
 3. **Szkoła i majątek.** W indeksie są sygnatury z Piły. Znane są tytuły i daty teczek, a zawartość wymaga kwerendy. Do ustalenia pozostają nazwiska powojennych nauczycieli, pierwsze roczniki, zamknięcie szkoły oraz miejsce przechowywania kroniki szkolnej.
 4. **Wojna i powojenne rodziny.** Dane o jeńcach pochodzą z opracowania gminy. Wciąż przydałyby się listy imienne, niemiecka relacja z samego Domisławia i wspomnienia polskich osadników. Pamiętnik Klementyny Dominas opisuje sąsiedztwo. Numer „Gryfa” z marca 1988, s. 24–25, podaje, dokąd przyjechała i gdzie planowała zorganizować szkołę.
 5. **Powojenne fotografie.** W gazetach z 3 XII 1991, 17 IX 1996 i 1 III 2002 są materiały o kaplicy, pałacu i planowanym cmentarzu. Strona odsyła do numerów prasowych. Nie przeniesiono współczesnych fotografii z gazet do repozytorium.
