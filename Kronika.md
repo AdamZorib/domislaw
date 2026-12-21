@@ -6,6 +6,8 @@ Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `na
 
 W 1570 roku poborca policzył w Domisławiu sześciu zagrodników. Trzech wpisał do rachunku po cztery grosze, trzech po dwa. Pod spodem dopisał sąsiednią wieś. W ten sposób zachowała się wiadomość, dokąd mieszkańcy Raciniewa chodzili do kościoła. [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
+> **W tej kronice**Max Dörschlag w tczewskim spisie uczniówWypadek balonu przy majątkuKto kupił dobra w 1906 rokuPrzedszkole zakładowe i szkoła po wojnie
+
 ### Domeslaw, Domislov, Domiszlaw
 
 Gminna historia wywodzi nazwę od imienia Domasław i sięga z początkami osady XIII stulecia. Datowane formy, jakie przytacza, są późniejsze. Około 1400 roku pojawia się *Domeslaw*, w latach 1414–1438 *Domislov*. Po 1466 roku wieś należała do starostwa hamersztyńskiego z siedzibą w dzisiejszym Czarnem. W Domisławiu Górnym zachował się układ owalnicy. Drogi otaczają wydłużony środek dawnej wsi. [1](https://czarne.pl/solectwo-domislaw.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35)
@@ -73,6 +75,12 @@ W indeksie Reubena Drefsa do pruskiego katastru z lat 1772–1773 wieś kryje si
 
 Oba zestawy mają po 25 wierszy. Powtarzają się osoby o identycznym zapisie, a niektóre podobne nazwiska mogą oznaczać różnych ludzi. Zestawiliśmy wybrane odczyty do porównania. Ich tożsamość można potwierdzić dopiero w rękopisach i metrykach. [7](https://www.odessa3.org/collections/land/wprussia/) [8](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt) [9](https://www.odessa3.org/collections/land/wprussia/link/kk-c.txt) [10](https://www.odessa3.org/collections/land/wprussia/link/kk-s2.txt)
 
+### Karczma, kuźnia i pięćdziesiąt owiec
+
+W opisie z czasów ostatniego starosty hamersztyńskiego Aleksandra Unruha mieszkańców Domisławia da się rozdzielić według zajęć. Dwanaście rodzin chłopskich gospodarowało na roli, jedna trzymała pięćdziesiąt owiec, pięć nie miało ziemi. Razem osiemnaście rodzin. Osobno autorzy wspominają pięciu pracowników folwarku. Do tego obrazu wsi należą jeszcze karczma i kuźnia. [1](https://czarne.pl/solectwo-domislaw.html)
+
+W tej samej krótkiej charakterystyce znalazła się nauczycielka. Szyła i uczyła dzieci. Przetrwały dwa wykonywane przez nią zajęcia, a zaginęło to, czego szukalibyśmy w pierwszej kolejności w szkolnej kronice, jej imię i nazwisko. W indeksie katastru są imiona kobiet, w tym Eva i Barbara. Przypisanie jednej z nich pracy w szkole wymagałoby choćby zapisu o zawodzie. Samo występowanie w wykazie gospodarstw pozostawia tę kwestię otwartą. [1](https://czarne.pl/solectwo-domislaw.html) [7](https://www.odessa3.org/collections/land/wprussia/) [8](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt)
+
 ### Co się stało z czterema włókami
 
 Według opracowania Łukasza Sikorry drewniana świątynia stała jeszcze w 1766 roku. Po przejściu tych ziem pod panowanie pruskie kościół zniesiono. W 1787 roku grunty plebańskie oddano w dzierżawę dziedziczną. Nie znamy stąd daty fizycznej rozbiórki budynku. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
@@ -90,6 +98,22 @@ Lewa strona zestawienia z 1868 roku. Dorf u. Rittergut oznacza wieś i dobra ryc
 ![37 budynków, w tym 17 mieszkalnych](assets/j211.jpg)
 
 Na prawej stronie widnieje 250 mieszkańców. Wszyscy w rubryce ewangelików. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210)
+
+### Siedemnaście domów wśród trzydziestu siedmiu budynków
+
+W wierszu poświęconym Domisławiowi w podręczniku Jacobsona jest 37 budynków. W następnej rubryce z tej liczby wyodrębniono 17 mieszkalnych. Pozostałą dwudziestkę łatwo zamienić w nieistniejące domy, jeżeli patrzy się na liczby po oderwaniu ich od nagłówka tabeli. Dla całej miejscowości podano 250 osób, wszystkie wyznania ewangelickiego. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210)
+
+W 1885 roku wykazano już 18 zamieszkanych budynków. Na pierwszy rzut oka przybył jeden dom. Starsza książka podaje jednak liczbę budynków mieszkalnych, a spis pyta o faktycznie zamieszkane. Więcej o warunkach życia mówi rozłożenie rodzin między zabudowaniami w samej wsi i na terenie dóbr. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210) [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+### Max z Domisławia w szkole w Tczewie
+
+Dwa razy w jednym wierszu wydrukowano nazwę Domslaff. Po raz pierwszy przy miejscu urodzenia chłopca. Po raz drugi przy jego ojcu. W szkolnym spisie z Tczewa, wówczas Dirschau, pod numerem 110 figuruje Max Dörschlag, ewangelik urodzony w 1865 roku. O ojcu wiadomo stąd, że był właścicielem dóbr rycerskich. Imienia ojca w tej rubryce nie ma. [54](https://kpbc.umk.pl/Content/217556/PDF/dirschau_programm_1902_330_002.pdf#page=15)
+
+W 1876 roku Max trafił do klasy oznaczonej rzymską piątką. Gdy w następnym roku odchodził ze szkoły, w ostatniej kolumnie znów wpisano V. Wystarczy jeden wiersz, żeby wskazać ucznia urodzonego w Domisławiu i szkołę, do której trafił poza powiatem człuchowskim. Gdzie mieszkał w Tczewie i dlaczego odszedł, pozostaje tajemnicą. [54](https://kpbc.umk.pl/Content/217556/PDF/dirschau_programm_1902_330_002.pdf#page=15)
+
+![Uczeń numer 110](assets/metryka.jpg)
+
+Pierwszy wiersz na stronie 15 jubileuszowego sprawozdania szkoły w Tczewie, 1902 r. Skrót Rittergutsbes. odnosi się do ojca ucznia. [54](https://kpbc.umk.pl/Content/217556/PDF/dirschau_programm_1902_330_002.pdf#page=15)
 
 ### Pierwszy grudnia 1885 roku
 
@@ -157,6 +181,12 @@ Od lewej czytaj w dół ku Chojnicom, od prawej w górę ku Szczecinkowi. Podkre
 
 6 lutego 1900 r. Majątek oferował świnie hodowlane rasy Yorkshire. Ab Bahnhof Domslaff oznacza wysyłkę ze stacji Domisław. [22](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_030_260129/page/n6/mode/1up)
 
+### Worek i klatka w cenie towaru
+
+We wrześniu 1897 roku klient majątku mógł zamówić materiał siewny. Wśród warunków sprzedaży podano koszt wraz z workiem i miejsce wysyłki w Hammerstein, czyli w Czarnem. Gdyby zachował się sam adres nadawcy, można by sądzić, że towar ruszał koleją z Domisławia. Dopiero końcówka ogłoszenia pozwala odróżnić siedzibę sprzedawcy od stacji nadania. [19](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_205_264719/page/n7/mode/1up)
+
+W lutym 1900 roku ten sam majątek ogłaszał sprzedaż świń hodowlanych. Teraz do ceny wliczano klatkę. Przy dwóch miesiącach życia za knurka żądano 45 marek, za loszkę 35. Przy czterech odpowiednio 85 i 75. Przy każdej parze różnica wynosiła dziesięć marek. Dla dziejów kolei najważniejszy jest jednak dopisek o nadaniu ze stacji Domslaff. Zmiana między ogłoszeniami zgadza się z pojawieniem się Domisławia w rozkładzie z 1899 roku. [22](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_030_260129/page/n6/mode/1up) [21](https://jbc.bj.uj.edu.pl/Content/520751/NDIGCZAS023658_77463258.pdf#page=8)
+
 ### Kto pchał wózki?
 
 Gminny program podaje, że w latach 1890–1918 między Górnym a Dolnym transportowano towary wąskotorowymi wózkami popychanymi przez robotników. Późniejszy arkusz topograficzny pozwala porównać położenie obu osad. Przebiegu tego toru nie udało się potwierdzić, dlatego na mapie oznaczono wyłącznie czytelne punkty. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
@@ -174,6 +204,36 @@ W grudniu 1911 roku wydział prowincjonalny przyznał powiatowi człuchowskiemu 
 ![18 292 marki na szosę](assets/pr.jpg)
 
 Pierwsza kolumna gazety Die Presse z 23 grudnia 1911 roku. Ostatnie słowo po prawej w przedostatnim wierszu to Krummensee. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up)
+
+### Kiedy nad majątkiem zniżał się balon
+
+Wiadomość z okolicy Domisławia dotarła aż nad Łabę. Czytelnicy „Wilhelmsburger Gemeindezeitung” znaleźli ją 5 marca 1901 roku w rubryce ciekawostek ze świata. Zaczyna się w ostatniej szpalcie jednej strony, tuż nad kreską oddzielającą tekst od powieści w odcinkach. Nazwę majątku poznajemy dopiero po odwróceniu kartki. [55](https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344894_19010305.pdf#page=4)
+
+Balon berlińskiego oddziału aeronautycznego z czterema oficerami podchodził do lądowania w pobliżu dóbr Domslaff. Podczas wichury zaczepił o słup telegraficzny. Słup został wyrwany z ziemi, przewody pękły. Jeden z oficerów złamał rękę. Pozostali odnieśli otarcia. Z notatki znamy okolicę i skutki wypadku. Nie podano daty lotu ani miejsca startu. Berlińska była jednostka, do której należał balon. [55](https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344894_19010305.pdf#page=4)
+
+![Ostatnie dwa wiersze szpalty](assets/lot1.jpg)
+
+Wydanie z 5 marca 1901 r., obraz 4. Wiadomość zaczyna się od nazwy berlińskiego oddziału. [55](https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344894_19010305.pdf#page=4)
+
+![Ciąg dalszy i nazwa majątku](assets/lot2.jpg)
+
+Obraz 5. Pierwsze słowa lokalizują zdarzenie przy dobrach Domslaff koło Człuchowa. [55](https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344894_19010305.pdf#page=4)
+
+### Komu bank sprzedał dobra
+
+Katalog archiwum w Pile wymienia akta zakupu majątku z lat 1903–1904. Dwa lata później pojawia się wiadomość, która podaje obie strony sprzedaży. Według korespondencji z Człuchowa datowanej na 12 czerwca 1906 roku berliński Landbank sprzedał dobra Domslaff. Gazeta w Bydgoszczy opublikowała tę wiadomość dwa dni później. [23](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=36&_Seria_delta=100&_Seria_id_serii=486248&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3)
+
+Nabywcą był Gustav Schreiber z Montwy w powiecie strzeleńskim, zapisanym w druku jako *Kreis Strelno*. Areał określono na około 875 hektarów. Na skanie trzeba przeczytać także początek następnej kolumny. Kto poprzestanie na dolnym brzegu strony, dowie się o sprzedaży i nazwie banku, ale straci nazwisko właściciela i powierzchnię. [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3)
+
+![Człuchów, 12 czerwca 1906 roku](assets/sprzedaz1.jpg)
+
+Koniec drugiej szpalty. Pod nagłówkiem Besitzwechsel widnieją nazwy Landbank i Domslaff. [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3)
+
+![Około 875 hektarów](assets/sprzedaz2.jpg)
+
+Początek trzeciej szpalty. Dwa wiersze kończą zdanie o sprzedaży dóbr Gustavowi Schreiberowi. [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3)
+
+Urzędowy opis z 1903–1904 roku i późniejsza gazeta nie wystarczą do ustalenia, jak i kiedy bank nabył majątek. W archiwum warto szukać nazwiska sprzedającego oraz daty przeniesienia własności. Z kolei przy dacie budowy pałacu w Górnym brak dokumentu wskazującego inwestora. Cztery lata dzielą wiadomość o transakcji od podanego przez gminę roku budowy. [23](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=36&_Seria_delta=100&_Seria_id_serii=486248&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35)
 
 ### Dwa domy, dwie daty
 
@@ -221,6 +281,12 @@ Strona 71, nr 81. Przy słowie Domslaff odszukaj kolumny 9, 10 i 11. [30](https:
 
 Arkusz Ruthenberg 2368, fragment. U góry Bf. Domslaff, na dole Sch. i Gut. Numerowane punkty znajdziesz na mapie poniżej. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
 
+### Kolej przy telefonie numer 130
+
+W 1942 roku, żeby połączyć się z kolejową ekspedycją towarową w Domisławiu, należało szukać numeru w wykazie centrali Loosen, dzisiejszej Łoży. A w samym wykazie przejść do litery R. Pod hasłem *Reichsbahn* znalazł się kolejowy punkt odprawy towarów. Numer 130 prowadził właśnie tam. Na tej samej stronie pod 124 zapisano rolnika w Raciniewie, a pod 137 lekarza z Biernatki. [34](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+
+Z rozkładu jazdy da się odczytać godzinę przyjazdu podróżnego, z ogłoszenia miejsce nadania przesyłki, z książki telefonicznej sposób skontaktowania się z personelem odprawy. Te trzy dokumenty pochodzą z różnych dziesięcioleci. Żaden nie wymienia z nazwiska człowieka, który w Domisławiu przyjmował towar. [21](https://jbc.bj.uj.edu.pl/Content/520751/NDIGCZAS023658_77463258.pdf#page=8) [22](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_030_260129/page/n6/mode/1up) [34](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+
 ### Komanda pracy w Domisławiu Dolnym
 
 Według autorów historii gminy w październiku 1939 roku do Domisławia Dolnego skierowano 50 polskich jeńców Stalagu II B Hammerstein. Do 1942 roku mieli tu pracować jako jeńcy, potem jako robotnicy przymusowi. W latach 1942–1944 pracowało też 50 jeńców francuskich. W 1943 roku dołączyło 20 jugosłowiańskich. Autorzy wiążą odzyskanie wolności z lutym 1945 roku. [1](https://czarne.pl/solectwo-domislaw.html)
@@ -233,7 +299,13 @@ W książce z 1942 roku to kolejowa odprawa towarowa stacji Domisław. Stację z
 
 ## 1945–2026 · Domisław od nowa
 
-Nauczycielka Klementyna Dominas dotarła do Czarnego 10 lipca 1946 roku po całej dobie podróży. Odwiedziła brata leśniczego, a w Człuchowie poszła do inspektoratu szkolnego po pracę. Wybrała wieś zapisaną w pamiętniku jako Sokoła Dąbrowa. To wspomnienie z okolicy. Na relację z pierwszych powojennych dni w samym Domisławiu wciąż czekamy. [35](https://bibliotekacyfrowa.eu/Content/80/PDF/Gryf%201988%2003%200001.pdf#page=26)
+W urzędowym wykazie z 1948 roku wystarczał jeden wiersz na całą wieś. Późniejszy spis dróg rozróżnia już Domisław Dolny i Domisław. Między tymi nazwami kryją się adresy rodzin, które po wojnie zamieszkały w zagrodach, w budynkach majątku i w podzielonym na mieszkania dworze. [60](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) [40](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35)
+
+### Kogo można szukać pod nazwą Domslaff
+
+W niemieckim inwentarzu powojennych zestawień mieszkańców trzeba wybrać powiat Schlochau i pozycję 17. Przy nazwie Domslaff są dwie listy. Rubryka planów pozostaje pusta. Z samej liczby list nie wynika, że jedna dotyczyła Górnego, a druga Dolnego. Dopiero nazwiska, numery domów lub nagłówki zachowanych arkuszy pozwolą powiedzieć, jak ułożono materiał. [57](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
+
+Do odtworzenia pierwszych powojennych lat brakuje zwłaszcza świadectw rodzin, które tu przyjechały. Jeden łatwy do pomylenia ślad udało się natomiast wyjaśnić. 10 lipca 1946 roku do Czarnego przybyła nauczycielka Klementyna Dominas. W Człuchowie wybrała wiejską szkołę. Miejscowość, o której pisała jako o Sokolej Dąbrowie, to [dzisiejsze Sokole](https://adamzorib.github.io/sokole/#dominas). Z jej wspomnień można poznać pracę inspektoratu, ale pozostaje otwarte pytanie, kto przyjął pierwszą klasę w samym Domisławiu. [35](https://bibliotekacyfrowa.eu/Content/80/PDF/Gryf%201988%2003%200001.pdf#page=26) [58](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [59](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
 
 ### Nazwa na papierze
 
@@ -243,7 +315,19 @@ W gminnym zarysie nazwa Domisław występuje już w 1946 roku. W urzędowym wyka
 
 Monitor Polski, nr 37, poz. 297. Kolejność na stronie wynika z dawnych nazw niemieckich. [36](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=2)
 
-Domisław należał po wojnie do gminy Cierznie, następnie do gromady Sierpowo. W uchwałach z 1971 i 1972 roku powtarza się nazwa Czarne. Najpierw chodzi o gromadę, później o gminę tworzoną z dziewięciu sołectw. [1](https://czarne.pl/solectwo-domislaw.html) [37](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [38](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+W powojennej gminie Cierznie było osiem gromad. Przy trójce wydrukowano Domisław, między Cierzniami a Krzemieniewem. Warto porównać sąsiednie wiersze. Przy Krzemieniewie zapisano również majątek Malinowo i osiedle Brzozówka. Przy Domisławiu stoi po prostu wieś. Ten wykaz mówi o podziale administracyjnym, choć ktoś szukający oddzielnego hasła dla Dolnego mógłby na jego podstawie powątpiewać w istnienie osady. [60](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) [66](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=3)
+
+![Domisław pod trójką](assets/cierznie.jpg)
+
+Szczeciński Dziennik Wojewódzki, 5 sierpnia 1948 r. W prawej kolumnie zachowano starszą nazwę Domslaff. [60](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
+
+W 1954 roku po sprawy rady gromadzkiej jeździło się do Sierpowa. Do wspólnego obszaru należały też Sokole i Krzemieniewo. Właśnie pod nazwą Sierpowo w słupskim oddziale archiwum znajduje się zespół 27/769/0 z lat 1955–1972. Tam warto szukać decyzji w sprawach wsi, zwłaszcza remontów dróg i szkoły. Opis zespołu nie podaje, w których protokołach wspomniano Domisław. [61](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=3) [65](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+![Wspólna rada dla sąsiednich wsi](assets/wioski.jpg)
+
+Punkt 20 uchwały z 1954 roku. Domisław wymieniono po Sierpowie i Sokolu. [61](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=3)
+
+W uchwałach z 1971 i 1972 roku powtarza się już Czarne. Pierwsza łączy gromady Wyczechy i Sierpowo w gromadę Czarne. Druga wymienia Domisław wśród dziewięciu sołectw nowej gminy Czarne. [37](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [38](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
 ![Gromada Czarne](assets/gromada71.webp)
 
@@ -253,13 +337,33 @@ Rok 1971, § 2 pkt 5. Połączono gromady Sierpowo i Wyczechy. [37](https://arch
 
 Uchwała z grudnia 1972 roku, wiersze pośrodku wycinka. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
+### Garaż, stodoła i zamknięte przedszkole
+
+Gdy wozy i samochody wyjechały w pole, pusty garaż w gospodarstwie w Domisławiu stał się miejscem zabawy dwojga dzieci. Ktoś z dorosłych zauważył dym. Udało się ugasić ogień i wyprowadzić dzieci. Kolejny epizod rozegrał się przy stodole wypełnionej po zbiorach. Tak rozpoczął swój artykuł w „Głosie Słupskim” Tadeusz Kubik w październiku 1967 roku. [62](https://bibliotekacyfrowa.eu/Content/66946/PDF/72777.pdf#page=3)
+
+Dziennikarz interesował się ochroną przed pożarami. Przy okazji zostawił wiadomość o tym, jak organizowano opiekę nad najmłodszymi. Przy PGR działało zakładowe przedszkole, które według autora niedawno zamknięto z powodu niskiej frekwencji. Gazeta opisywała też inne miejscowości. Wymienioną w nagłówku kwotę strat łatwo byłoby omyłkowo przypisać samemu Domisławiowi. [62](https://bibliotekacyfrowa.eu/Content/66946/PDF/72777.pdf#page=3)
+
 ### Od gorzelni do świetlicy
 
 W 1970 roku wieś liczyła 472 mieszkańców. W opisie lat siedemdziesiątych pojawiają się sklep GS, podstawówka, Międzykółkowa Baza Maszynowa i PGR z gorzelnią. Gospodarstwo państwowe użytkowało 947 hektarów, indywidualni rolnicy 497. W bazie wypożyczano sprzęt do uprawy i transportu. [1](https://czarne.pl/solectwo-domislaw.html)
 
 W 1988 roku wśród kandydujących do rady wymieniono Grażynę Jastrzębowską, nauczycielkę miejscowej szkoły podstawowej. W wykazie dróg z tego samego roku osobną pozycję zajmuje droga z Domisławia Dolnego do Domisławia. W lipcu 1989 roku drużyna wsi pojechała do Sokola na turniej z udziałem ośmiu wsi. [39](https://bibliotekacyfrowa.eu/Content/4628/Image001.pdf#page=10) [40](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [41](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
 
-W listopadzie 1993 roku mieszkańcy czekali jeszcze na prace melioracyjne, które prowadzono już w Biernatce. W lipcu następnego roku o trasach doręczycieli pisał „Głos Czarnego”. Listy do Domisławia obsługiwała poczta w Wyczechach. [45](https://bibliotekacyfrowa.eu/Content/26315/28017-0001.pdf#page=6) [46](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
+### Kto korzystał z maszyn
+
+Zestawienie gruntów z lat siedemdziesiątych daje w sumie 1444 hektary. Mniej więcej dwie trzecie użytkowało gospodarstwo państwowe. Pozostała część była w rękach rolników indywidualnych. Obok tych dwóch grup we wsi działała baza maszynowa. Pozwalała korzystać ze sprzętu także wtedy, gdy własne gospodarstwo nie dysponowało maszyną potrzebną w określonym momencie sezonu. [1](https://czarne.pl/solectwo-domislaw.html)
+
+Śladu po tym, którędy przejeżdżał sprzęt, można szukać w wykazie dróg z 1988 roku. Trzy kolejne numery są w nim rozrzucone po całej stronie. Końcówka 131 oznacza połączenie Dolnego z Domisławiem, 132 drogę w stronę Skowarnek, 133 drogę do Uniechowa. W wykazie trzeba kolejno odnaleźć wiersze 37, 13 i 40. To dobre punkty odniesienia przy porównywaniu dawnych zdjęć z dzisiejszym układem dróg. [40](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+
+Z samej wzmianki o gorzelni wiadomo, przy którym gospodarstwie działała. W opisach pracy wciąż brakuje nazwiska gorzelnika, dat poszczególnych kampanii i informacji o tym, gdzie trafiała produkcja. Najwięcej mogłaby wnieść książka zakładowa albo relacja pracownika, który potrafiłby wskazać na planie miejsce przyjęcia surowca i miejsce załadunku. [1](https://czarne.pl/solectwo-domislaw.html)
+
+### Gdzie uczyły się starsze dzieci
+
+Przed rozpoczęciem roku szkolnego 1986/87 miejscowa prasa dzieliła sześć szkół w mieście i gminie na dwie równe grupy. W Domisławiu, Bińczu i Sierpowie prowadzono naukę w zakresie czterech klas. W Czarnem, Wyczechach i Krzemieniewie dzieci mogły skończyć osiem klas. W sumie na nowy rok spodziewano się 1517 uczniów. Ta liczba obejmuje wszystkie sześć szkół. [63](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8)
+
+Czerwcowa gazeta z 1987 roku tłumaczy, dlaczego na zebraniach dotyczących szkoły w Krzemieniewie obecni byli mieszkańcy Domisławia. Uczęszczały tam także ich dzieci. Kolejne terminy zakończenia rozbudowy mijały. Nowy wyznaczono na październik. Wspólnie z mieszkańcami Sierpowa i Krzemieniewa zadeklarowali pomoc o wartości około trzech milionów ówczesnych złotych. Do dokończenia robót potrzeba było według notatki jeszcze ośmiu milionów. [67](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
+
+Jeszcze w czerwcu 1996 roku szkoła w Domisławiu była wymieniana obok Bińcza jako jedna z dwóch czteroklasowych filii szkoły w Wyczechach. Znamy zatem szkołę macierzystą i znamy jeden z kierunków, w których uczniowie jeździli na lekcje. To pomaga odczytać różne pieczęcie na świadectwach rodzeństwa wychowanego pod tym samym adresem. Daty ostatniego rozdania świadectw w budynku w Domisławiu nadal szukamy. [64](https://bibliotekacyfrowa.eu/Content/30510/29972-0001.pdf#page=16) [67](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
 
 ### Kto budował kaplicę
 
@@ -267,6 +371,14 @@ W maju 1990 roku rozpoczęto budowę. W kwietniu następnego roku układano pły
 
 > **Co sprostowano w 1992 roku**  
 > W marcu „Głos Pomorza” opublikował list Kazimiery Müller. Redakcja opisała kopię urzędowego zaświadczenia, według którego z funduszu rady sołeckiej nie przekazano dotacji na budowę. Osobno wymieniono zakupy przedmiotów liturgicznych. Z listy wpłat i deklaracji nie wynika jedna składka dla każdej rodziny. [44](https://bibliotekacyfrowa.eu/Content/4996/Image0001.pdf#page=5)
+
+### Na zawody, do poczty, z pasieką
+
+W relacjach ze święta w sąsiednim Sokolu w 1992 roku można prześledzić drogę jednego pucharu. Przed imprezą zapowiedziano wyścig rowerowy. Po niej gazeta podała nazwisko zdobywcy pucharu burmistrza. Był nim Kazimierz Lorenc z Domisławia. [68](https://bibliotekacyfrowa.eu/Content/12243/5688-0001.pdf#page=6)
+
+W 1993 roku mieszkańcy wyczekiwali robót melioracyjnych. Informacja o Domisławiu pojawiła się obok wiadomości o sąsiedniej Biernatce, gdzie prace już prowadzono. W kolejnym roku trasy doręczycieli opisała lokalna gazeta. Z perspektywy nadawcy listu ważniejsza od dawnych podziałów między gromadami była poczta w Wyczechach. To stamtąd obsługiwano Domisław. [45](https://bibliotekacyfrowa.eu/Content/26315/28017-0001.pdf#page=6) [46](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
+
+W maju 1999 roku prasa opisała losy pasieki z Debrzna. Mieczysław Kaszuba przywiózł pszczoły na pożytek w pobliżu pól. „Głos Pomorza” pisał o stratach w siedemdziesięciu rodzinach pszczelich. Pszczelarz podejrzewał związek z pracami polowymi. Przedstawiciel gospodarstwa zakwestionował tę wersję. W opublikowanym materiale nie ma wyniku badania rozstrzygającego spór. Został w nim za to obraz wędrownej pasieki i współzależności gospodarujących na tej samej ziemi ludzi. [69](https://bibliotekacyfrowa.eu/Content/13660/8207-0001.pdf#page=1)
 
 ### Cmentarz, krypta i studnia
 
@@ -331,15 +443,27 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1868** — Wydany w Gdańsku podręcznik podaje 250 mieszkańców. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210)
 
+**1876** — Max Dörschlag z Domisławia trafia do szkoły w Tczewie. [54](https://kpbc.umk.pl/Content/217556/PDF/dirschau_programm_1902_330_002.pdf#page=15)
+
 **1877** — Droga do Raciniewa w wykazie przejazdów. [12](https://pbc.gda.pl/Content/75184/Nr_41.pdf#page=5)
+
+**15 V 1878** — Otwarcie linii Chojnice–Runowo. Datę pierwszego postoju we wsi trzeba ustalić osobno. [13](https://zrr.ug.edu.pl/wp-content/uploads/regiony27.pdf#page=19)
 
 **1885** — Po dziewięć budynków mieszkalnych w gminie i w dobrach. [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 **1887** — 54 uczniów i jeden nauczyciel. [15](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
 
+**2 IX 1897** — Majątek ogłasza sprzedaż zboża z wysyłką z Czarnego. [19](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_205_264719/page/n7/mode/1up)
+
 **1 X 1899** — Pociągi przez Domslaff w rozkładzie jazdy. [21](https://jbc.bj.uj.edu.pl/Content/520751/NDIGCZAS023658_77463258.pdf#page=8)
 
 **6 II 1900** — Majątek ogłasza wysyłkę ze stacji Domisław. [22](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_030_260129/page/n6/mode/1up)
+
+**5 III 1901** — W Wilhelmsburgu ukazuje się wiadomość o wypadku balonu przy majątku. [55](https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344894_19010305.pdf#page=4)
+
+**1903–1904** — Daty akt dotyczących zakupu dóbr w Domisławiu. [23](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=36&_Seria_delta=100&_Seria_id_serii=486248&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+**14 VI 1906** — Prasa donosi o sprzedaży majątku Gustavowi Schreiberowi. [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3)
 
 **1910** — Nowy budynek szkoły i pałac według źródeł gminnych. [1](https://czarne.pl/solectwo-domislaw.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35)
 
@@ -355,15 +479,51 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1939–1945** — Jeńcy i praca przymusowa w Domisławiu Dolnym. [1](https://czarne.pl/solectwo-domislaw.html)
 
+**1942** — Kolejowa ekspedycja towarowa pod numerem 130 centrali w Łoży. [34](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+
+**II 1945** — Według historii gminy pracujący tu jeńcy i robotnicy przymusowi odzyskują wolność. [1](https://czarne.pl/solectwo-domislaw.html)
+
 **15 III 1947** — Nazwa Domisław w Monitorze Polskim. [36](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=2)
+
+**5 VIII 1948** — Wykaz gminy Cierznie wymienia Domisław pod numerem 3. [60](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
+
+**5 X 1954** — Domisław w granicach gromady Sierpowo. [61](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=3)
+
+**19 X 1967** — Artykuł o pożarach wspomina niedawne zamknięcie przedszkola zakładowego. [62](https://bibliotekacyfrowa.eu/Content/66946/PDF/72777.pdf#page=3)
 
 **1970** — 472 mieszkańców. [1](https://czarne.pl/solectwo-domislaw.html)
 
+**29 IX 1971** — Uchwała o połączeniu gromad Sierpowo i Wyczechy. [37](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
+
 **9 XII 1972** — Uchwała wymienia sołectwo Domisław. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+**1986** — Szkoła w Domisławiu prowadzi cztery klasy. [63](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8)
+
+**25 VI 1987** — Prasa opisuje pomoc mieszkańców przy rozbudowie szkoły w Krzemieniewie. [67](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
+
+**27 V 1988** — Nauczycielka Grażyna Jastrzębowska na liście kandydatów. [39](https://bibliotekacyfrowa.eu/Content/4628/Image001.pdf#page=10)
+
+**11 VII 1988** — Wykaz dróg łączących obie części wsi i sąsiednie miejscowości. [40](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+
+**31 VII 1989** — Relacja z udziału drużyny Domisławia w turnieju w Sokolu. [41](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
+
+**V 1990** — Rozpoczyna się budowa kaplicy. [42](https://bibliotekacyfrowa.eu/Content/11838/5524-0001.pdf#page=6)
 
 **25 XI 1991** — Poświęcenie kaplicy św. Katarzyny. [43](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
+**1992** — Puchar z Sokola trafia do Kazimierza Lorenca. [68](https://bibliotekacyfrowa.eu/Content/12243/5688-0001.pdf#page=6)
+
 **18 III 1992** — List Kazimiery Müller i nota redakcji. [44](https://bibliotekacyfrowa.eu/Content/4996/Image0001.pdf#page=5)
+
+**26 XI 1993** — Domisław czeka na melioracje. [45](https://bibliotekacyfrowa.eu/Content/26315/28017-0001.pdf#page=6)
+
+**27 VII 1994** — Trasy doręczycieli z poczty w Wyczechach. [46](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
+
+**10 VI 1996** — Gazeta wymienia filię szkoły w Wyczechach. [64](https://bibliotekacyfrowa.eu/Content/30510/29972-0001.pdf#page=16)
+
+**11 V 1999** — Doniesienie o stratach w pasiece pod Domisławiem. [69](https://bibliotekacyfrowa.eu/Content/13660/8207-0001.pdf#page=1)
+
+**1 III 2002** — Dyskusja o lokalizacji cmentarza. [48](https://bibliotekacyfrowa.eu/Content/67392/PDF/74117.pdf#page=1)
 
 **VII 2002** — Zwycięstwo w turnieju sołectw. [49](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8)
 
@@ -444,6 +604,22 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Kazimiera Müller** — List do gazety · 1992
 
 **Ryszard Borko** — Kaplica i cmentarz · 1991, 2002
+
+**Max Dörschlag** — Wykaz uczniów szkoły w Tczewie · 1876
+
+**Gustav Schreiber** — Nabywca majątku · 1906
+
+**Tadeusz Kubik** — Relacja o gospodarstwie · 1967
+
+**Wiktor Radzikowski** — Budowa kaplicy
+
+**Roman i Tadeusz Cabajowie** — Budowa kaplicy
+
+**Leszek Walkowiak** — Budowa kaplicy
+
+**Kazimierz Lorenc** — Puchar burmistrza · 1992
+
+**Mieczysław Kaszuba** — Pszczelarz z Debrzna · 1999
 
 ### Gdzie szukać metryk?
 
@@ -531,6 +707,8 @@ Im Namensverzeichnis zum Kontributionskataster 1772/73 findet man den Ort unter 
 Während des Zweiten Weltkriegs mussten in Domisław Dolny polnische, französische und jugoslawische Kriegsgefangene arbeiten. Die Angaben der Ortsgeschichte lassen noch viele Fragen zu ihrem persönlichen Schicksal offen. [1](https://czarne.pl/solectwo-domislaw.html)
 
 1990 begannen Einwohner mit dem Bau einer Kapelle, die am 25. November 1991 der heiligen Katharina von Alexandrien geweiht wurde. Die örtliche Presse berichtete über die Menschen, die daran mitwirkten. [42](https://bibliotekacyfrowa.eu/Content/11838/5524-0001.pdf#page=6) [43](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+
+Im März 1901 berichtete die „Wilhelmsburger Gemeindezeitung“ über die Landung eines Ballons nahe dem Gut Domslaff. Eine weitere Nachricht erschien im Juni 1906 in der „Ostdeutschen Presse“. Die Berliner Landbank hatte das rund 875 Hektar große Gut an Gustav Schreiber aus Montwy verkauft. In der polnischen Regionalpresse ist für 1996 noch eine vierklassige Zweigschule in Domisław belegt. [55](https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344894_19010305.pdf#page=4) [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3) [64](https://bibliotekacyfrowa.eu/Content/30510/29972-0001.pdf#page=16)
 
 ## Źródła i opracowania
 
@@ -695,6 +873,54 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 53. [Burmistrz Gminy Czarne, zarządzenie nr 0050.141.2026 z 4 XII 2026 r.](https://bip.czarne.pl/pobierz/14108#page=7) · PL  
    Załącznik nr 3, fundusz sołecki, część VI. Domisław. PDF s. 7. Kwoty planowane po zmianach. — Odczyt ze skanu · XII 2026
 
+54. [Königliche Realschule und Königliches Progymnasium zu Dirschau, XXV. Jahresbericht](https://kpbc.umk.pl/Content/217556/PDF/dirschau_programm_1902_330_002.pdf#page=15) · DE  
+   Tczew, Wielkanoc 1902. Lista uczniów, s. 15, poz. 110. Max Dörschlag. W obu rubrykach miejscowości podano Domslaff. — Odczyt ze skanu · XII 2026
+
+55. [„Wilhelmsburger Gemeindezeitung”, nr 27, 5 III 1901 r.](https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344894_19010305.pdf#page=4) · DE  
+   Rubryka Aus aller Welt. Notatka o wypadku przy majątku Domslaff na przełomie obrazów 4 i 5. Staats- und Universitätsbibliothek Hamburg. — Odczyt ze skanu · XII 2026
+
+56. [Besitzwechsel, „Ostdeutsche Presse”, nr 136, 14 VI 1906 r.](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3) · DE  
+   Bydgoszcz, obraz 3. Korespondencja z Człuchowa datowana 12 czerwca. Koniec drugiej i początek trzeciej szpalty. Kupujący, sprzedający i przybliżony areał. — Odczyt ze skanu · XII 2026
+
+57. [K.-D. Kreplin, Ost-Dok 3. Gemeindeseelenlisten und Ortspläne](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49) · AKTA  
+   Wykaz Pommerscher Greif, s. 49, Kreis Schlochau, poz. 17. Dwie listy dla Domslaff, bez oznaczonego planu. Brak wglądu w treść list. — Inwentarz · XII 2026
+
+58. [Nazwy miejscowe Polski, t. XV, hasło Sokole (2)](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) · PL  
+   S. 37–38. Gmina Czarne, przejściowo Sokola Dąbrowa. — Odczyt ze skanu · XII 2026
+
+59. [Klementyna Dominas, Czy warto było… (6), „Gryf” nr 7/1988](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27) · PL  
+   Obrazy 27–29. Szkoła filialna w okolicy Czarnego. Dalszy ciąg wspomnień o Sokolu. — Odczyt ze skanu · XII 2026
+
+60. [Szczeciński Dziennik Wojewódzki z 5 VIII 1948 r., nr 13, poz. 103](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17) · PL  
+   S. 181, obwieszczenie z 1 VII, powiat człuchowski, gmina Cierznie. Poz. 3, Domisław. — Odczyt ze skanu · XII 2026
+
+61. [Uchwała WRN w Koszalinie nr 43/54 z 5 X 1954 r.](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=3) · PL  
+   Dziennik Urzędowy WRN nr 17, poz. 72, s. 97, pkt 20. Skład gromady Sierpowo. — Odczyt ze skanu · XII 2026
+
+62. [Tadeusz Kubik, Gore!, „Głos Słupski”, 19 X 1967 r.](https://bibliotekacyfrowa.eu/Content/66946/PDF/72777.pdf#page=3) · PL  
+   Nr 251 (4669), s. 3. PGR Domisław, garaż i przedszkole zakładowe. Suma w podtytule dotyczy wielu gospodarstw. — Odczyt tekstu cyfrowego · XII 2026
+
+63. [„Głos Pomorza”, początek roku szkolnego 1986/87](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8) · PL  
+   Obraz 8. Informacja z Czarnego o szkołach cztero- i ośmioklasowych, planowanej liczbie uczniów i dowozach. — Odczyt tekstu cyfrowego · XII 2026
+
+64. [„Głos Słupski”, nr 133 (1384), 10 VI 1996 r.](https://bibliotekacyfrowa.eu/Content/30510/29972-0001.pdf#page=16) · PL  
+   S. 16. Szkoły w gminie Czarne. Podległość filii w Bińczu i Domisławiu. — Odczyt tekstu cyfrowego · XII 2026
+
+65. [Prezydium Gromadzkiej Rady Narodowej w Sierpowie, 27/769/0](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
+   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. Lata 1955–1972, 115 jednostek. W wyszukiwarce archiwum szukaj sygnatury 27/769/0. Dostępny wykaz zespołów, bez skanów akt. — Opis zespołu · XII 2026
+
+66. [Stefan Żurawski, „Słupskie Studia Historyczne” 2, 1993, s. 155–162](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=3) · PL  
+   S. 156–162. Zmiany terytorialne powiatu człuchowskiego. Dla granic rozstrzygające są brzmienia aktów z 1953 i 1954 r. — Odczyt ze skanu · XII 2026
+
+67. [Szkoła będzie większa, „Głos Pomorza”, 25 VI 1987 r.](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8) · PL  
+   S. 8. Druga notatka w materiale, poświęcona Krzemieniewu. Deklaracja trzech wsi, również Domisławia. — Odczyt ze skanu · XII 2026
+
+68. [„Głos Pomorza”, wyniki Święta Ludowego w Sokolu, 1992](https://bibliotekacyfrowa.eu/Content/12243/5688-0001.pdf#page=6) · PL  
+   S. 6. Puchar burmistrza dla Kazimierza Lorenca z Domisławia. — Relacja prasowa · XII 2026
+
+69. [Padają jak muchy, „Głos Pomorza”, 11 V 1999 r.](https://bibliotekacyfrowa.eu/Content/13660/8207-0001.pdf#page=1) · PL  
+   S. 1. Pasieka przywieziona z Debrzna i rozbieżne relacje o przyczynach strat. Brak wyniku badań rozstrzygającego sprawę. — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 20 grudnia 2026 r. Niezależna kronika lokalna. Teksty źródłowe w językach niemieckim i łacińskim omówiono po polsku. Daty gazet to daty publikacji. Pochodzenie reprodukcji podano pod skanami i w bibliografii. Obraz otwierający stronę powstał z pomocą AI. Stacja, pociąg, postacie i krajobraz są wyobrażone. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie drugie, 21 grudnia 2026 r. Niezależna kronika lokalna. Teksty źródłowe w językach niemieckim i łacińskim omówiono po polsku. Daty gazet to daty publikacji. Pochodzenie reprodukcji podano pod skanami i w bibliografii. Obraz otwierający stronę powstał z pomocą AI. Stacja, pociąg, postacie i krajobraz są wyobrażone. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
