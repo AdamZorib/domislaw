@@ -165,6 +165,8 @@ Pierwszy wiersz na stronie 15 jubileuszowego sprawozdania szkoły w Tczewie, 19
 
 Później Hinze uczył w Pinnow. Zmarł tam 16 lutego 1862 roku na serce, w kościele, w trakcie nabożeństwa, które sam prowadził. [127](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up)
 
+W samym Domisławiu 17 lutego 1841 roku na stałe zatrudniono nauczyciela Augusta Sommera. Urzędowa lista podaje, że był katolikiem. [147](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n323/mode/1up)
+
 ### Sąd, który nosił nazwę wsi
 
 Domisław miał własny sąd patrymonialny, czyli sąd właściciela dóbr nad mieszkańcami. Statystyka z 1839 roku wymienia w powiecie człuchowskim 46 takich sądów, także w Sierpowie, Krzemieniewie, Łoży i Uniechowie. [103](https://archive.org/details/bub_gb_rdVDAAAAcAAJ/page/n127/mode/1up) Sędzia nie urzędował jednak na miejscu. W 1836 roku ogłoszenia podpisywano w Czarnem, w 1848 w Rummelsburgu, dzisiejszym Miastku. [98](https://archive.org/details/bub_gb_vKwDAAAAcAAJ) [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ) Tam mieszkał Zernin, referendarz sądowy. W 1845 roku był sędzią nie tylko w Domisławiu, ale też w siedmiu innych majątkach, między innymi w Demmin i Gotzkau. [139](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up)
@@ -696,6 +698,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **14 IX 1832** — Ślub nauczyciela Augusta Hinzego i Wilhelmine Kaschke. [127](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up)
 
 **1836** — Sąd patrymonialny licytuje gospodarstwo Rehbronnów. [98](https://archive.org/details/bub_gb_vKwDAAAAcAAJ)
+
+**17 II 1841** — August Sommer zostaje na stałe nauczycielem. [147](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n323/mode/1up)
 
 **IV 1844** — Świerzb owiec. Miejscowość zamknięta dla handlu. [104](https://archive.org/details/pbc.gda.pl.Nr_019_74628/page/n1/mode/1up)
 
@@ -1512,6 +1516,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 146. [Dziennik Urzędowy WRN w Koszalinie, nr 4 z 6 IX 1952 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up) · PL  
    Uchwała Prezydium PRN w Człuchowie z sierpnia 1952 r. o obwodach głosowania, obwód 18, gmina Cierznie. — Odczyt ze skanu · XII 2026
+
+147. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1841](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n323/mode/1up) · DE  
+   Wykaz nauczycieli zatrudnionych w 1841 roku, nr 24: „August Sommer, Domslaff, Kreis Schlochau”, „definitiv”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
