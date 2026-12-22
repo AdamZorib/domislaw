@@ -549,6 +549,12 @@ W powojennej gminie Cierznie było osiem gromad. Przy trójce wydrukowano Domis
 
 Szczeciński Dziennik Wojewódzki, 5 sierpnia 1948 r. W prawej kolumnie zachowano starszą nazwę Domslaff. [60](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
+W styczniu 1947 roku ogłoszono w Szczecinie wykaz przedsiębiorstw, które przechodziły na własność państwa. Był w nim parowy tartak w Domisławiu. Właściciela nie wpisano, a zakładem zarządzała Dyrekcja Lasów Państwowych. Miesiąc później ten sam dziennik podał nazwę firmy, „Berliner Holzkantor”, poprawnie Holzkontor, czyli berlińskiej spółki drzewnej. Latem 1949 roku tartak figurował wśród nieczynnych. Kiedy przestał pracować, nie wiemy. [142](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) [143](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [144](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038538_106406156/page/n2/mode/1up)
+
+Leśnicy mieli wtedy jednostkę o nazwie Domisław. Od 1 marca 1950 roku była jednym z ośmiu nadleśnictw podległych nowemu biuru w Człuchowie. Komunikat nie podaje, gdzie stała jego siedziba. [145](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406177/page/n4/mode/1up)
+
+Przed wyborami do Sejmu w 1952 roku całą gminę Cierznie objęto jednym obwodem. Mieszkańcy Domisławia mieli głosować w Cierzniach, w siedzibie gminnej rady. [146](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
+
 W 1954 roku po sprawy rady gromadzkiej jeździło się do Sierpowa. Do wspólnego obszaru należały też Sokole i Krzemieniewo. Właśnie pod nazwą Sierpowo w słupskim oddziale archiwum znajduje się zespół 27/769/0 z lat 1955–1972. Tam warto szukać decyzji w sprawach wsi, zwłaszcza remontów dróg i szkoły. Opis zespołu nie podaje, w których protokołach wspomniano Domisław. [61](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=3) [65](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
 ![Wspólna rada dla sąsiednich wsi](assets/wioski.jpg)
@@ -785,9 +791,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1945** — Według historii gminy pracujący tu jeńcy i robotnicy przymusowi odzyskują wolność. [1](https://czarne.pl/solectwo-domislaw.html)
 
+**I 1947** — Tartak w wykazie przedsiębiorstw przejmowanych przez państwo. [142](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up)
+
 **15 III 1947** — Nazwa Domisław w Monitorze Polskim. [36](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=2)
 
 **5 VIII 1948** — Wykaz gminy Cierznie wymienia Domisław pod numerem 3. [60](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
+
+**1 III 1950** — Nadleśnictwo Domisław podlega biuru w Człuchowie. [145](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406177/page/n4/mode/1up)
 
 **5 X 1954** — Domisław w granicach gromady Sierpowo. [61](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=3)
 
@@ -1487,6 +1497,21 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 141. [Posener Zeitung, nr 131 z 9 VI 1869 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up) · DE  
    Korespondencja z Gdańska z 5 czerwca, za „Danziger Zeitung”: „Drainage-Genossenschaft zu Breitenfelde-Domslaw”, 6300 mórg, „das erste im preußischen Staate”. — Odczyt ze skanu · XII 2026
+
+142. [Szczeciński Dziennik Wojewódzki, nr 1 z 14 I 1947 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) · PL  
+   Poz. 7, s. 9, czwarty wykaz przedsiębiorstw przechodzących na własność państwa, nr 1088: „Tartak, Domslaff. Domisław”. — Odczyt ze skanu · XII 2026
+
+143. [Szczeciński Dziennik Wojewódzki, nr 3 z 14 II 1947 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) · PL  
+   Poz. 19, piąty wykaz przedsiębiorstw, nr 1652: „Berliner Holzkantor Domslaff”. — Odczyt ze skanu · XII 2026
+
+144. [Szczeciński Dziennik Wojewódzki, nr 11 z 1 VII 1949 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038538_106406156/page/n2/mode/1up) · PL  
+   Poz. 78, lista tartaków nieczynnych, nr 40: Domisław, „Berliner Holzkontor”. — Odczyt ze skanu · XII 2026
+
+145. [Szczeciński Dziennik Wojewódzki, nr 6 z 20 III 1950 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406177/page/n4/mode/1up) · PL  
+   Komunikat Rejonu Lasów Państwowych w Szczecinku o Biurze Zespołu Nadleśnictw w Człuchowie. — Odczyt ze skanu · XII 2026
+
+146. [Dziennik Urzędowy WRN w Koszalinie, nr 4 z 6 IX 1952 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up) · PL  
+   Uchwała Prezydium PRN w Człuchowie z sierpnia 1952 r. o obwodach głosowania, obwód 18, gmina Cierznie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
