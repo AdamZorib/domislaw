@@ -1721,7 +1721,7 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
    S. 653, poz. 42: termin 21 grudnia w sprawie „des Schulzengrundstücks Nro. 1. in Domslaff” zostaje odwołany („wird hierdurch aufgehoben”). — Odczyt ze skanu · XII 2026
 
 176. [Ludność w miejscowościach statystycznych, spis powszechny 2011](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) · PL  
-   Arkusz GUS, stan na 31 III 2011 r. Domisław, symbol 0742500: 373 osób, w tym 184 mężczyzn i 189 kobiet. — Odczyt danych · XII 2026
+   Arkusz GUS, stan na 31 III 2011 r. Domisław, symbol 0742500: 373 osoby, w tym 184 mężczyzn i 189 kobiet. — Odczyt danych · XII 2026
 
 177. [Raport o stanie Gminy Czarne za 2025 rok](https://bip.czarne.pl/pobierz/13669) · PL  
    S. 163, obraz 165. Domisław Górny: wiek i długość sieci, projekt nowego wodociągu. — Odczyt ze skanu · XII 2026
