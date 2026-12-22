@@ -413,6 +413,8 @@ Max Bernsten sprawdzał też odmiany żyta. We wrześniu 1893 roku obsiał kilka
 
 W majątku robiono też próby polowe. Becker z Domslaff porównał czternaście odmian ziemniaków, posadzonych 12 maja na piaszczystej glinie. Najwięcej dała odmiana „Präsident von Juncker”, 504 cetnary z hektara. Pogoda była zła, a niektóre odmiany chorowały. [221](https://www.digitale-sammlungen.de/de/view/bsb11661056?page=191) W 1901 roku stacja Domslaff wysyłała żyto do siewu pod własną nazwą: „Domslaffer Brillant”, 195 marek za tonę. [222](https://www.digitale-sammlungen.de/de/view/bsb12059057?page=415) W tym samym roku „Deutsche landwirtschaftliche Presse” poświęciła dobrom artykuł z ośmioma ilustracjami. Znamy tylko jego opis w bibliografii. Numer 45 z 1901 roku warto odszukać, bo mogą w nim być zdjęcia dworu i obór. [223](https://www.digitale-sammlungen.de/de/view/bsb12079260?page=98)
 
+We wsi mieszkał też wynalazca. 13 września 1911 roku złożono we Włoszech wniosek o patent Ferdinanda Zillmera z Domisławia. Chodziło o dodatek do siewnika rzędowego, który od razu przykrywał ziarno ziemią. W 1912 roku włoska gazeta urzędowa ogłosiła, że patent przyznano, na jeden rok. Kim był Zillmer i czy urządzenie ktoś produkował, nie wiemy. [241](https://archive.org/details/19120910_214/page/n9)
+
 W 1896 roku Bernsten zaszczepił swoje stado przeciw różycy, groźnej chorobie świń. Zastrzyki robił powiatowy weterynarz Peters z Człuchowa. W trzech turach dostało je 445 zwierząt, dziewięć z nich padło. Właściciel opisał próbę w prasie rolniczej, a pismo weterynaryjne streściło artykuł i wytknęło, że nie wszystkie padłe sztuki zbadano. Do lata 1898 roku zaszczepił inną surowicą, Lorenza, ponad dwa tysiące świń. Według sprawozdania ze zjazdu hodowców tym razem nie stracił żadnej. [110](https://archive.org/details/deutsche-tierarztliche-wochenschrift-5.1897) [111](https://archive.org/details/deutsche-tierarztliche-wochenschrift-6.1898/page/n364/mode/1up)
 
 Bernsten lubił spory. W 1897 roku w długiej serii artykułów zaatakował wielkie towarzystwo ubezpieczające od gradu, choć sam był jego członkiem. Zarzucał mu, że sprzyja małym rolnikom kosztem dużych i za dużo wydaje na zarząd. Pismo ubezpieczycieli odpowiedziało, że wymyśla „wszystko, co możliwe i niemożliwe”. [232](https://www.digitale-sammlungen.de/de/view/bsb11850630?page=101)
@@ -990,6 +992,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1911** — Pieniądze na drogę do Krzemieniewa. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up)
 
 **1911** — Szkoła ma jednego nauczyciela. [130](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
+
+**13 IX 1911** — Wniosek o włoski patent Ferdinanda Zillmera na dodatek do siewnika. [241](https://archive.org/details/19120910_214/page/n9)
 
 **13 IX 1912** — Następca tronu rusza stąd konno na manewry. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1/mode/1up)
 
@@ -2073,6 +2077,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 240. [Georg Liebscher, Anbau-Versuche mit verschiedenen Roggensorten, 1896](https://www.digitale-sammlungen.de/de/view/bsb11795085?page=38) · DE  
    S. 32, próba nr 13: Bernsten, dominium Domslaff. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+241. [Gazzetta Ufficiale del Regno d’Italia, nr 214, 10 IX 1912](https://archive.org/details/19120910_214/page/n9) · IT  
+   S. 5294, wykaz patentów rolniczych: „Zillmer Ferdinando, a Domslaff (Germania)”, wniosek z 13 IX 1911 r., nr rejestru 119841. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
