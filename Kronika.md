@@ -303,6 +303,8 @@ W grudniu 1895 roku gazeta z Grudziądza ogłosiła, że agentem pocztowym zos
 
 Kilka tygodni po pożarze zarząd dóbr poprosił o przesunięcie drogi biegnącej przy podwórzu majątku w stronę Heinrichswalde, dzisiejszego Uniechowa. Miała się odsunąć o około 18 metrów. Wniosek ogłosił 1 maja 1893 roku naczelnik okręgu Retzlaff z sąsiedniego Falkenwalde. Mieszkańcy mieli cztery tygodnie na sprzeciw. Powodu nie podano, nie wiemy też, czy drogę przełożono. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up)
 
+Pod koniec grudnia 1893 roku wśród inwentarza na folwarku Domslaff wybuchła pryszczyca. Na targi w Czarnem nie wolno było przyprowadzać bydła ani świń. Stacja w Czarnem nie mogła też przyjmować do transportu bydła, świń i owiec. [140](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_001_246640/page/n4/mode/1up)
+
 Bernsten był znanym hodowcą. W październiku 1892 roku, pół roku przed pożarem, minister rolnictwa przyznał mu za bydło nagrodę państwową, żelazny medalion z wizerunkami krów. W tym samym miesiącu założyciele nowego niemieckiego związku hodowców świń powierzyli mu, wraz z innymi, przygotowanie statutu. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_237_245993/page/n1/mode/1up) [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_242_245998/page/n2/mode/1up)
 
 W 1896 roku Bernsten zaszczepił swoje stado przeciw różycy, groźnej chorobie świń. Zastrzyki robił powiatowy weterynarz Peters z Człuchowa. W trzech turach dostało je 445 zwierząt, dziewięć z nich padło. Właściciel opisał próbę w prasie rolniczej, a pismo weterynaryjne streściło artykuł i wytknęło, że nie wszystkie padłe sztuki zbadano. Do lata 1898 roku zaszczepił inną surowicą, Lorenza, ponad dwa tysiące świń. Według sprawozdania ze zjazdu hodowców tym razem nie stracił żadnej. [110](https://archive.org/details/deutsche-tierarztliche-wochenschrift-5.1897) [111](https://archive.org/details/deutsche-tierarztliche-wochenschrift-6.1898/page/n364/mode/1up)
@@ -716,6 +718,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **16 III 1893** — Pożar dwóch stajni w majątku Bernstena. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.068.10132728/page/n2/mode/1up)
 
 **V 1893** — Wniosek o odsunięcie drogi od podwórza majątku. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up)
+
+**XII 1893** — Pryszczyca na folwarku, zakaz spędu zwierząt na targi w Czarnem. [140](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_001_246640/page/n4/mode/1up)
 
 **7 V 1894** — Początek agencji pocztowej. [78](https://archive.org/details/pbc.gda.pl.Nr_19_75110/page/n14/mode/1up)
 
@@ -1473,6 +1477,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 139. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1845](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up) · DE  
    S. 67, wykaz sędziów patrymonialnych z 14 lutego 1845 r., poz. 17: Zernin, Domslaff i siedem innych miejsc. — Odczyt ze skanu · XII 2026
+
+140. [Der Gesellige, nr 1 z 1894 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_001_246640/page/n4/mode/1up) · DE  
+   Wiadomość z Prechlau (Przechlewo) z 30 grudnia 1893 roku: „Unter dem Viehbestande des Vorwerks Domslaff ist die Maul- und Klauenseuche ausgebrochen”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
