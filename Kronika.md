@@ -135,6 +135,12 @@ W 1876 roku Max trafił do klasy oznaczonej rzymską piątką. Gdy w następny
 
 Pierwszy wiersz na stronie 15 jubileuszowego sprawozdania szkoły w Tczewie, 1902 r. Skrót Rittergutsbes. odnosi się do ojca ucznia. [54](https://kpbc.umk.pl/Content/217556/PDF/dirschau_programm_1902_330_002.pdf#page=15)
 
+### Ślub młodego nauczyciela
+
+14 września 1832 roku w Domisławiu wzięli ślub August Gottlieb Hinze i Wilhelmine Kaschke. On miał dziewiętnaście lat. Był nauczycielem i kościelnym w Groß Herzberg w powiecie szczecineckim. Ona miała dwadzieścia jeden lat, urodziła się w Peterswalde w powiecie człuchowskim, gdzie jej ojciec uczył w szkole. Dlaczego pobrali się właśnie tutaj, rodowód rodziny nie wyjaśnia. [127](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up)
+
+Później Hinze uczył w Pinnow. Zmarł tam 16 lutego 1862 roku na serce, w kościele, w trakcie nabożeństwa, które sam prowadził. [127](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up)
+
 ### Sąd, który nosił nazwę wsi
 
 Domisław miał własny sąd patrymonialny, czyli sąd właściciela dóbr nad mieszkańcami. Statystyka z 1839 roku wymienia w powiecie człuchowskim 46 takich sądów, także w Sierpowie, Krzemieniewie, Łoży i Uniechowie. [103](https://archive.org/details/bub_gb_rdVDAAAAcAAJ/page/n127/mode/1up) Sędzia nie urzędował jednak na miejscu. W 1836 roku ogłoszenia podpisywano w Czarnem, w 1848 w Rummelsburgu, dzisiejszym Miastku. [98](https://archive.org/details/bub_gb_vKwDAAAAcAAJ) [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ)
@@ -629,6 +635,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1828** — Wiadomość o kamiennych grobach w lesie. [118](https://archive.org/details/jahresberichtvo00kunsgoog/page/n348/mode/1up)
 
+**14 IX 1832** — Ślub nauczyciela Augusta Hinzego i Wilhelmine Kaschke. [127](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up)
+
 **1836** — Sąd patrymonialny licytuje gospodarstwo Rehbronnów. [98](https://archive.org/details/bub_gb_vKwDAAAAcAAJ)
 
 **IV 1844** — Świerzb owiec. Miejscowość zamknięta dla handlu. [104](https://archive.org/details/pbc.gda.pl.Nr_019_74628/page/n1/mode/1up)
@@ -849,6 +857,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Kazimiera Müller** — List do gazety · 1992
 
 **Ryszard Borko** — Kaplica i cmentarz · 1991, 2002
+
+**August Hinze i Wilhelmine Kaschke** — Ślub · 1832
 
 **Andreas i Appollonia Rehbronn** — Gospodarstwo nr 8 · 1836
 
@@ -1358,6 +1368,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 126. [Adolf Ludin, Die Wasserkräfte, t. 1](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up) · DE  
    Berlin 1913, s. 364, ryc. 179, plan sieci elektrowni Lottin; s. 368, stan z 1 lipca 1906 r. Ten sam plan: „Elektrotechnische Zeitschrift”, 24 X 1907, s. 1028. Przy Domslaf brak znaku transformatora. — Odczyt ze skanu · XII 2026
+
+127. [Deutsches Geschlechterbuch, t. 145 · Hinze 2](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up) · DE  
+   Pommersches Geschlechterbuch, t. 7, Limburg 1967, s. 74–75. Ślub Augusta Gottlieba Hinzego i Wilhelmine Kaschke, Domslaff 14 IX 1832. Opracowanie genealogiczne, metryki nie widzieliśmy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
