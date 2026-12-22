@@ -567,6 +567,10 @@ W styczniu 1947 roku ogłoszono w Szczecinie wykaz przedsiębiorstw, które prze
 
 Leśnicy mieli wtedy jednostkę o nazwie Domisław. Od 1 marca 1950 roku była jednym z ośmiu nadleśnictw podległych nowemu biuru w Człuchowie. Komunikat nie podaje, gdzie stała jego siedziba. [145](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406177/page/n4/mode/1up)
 
+Latem 1962 roku lasom w województwie zagroziły dwa gatunki motyli, strzygonia chojnówka i poproch cetyniak. Ich gąsienice żerują na sosnach. Uchwała z 1 sierpnia zakazała wtedy polowań na dziki, także w obwodzie 115 w nadleśnictwie Domisław. Jesienią pozwolono polować na polach, ale tylko do końca listopada. [154](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038477_106116201/page/n0/mode/1up) [155](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106116205/page/n0/mode/1up)
+
+W 1966 roku do nadleśnictwa Domisław należały dwa grodziska w Krępsku, wpisane wtedy do rejestru zabytków. Przy jednym z nich urzędnik napisał „w Domisławiu”. To jeszcze nie dowód, że biuro stało we wsi. [156](https://archive.org/details/jbc.bj.uj.edu.pl.0019_NDIGCZAS038477_106116375/page/n5/mode/1up)
+
 Przed wyborami do Sejmu w 1952 roku całą gminę Cierznie objęto jednym obwodem. Mieszkańcy Domisławia mieli głosować w Cierzniach, w siedzibie gminnej rady. [146](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
 
 W 1954 roku po sprawy rady gromadzkiej jeździło się do Sierpowa. Do wspólnego obszaru należały też Sokole i Krzemieniewo. Właśnie pod nazwą Sierpowo w słupskim oddziale archiwum znajduje się zespół 27/769/0 z lat 1955–1972. Tam warto szukać decyzji w sprawach wsi, zwłaszcza remontów dróg i szkoły. Opis zespołu nie podaje, w których protokołach wspomniano Domisław. [61](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=3) [65](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
@@ -594,6 +598,12 @@ Był to trzeci wielki pożar w pegeerach województwa w ciągu pięciu dni, po
 ### Od gorzelni do świetlicy
 
 W 1970 roku wieś liczyła 472 mieszkańców. W opisie lat siedemdziesiątych pojawiają się sklep GS, podstawówka, Międzykółkowa Baza Maszynowa i PGR z gorzelnią. Gospodarstwo państwowe użytkowało 947 hektarów, indywidualni rolnicy 497. W bazie wypożyczano sprzęt do uprawy i transportu. [1](https://czarne.pl/solectwo-domislaw.html)
+
+Gorzelnia pracowała już wiosną 1961 roku. Znalazła się wtedy na liście zakładów, do których wolno było wywozić ziemniaki z pól zagrożonych mątwikiem, szkodnikiem korzeni. [153](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153/page/n5/mode/1up)
+
+W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać usługi dla całej okolicy. Pod Czarnem wskazano dwie, Domisław i Wyczechy. W takiej wsi przewidywano między innymi ośmioklasową szkołę, przedszkole, ośrodek zdrowia, pocztę, wodociąg i bazę maszynową. To był plan. Szkoła w Domisławiu miała w 1986 roku cztery klasy. [157](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
+
+PGR Domisław utrzymywał też drogę do gospodarstwa Sokole III. Tak zapisano w spisie według stanu z końca 1966 roku. Gdzie dokładnie leżało Sokole III, wykaz nie podaje. [158](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up)
 
 W 1988 roku wśród kandydujących do rady wymieniono Grażynę Jastrzębowską, nauczycielkę miejscowej szkoły podstawowej. W wykazie dróg z tego samego roku osobną pozycję zajmuje droga z Domisławia Dolnego do Domisławia. W lipcu 1989 roku drużyna wsi pojechała do Sokola na turniej z udziałem ośmiu wsi. [39](https://bibliotekacyfrowa.eu/Content/4628/Image001.pdf#page=10) [40](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [41](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
 
@@ -830,6 +840,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 III 1950** — Nadleśnictwo Domisław podlega biuru w Człuchowie. [145](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406177/page/n4/mode/1up)
 
 **5 X 1954** — Domisław w granicach gromady Sierpowo. [61](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=3)
+
+**IV 1961** — Gorzelnia PGR na liście zakładów przyjmujących zagrożone ziemniaki. [153](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153/page/n5/mode/1up)
+
+**1 VIII 1962** — Zakaz polowań na dziki w nadleśnictwie Domisław. [154](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038477_106116201/page/n0/mode/1up)
+
+**19 IV 1967** — Domisław wśród wsi wybranych do rozbudowy usług. [157](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
 **19 X 1967** — „Głos Słupski” opisuje pożar stodoły PGR i straty 900 tysięcy złotych. [62](https://bibliotekacyfrowa.eu/Content/66946/PDF/72777.pdf#page=3)
 
@@ -1566,6 +1582,24 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 152. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens, s. 101 i 157–158](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) · DE  
    „Zeitschrift des Westpreußischen Geschichtsvereins”, z. 74, 1938. Kościoły dekanatu czarneńskiego w 1617 roku i Domslaff w rejestrze podatkowym z 1682 roku. Samych rejestrów i wizytacji nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+153. [Dziennik Urzędowy WRN w Koszalinie, nr 4 z 15 IV 1961 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153/page/n5/mode/1up) · PL  
+   Wykaz zakładów, do których wolno było wywozić ziemniaki zagrożone mątwikiem. Wśród nich gorzelnia PGR Domisław. — Odczyt ze skanu · XII 2026
+
+154. [Dziennik Urzędowy WRN w Koszalinie, nr 9 z 18 IX 1962 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038477_106116201/page/n0/mode/1up) · PL  
+   Poz. 45, uchwała z 1 VIII 1962 r. o zakazie polowań na dziki. Obwód 115, nadleśnictwo Domisław. — Odczyt ze skanu · XII 2026
+
+155. [Dziennik Urzędowy WRN w Koszalinie, nr 11 z 3 XI 1962 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106116205/page/n0/mode/1up) · PL  
+   Zmiana zakazu polowań na dziki: polowania na polach do 30 XI, pełny zakaz od 1 XII. — Odczyt ze skanu · XII 2026
+
+156. [Dziennik Urzędowy WRN w Koszalinie, nr 18 z 15 XII 1966 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0019_NDIGCZAS038477_106116375/page/n5/mode/1up) · PL  
+   Poz. 148, wykaz zabytków, nr 116 i 117: dwa grodziska w Krępsku, decyzje nr 594 i 595 z 11 III 1966 r. Jako właściciel Nadleśnictwo Państwowe Domisław. — Odczyt ze skanu · XII 2026
+
+157. [Dziennik Urzędowy WRN w Koszalinie, nr 6 z 1 VII 1967 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up) · PL  
+   Poz. 27, uchwała Prezydium WRN nr 65/965/67 z 19 IV 1967 r. o sieci osadniczej. Załącznik 1 z wykazem miejscowości na s. 2, załącznik 2 z wykazem urządzeń na s. 4–5. — Odczyt ze skanu · XII 2026
+
+158. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 15 II 1968 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up) · PL  
+   Poz. 11, wykaz dróg lokalnych i zakładowych według stanu z 31 XII 1966 r. Drogi zakładowe powiatu człuchowskiego, nr 53–59. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
