@@ -54,7 +54,7 @@ Hermann Freytag odnalazł obie nazwy w wykazie ordynacji. Nadziejewo występuje 
 
 W 1621 roku dożywotnie prawa do wsi otrzymali miecznik pruski Andrzej Zalewski i Katarzyna z Konarskich. Sumariusz Metryki Koronnej zapisuje nazwisko miecznika jako *Zaleski*. W Warszawie 12 grudnia 1635 roku król nadał mu spustoszoną wojną wieś w dwudziestoletnią dzierżawę, z zachowaniem praw dożywotnich. [1](https://czarne.pl/solectwo-domislaw.html) [5](https://www.agad.gov.pl/inwentarze/4SumariuszMK182.pdf#page=6)
 
-Odrębność wsi widać też w lustracjach, czyli spisach dóbr królewskich. W 1565 roku Domisław należał do starostwa hamersztyńskiego razem z Czarnem, Nadziejewem i Falkenwalde. W latach 1624 i 1765 zapisano go już osobno, jako wieś oddaną w wieczystą dzierżawę. Znamy te wpisy z niemieckiego opracowania z 1938 roku. [119](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up)
+Odrębność wsi widać też w lustracjach, czyli spisach dóbr królewskich. W 1565 roku Domisław należał do starostwa hamersztyńskiego razem z Czarnem, Nadziejewem, Falkenwalde i opustoszałą już Dembienitzą. W latach 1624 i 1765 zapisano go już osobno, jako wieś oddaną w wieczystą dzierżawę. Znamy te wpisy z niemieckiego opracowania z 1938 roku. [119](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up)
 
 | gburów | zagrodników | wadium |
 |---:|---:|---:|
@@ -329,6 +329,8 @@ Początek trzeciej szpalty. Dwa wiersze kończą zdanie o sprzedaży dóbr Gust
 
 Jeszcze w 1903 roku właścicielem był Max Bernsten. Bank nabył więc dobra między 1903 a 1906 rokiem, a dokładną datę mogą przynieść akta z Piły. Schreiber lub jego następcy nie utrzymali majątku długo. W grudniu 1917 roku Domisław wymieniono wśród dóbr powiatu, które w ostatnim czasie zmieniły właściciela. Z kolei przy dacie budowy pałacu w Górnym brak dokumentu wskazującego inwestora. Cztery lata dzielą wiadomość o transakcji od podanego przez gminę roku budowy. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [23](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=36&_Seria_delta=100&_Seria_id_serii=486248&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3) [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1/mode/1up) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35)
 
+Plan sieci elektrowni Lottin nad Gwdą, według stanu z 1 lipca 1906 roku, nie pokazuje w Domisławiu transformatora. Miały je między innymi Nadziejewo i Bińcze. To nie dowodzi, że prądu nie było we wsi później. [126](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
+
 ### Następca tronu wsiada na konia
 
 W piątek 13 września 1912 roku o wpół do ósmej rano następca tronu Wilhelm wyjechał samochodem z poligonu pod Czarnem. W Domisławiu przesiadł się na konia i poprowadził swój pułk huzarów na manewry pod Biskupnicę. Wcześniejsze dni spędził w kwaterze, przeziębiony. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1/mode/1up)
@@ -353,7 +355,7 @@ Molkerei-Zeitung, 18 sierpnia 1916 r. Ogłoszenie 6193. [117](https://archive.or
 
 W czasie pierwszej wojny światowej armia ogłaszała listy żołnierzy zabitych, rannych i zaginionych. W indeksie do nich przy Domisławiu są 73 wpisy z lat 1914–1919. To mniej więcej pięćdziesiąt osób, bo niektórzy wracają kilka razy. 32 wpisy mówią o ranach, 17 o śmierci, 12 o zaginięciu, 10 o niewoli, a dwa o powrocie. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
 
-Przy nazwisku podawano z reguły miejsce urodzenia. Nie wiemy więc, kto z tych ludzi nadal mieszkał we wsi. Data w tabeli to dzień wydania listy, a nie dzień śmierci. Od grudnia 1916 roku do końca 1918 roku nie drukowano oddziałów. Nie jest to też na pewno pełny spis poległych. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+Przy nazwisku podawano z reguły miejsce urodzenia. Nie wiemy więc, kto z tych ludzi nadal mieszkał we wsi. Data w tabeli to dzień wydania listy, a nie dzień śmierci. Od grudnia 1916 roku do listopada 1918 roku nie drukowano oddziałów. Nie jest to też na pewno pełny spis poległych. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 *Polegli i zmarli urodzeni w Domisławiu, według list strat*
 
@@ -385,7 +387,7 @@ Otto Pommerening, urodzony 21 sierpnia 1894 roku, trafił na listę pod błędny
 
 Trzy listy strat, z 28 XI 1916, 22 I 1917 i 28 II 1918 r. Na dole dopisek Ausgetauscht, wymieniony. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
 
-Hugo Nitz, urodzony w Domisławiu 15 października 1884 roku, był synem nauczyciela. Jego ojcem był najpewniej August Nitz, który uczył tu w 1887 roku. Hugo zdał maturę w Szczecinku w 1903 roku. W sierpniu 1915 roku ogłoszono, że zaginął jako zastępca oficera w 20. rezerwowym pułku piechoty. Rok później był już na liście jeńców. Ta sama data urodzenia w obu źródłach pokazuje, że chodzi o jednego człowieka. W dwóch wpisach wieś nazwano *Damschlaff*, dlatego nie ma ich wśród policzonych 73. [124](https://des.genealogy.net/eingabe-verlustlisten/search) [125](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20) [15](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
+Hugo Nitz, urodzony w Domisławiu 15 października 1884 roku, był synem nauczyciela. Jego ojcem był najpewniej August Nitz, który uczył tu w 1887 roku. Hugo zdał maturę w Szczecinku w 1903 roku. Ojciec uczył wtedy w szkole w Nass-Glienke. W sierpniu 1915 roku ogłoszono, że zaginął jako zastępca oficera w 20. rezerwowym pułku piechoty. Rok później był już na liście jeńców. Ta sama data urodzenia w obu źródłach pokazuje, że chodzi o jednego człowieka. W dwóch wpisach wieś nazwano *Damschlaff*, dlatego nie ma ich wśród policzonych 73. [124](https://des.genealogy.net/eingabe-verlustlisten/search) [125](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20) [15](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
 
 ### Dwa domy, dwie daty
 
@@ -1353,6 +1355,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 125. [Gimnazjum w Szczecinku, sprawozdanie za rok 1903/04](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20) · DE  
    S. 20, maturzyści z Wielkanocy 1903, nr 1. Hugo Nitz, urodzony w Domslaff 15 X 1884 r. — Odczyt ze skanu · XII 2026
+
+126. [Adolf Ludin, Die Wasserkräfte, t. 1](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up) · DE  
+   Berlin 1913, s. 364, ryc. 179, plan sieci elektrowni Lottin; s. 368, stan z 1 lipca 1906 r. Ten sam plan: „Elektrotechnische Zeitschrift”, 24 X 1907, s. 1028. Przy Domslaf brak znaku transformatora. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
