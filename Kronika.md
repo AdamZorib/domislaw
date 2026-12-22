@@ -112,7 +112,7 @@ W czasach Aleksandra Unruha, ostatniego starosty hamersztyńskiego, wieś miała
 
 Skąd Unruh miał Domisław, widać w rejestrach królewskiej kancelarii. Pisarz notował w nich w kilku słowach każdy dokument z pieczęcią. 28 grudnia 1738 roku zapisał zgodę dla Mikołaja Weyhera, królewskiego podpułkownika, na odstąpienie Domisławia synowi. Imienia syna nie podał. To najpewniej ten sam Mikołaj, który w 1751 roku uwolnił Zalewskich, choć mógł to być też syn. [186](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2026/pages/PL_1_4_3-26_0081.htm)
 
-17 czerwca 1766 roku król pozwolił Ernstowi Weyherowi odstąpić wieś Domisław małżonkom Wedelstedtom, Michałowi i Annie z domu Kalckreyter. Ernst mógł być owym synem Mikołaja, ale żaden z wpisów tego nie mówi. [183](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0079.htm)
+W 1762 roku wieś miał Ernst Teodor Weyher. 20 lutego król pozwolił mu odstąpić ją małżonkom Wedelstedtom. [187](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0298.htm) Zgodę powtórzono 17 czerwca 1766 roku. Czemu trzeba było dwóch, nie wiemy. Wedelstedt nazywał się Ernst Michał, a jego żona Anna była z domu Kalckreuth. Drugi wpis podaje „Kalckreyter”. Ernst Teodor mógł być owym synem Mikołaja, ale żaden z wpisów tego nie mówi. [183](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0079.htm)
 
 Osobno liczono pięć włók we wsi. 31 stycznia 1766 roku dostał je Sabin Mańkowski, bo po śmierci ostatnich posiadaczy były wolne. Już 9 sierpnia król pozwolił mu oddać je Wedelstedtom. W styczniu 1767 roku kancelaria zawiadomiła o tym Komisję Skarbową. Pięć włók miał tu w 1565 roku sołtys. Czy chodzi o tę samą ziemię, wpisy nie mówią. [183](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0079.htm) [182](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0123.htm)
 
@@ -805,9 +805,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1751** — Uwolnienie rodziny Zalewskich z poddaństwa. [1](https://czarne.pl/solectwo-domislaw.html)
 
+**20 II 1762** — Ernst Teodor Weyher może odstąpić Domisław Wedelstedtom. [187](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0298.htm)
+
 **31 I 1766** — Pięć włók w Domisławiu dla Sabina Mańkowskiego. [183](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0079.htm)
 
-**17 VI 1766** — Ernst Weyher może odstąpić wieś Wedelstedtom. [183](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0079.htm)
+**17 VI 1766** — Druga zgoda na odstąpienie wsi Wedelstedtom. [183](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0079.htm)
 
 **18 V 1768** — Wedelstedtowie mogą odstąpić wieś Aleksandrowi Unruhowi i jego żonie. [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm)
 
@@ -1056,11 +1058,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Mikołaj Wejher** — Posiadacz wsi · 1738, 1751
 
-**Ernst Weyher** — Odstąpił wieś · 1766
+**Ernst Teodor Weyher** — Odstępował wieś · 1762, 1766
 
 **Sabin Mańkowski** — Pięć włók · 1766
 
-**Michał i Anna Wedelstedtowie** — Posiadacze wsi · 1766–1768
+**Ernst Michał i Anna Wedelstedtowie** — Posiadacze wsi · 1762–1768
 
 **Maria Anna Wilhelmina Unruh** — Z domu Berlepsch · 1768
 
@@ -1798,6 +1800,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 186. [Metryka Koronna, Sigillata 26, lata 1735–1746](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2026/pages/PL_1_4_3-26_0081.htm) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. K. 80–81, 28 XII 1738, zgoda dla Mikołaja Weyhera na odstąpienie Domisławia synowi. Tamże dwie podobne zgody na wsie Bielsk i Jabłowo. — Odczyt ze skanu · XII 2026
+
+187. [Metryka Koronna, Sigillata 29, lata 1757–1763](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0298.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. S. 298, 20 II 1762, zgoda dla Ernsta Teodora Weyhera na odstąpienie Domisławia Wedelstedtom. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
