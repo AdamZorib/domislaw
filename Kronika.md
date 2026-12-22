@@ -167,7 +167,7 @@ Później Hinze uczył w Pinnow. Zmarł tam 16 lutego 1862 roku na serce, w ko
 
 ### Sąd, który nosił nazwę wsi
 
-Domisław miał własny sąd patrymonialny, czyli sąd właściciela dóbr nad mieszkańcami. Statystyka z 1839 roku wymienia w powiecie człuchowskim 46 takich sądów, także w Sierpowie, Krzemieniewie, Łoży i Uniechowie. [103](https://archive.org/details/bub_gb_rdVDAAAAcAAJ/page/n127/mode/1up) Sędzia nie urzędował jednak na miejscu. W 1836 roku ogłoszenia podpisywano w Czarnem, w 1848 w Rummelsburgu, dzisiejszym Miastku. [98](https://archive.org/details/bub_gb_vKwDAAAAcAAJ) [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ)
+Domisław miał własny sąd patrymonialny, czyli sąd właściciela dóbr nad mieszkańcami. Statystyka z 1839 roku wymienia w powiecie człuchowskim 46 takich sądów, także w Sierpowie, Krzemieniewie, Łoży i Uniechowie. [103](https://archive.org/details/bub_gb_rdVDAAAAcAAJ/page/n127/mode/1up) Sędzia nie urzędował jednak na miejscu. W 1836 roku ogłoszenia podpisywano w Czarnem, w 1848 w Rummelsburgu, dzisiejszym Miastku. [98](https://archive.org/details/bub_gb_vKwDAAAAcAAJ) [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ) Tam mieszkał Zernin, referendarz sądowy. W 1845 roku był sędzią nie tylko w Domisławiu, ale też w siedmiu innych majątkach, między innymi w Demmin i Gotzkau. [139](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up)
 
 W lutym 1836 roku sąd wystawił na przymusową sprzedaż gospodarstwo nr 8. Trzymali je w wieczystej dzierżawie Andreas Rehbronn i jego żona Appollonia z domu Kluck. Wyceniono je na 500 talarów. Pierwszy termin, 18 marca, okazał się pomyłką w druku. W sprostowaniu przesunięto go na 18 maja. [98](https://archive.org/details/bub_gb_vKwDAAAAcAAJ)
 
@@ -1470,6 +1470,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 138. [Eugen Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 1](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n1151/mode/1up) · DE  
    Hildburghausen 1848, s. 1126. „Domslaw”, powiat Schlochau, wieś, 8 domów i 50 mieszkańców. Leksykon korzystał ze starszych wykazów, więc liczby mogą być wcześniejsze. — Odczyt ze skanu · XII 2026
+
+139. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1845](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up) · DE  
+   S. 67, wykaz sędziów patrymonialnych z 14 lutego 1845 r., poz. 17: Zernin, Domslaff i siedem innych miejsc. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
