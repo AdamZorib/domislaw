@@ -113,6 +113,8 @@ W części opisowej tej samej książki Domisław stoi obok dóbr hamersztyński
 
 Jak królewska domena trafiła do hrabiego? Goldbeck wyjaśnia to kilka stron wcześniej. Po rozbiorze w zamku w Czarnem urządzono urząd królewskich dóbr. W 1787 roku król pruski oddał zamek i kilka miejscowości Unruhowi, bo dawny starosta potrafił dowieść, że kupił je za własne pieniądze. Czy dotyczyło to także Domisławia, książka nie mówi. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up)
 
+Domisław należał do Unruha już wcześniej. Pruska lista właścicieli z 1774 roku zapisuje go jako jego dobra, trzynaście lat przed zwrotem zamku. Dawny starosta hamersztyński, hrabia von Unruh, miał wtedy 52 lata i mieszkał w Warszawie. Lista podaje przy nim imię Uhland. Opracowanie historyków gminy nazywa ostatniego starostę Aleksandrem. Najpewniej chodzi o tego samego człowieka, ale skąd różnica imion, nie wiemy. [137](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27) [1](https://czarne.pl/solectwo-domislaw.html)
+
 Goldbeck podaje więc kościół jeszcze w 1789 roku, choć według Sikorry zniesiono go po przejściu pod panowanie pruskie. Nie wiemy, czy budynek wtedy stał, czy autor przepisał starsze dane. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
 
 ![Dobra hrabiego Unruha](assets/gold77.webp)
@@ -669,6 +671,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1772–1773** — Domslau w dwóch zestawieniach katastru. [7](https://www.odessa3.org/collections/land/wprussia/)
 
+**1774** — Domisław na liście właścicieli jako dobra hrabiego Unruha, dawnego starosty. [137](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27)
+
 **1787** — Dzierżawa ziemi plebańskiej. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
 
 **1789** — Domslav u Goldbecka: 22 dymy, właścicielem hrabia Unruh. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up)
@@ -872,6 +876,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Mikołaj Wejher** — Dokument z Gdańska · 1751
 
 **Aleksander Unruh** — Starosta · XVIII w.
+
+**hrabia Uhland von Unruh** — Lista właścicieli · 1774
 
 **Eva Bryhllin** — Kataster · 1772–1773
 
@@ -1453,6 +1459,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 136. [Szczeciński Dziennik Wojewódzki, 1947, nr 7, poz. 41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) · PL  
    28 IV 1947. Ogłoszenie Urzędu Wojewódzkiego z 6 III o nazwach miejscowości powiatu człuchowskiego. S. 251, l.p. 16: „Domisław, -wia, domisławski, Domslaff”. — Odczyt ze skanu · XII 2026
+
+137. [Max Bär, Der Adel und der adlige Grundbesitz in Polnisch-Preussen zur Zeit der preussischen Besitzergreifung](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27) · DE  
+   Lipsk 1911, s. 16, poz. 363. Lista właścicieli z powiatu chojnickiego, sporządzona w 1774 roku przez landrata von Weihera. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
