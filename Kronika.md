@@ -52,6 +52,8 @@ Określenie *fabri* można tu odczytać jako kowali, choć ma też szersze znacz
 
 11 marca 1591 roku Joachim Fabricius ze Słupska otrzymał ordynację jako ewangelicki pastor kościołów w Nadziejewie i Domisławiu. Siedem lat wcześniej zapisał się na uniwersytet we Frankfurcie nad Odrą. W Nadziejewie zastąpił najpewniej Christopha Crügera, ordynowanego w 1585 roku. Przy Crügerze Domisławia nie wymieniono. [114](https://archive.org/details/archiv-fuer-reformationsgeschichte_1912-1913_10/page/n373/mode/1up) Siedemnastowieczny drewniany kościół św. Katarzyny znamy już jako katolicką filię Czarnego. Miał główny ołtarz i obrazy ukrzyżowanego Chrystusa oraz Matki Bolesnej. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79) [1](https://czarne.pl/solectwo-domislaw.html) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
 
+W 1617 roku arcybiskup Wawrzyniec Gembicki zaliczył kościół w Domisławiu do dekanatu w Czarnem, razem z osiemnastoma innymi. [152](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+
 W 1653 roku dożywotnim posiadaczem wsi był Andrzej Galimski, który gruntownie naprawił kościół. W gminnym zarysie jego nazwisko brzmi Galijski. Opis z 1695 roku pozwala policzyć, co należało się plebanowi. Dzierżawa czterech włók przynosiła 44 złote rocznie, dwie gęsi i cztery kury. Gospodarze dawali po dwa korce żyta, chałupnicy po dwie kury. Bogatsi dokładali przy kolędzie kiełbasę i bochenek białego chleba, a na Wielkanoc każda rodzina dziesięć jaj. Nabożeństwo odprawiał zwykle co trzecią niedzielę dziekan przyjeżdżający z Czarnego. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [1](https://czarne.pl/solectwo-domislaw.html)
 
 ![Hansfelde i Domslaff](assets/pastor.jpg)
@@ -62,13 +64,15 @@ Hermann Freytag odnalazł obie nazwy w wykazie ordynacji. Nadziejewo występuje 
 
 W 1621 roku dożywotnie prawa do wsi otrzymali miecznik pruski Andrzej Zalewski i Katarzyna z Konarskich. Sumariusz Metryki Koronnej zapisuje nazwisko miecznika jako *Zaleski*. W Warszawie 12 grudnia 1635 roku król nadał mu spustoszoną wojną wieś w dwudziestoletnią dzierżawę, z zachowaniem praw dożywotnich. [1](https://czarne.pl/solectwo-domislaw.html) [5](https://www.agad.gov.pl/inwentarze/4SumariuszMK182.pdf#page=6)
 
-Odrębność wsi widać też w lustracjach, czyli spisach dóbr królewskich. W 1565 roku Domisław należał do starostwa hamersztyńskiego razem z Czarnem, Nadziejewem, Falkenwalde i opustoszałą już Dembienitzą. W latach 1624 i 1765 zapisano go już osobno, jako wieś oddaną w wieczystą dzierżawę. Znamy te wpisy z niemieckiego opracowania z 1938 roku. [119](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up)
-
 | gburów | zagrodników | wadium |
 |---:|---:|---:|
 | 17 | 4 | 5000 zł |
 
 Wpis zobowiązywał dzierżawcę do osadzenia tych ludzi i wsparcia ich w odbudowie gospodarstw. Wadium było zabezpieczeniem umowy. 2 maja 1636 roku Zaleski wpisał do ksiąg grodzkich w Wałczu zobowiązanie, że wypełni wszystkie warunki odbudowy. Król potwierdził to w marcu 1637 roku. Sprawozdania z wykonania robót nie mamy. W 1695 roku mieszkał we wsi Henryk Wejher. [5](https://www.agad.gov.pl/inwentarze/4SumariuszMK182.pdf#page=6) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [1](https://czarne.pl/solectwo-domislaw.html)
+
+Domysław wymieniono też w rewizji z 1649 roku. Sprawdzano wtedy prawa do dzierżaw, które Władysław IV rozdał w Prusach w dobrach „woyną szwedzką spustoszałe”. Chodziło o wojnę sprzed potopu. Po tej rewizji obniżono w pruskich województwach nową kwartę, czyli podatek z dóbr królewskich. Znamy ją z katalogu rękopisów z 1917 roku. [151](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n221/mode/1up)
+
+Odrębność wsi widać też w lustracjach, czyli spisach dóbr królewskich. W 1565 roku Domisław należał do starostwa hamersztyńskiego razem z Czarnem, Nadziejewem, Falkenwalde i opustoszałą już Dembienitzą. W latach 1624 i 1765 zapisano go już osobno, jako wieś oddaną w wieczystą dzierżawę. Znamy te wpisy z niemieckiego opracowania z 1938 roku. [119](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up) Osobne karty Domysław ma też w rękopisie lustracji z 1664 roku. Tam trzeba szukać opisu wsi po potopie. [151](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n221/mode/1up) W rejestrze podatkowym z 1682 roku Domslaff stoi obok wsi szlacheckich. Autor opracowania uznał, że wieś była wtedy zapewne nadana komuś z łaski króla. [152](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
 ## 1700–1800 · Krawcowa, która prowadziła szkołę
 
@@ -687,9 +691,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **11 III 1591** — Ordynacja Joachima Fabriciusa. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79)
 
+**1617** — Kościół w Domisławiu w dekanacie czarneńskim. [152](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+
 **1624** — Lustracja zapisuje Domisław osobno, poza starostwem. [119](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up)
 
 **12 XII 1635** — Umowa o odbudowę gospodarstw. [5](https://www.agad.gov.pl/inwentarze/4SumariuszMK182.pdf#page=6)
+
+**1649** — Rewizja praw do królewszczyzn zniszczonych wojną, wśród nich Domysław. [151](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n221/mode/1up)
+
+**1664** — Lustracja królewszczyzn opisuje Domysław osobno, na karcie 222. [151](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n221/mode/1up)
+
+**1682** — Domslaff w rejestrze podatkowym obok wsi szlacheckich. [152](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
 **1695** — Opis dochodów plebana i nabożeństw w kościele św. Katarzyny. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
 
@@ -1548,6 +1560,12 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 150. [Karl Kasiske, Ordenskomturei Schlochau](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) · DE  
    Elbing 1937. S. 45–46, wojna i pustki. Autor nie podaje sygnatury protokołu z 1437 roku. — Odczyt ze skanu · XII 2026
+
+151. [Die Handschriften des Finanzarchivs zu Warschau, 1917](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n221/mode/1up) · DE  
+   Katalog rękopisów dawnego skarbu koronnego. S. 170: rewizja praw do królewszczyzn, 1649, wśród dóbr Domysław. S. 171: lustracja z 1664 roku, Domysław na k. 222. S. 174: lustracja z 1765 roku, Domysław na k. 100. Rękopisów nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+152. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens, s. 101 i 157–158](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) · DE  
+   „Zeitschrift des Westpreußischen Geschichtsvereins”, z. 74, 1938. Kościoły dekanatu czarneńskiego w 1617 roku i Domslaff w rejestrze podatkowym z 1682 roku. Samych rejestrów i wizytacji nie oglądaliśmy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
