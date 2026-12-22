@@ -231,6 +231,8 @@ Ogłoszenie z 1848 r. W drugim wierszu Patrimonial-Gericht Domslaff in Rummels
 
 W maju 1841 roku G. Dörschlag podpisał w Domisławiu ogłoszenie o sprzedaży innego majątku, Gemel. W listopadzie 1857 roku w gdańskim hotelu zatrzymał się właściciel dóbr Holder-Egger, przy którym zapisano Domslaff. Sześć lat później ojcem syna urodzonego we wsi był C. Dörschlag. To on najpewniej jest także ojcem Maxa. Nie wiemy, jak dzielili się własnością ludzie wymienieni w 1841 i 1857 roku. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67174907/page/n7/mode/1up) [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67603561/page/n2/mode/1up) [73](https://archive.org/details/jbc.bj.uj.edu.pl.0453_NDIGCZAS041932_112228105/page/n7/mode/1up)
 
+Pomaga tu wykaz dóbr rycerskich Prus z 1857 roku. Przy Domslaff stoi „Hr. Dörschlag (1855)”. Autor wyjaśnia, że rok po nazwisku oznacza czas osobistego posiadania. Ten Dörschlag był więc właścicielem najpewniej od 1855 roku. Nazwiska zebrano według stanu z początku 1856 roku i tylko część później uzupełniono. Dlaczego pod koniec 1857 roku z Domisławiem łączono Holder-Eggera, wciąż nie wiemy. Kto miał dobra tuż przed 1855 rokiem, wykaz nie podaje. [179](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+
 W czerwcu 1874 roku Dörschlag zdobył na wystawie w Człuchowie pierwszą nagrodę za bydło, a jego owca okazała się najlepszą w swojej klasie. W kwietniu 1881 roku z powodu choroby szukał dzierżawcy na osiemnaście lat. Opisał 929 hektarów, nową gorzelnię parową, młyn i stado owiec rambouillet. Do objęcia gospodarstwa potrzeba było 50 000 talarów. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77297514/page/n2/mode/1up) [76](https://archive.org/details/jbc.bj.uj.edu.pl.0155_NDIGCZAS042923_110113695/page/n3/mode/1up)
 
 Owce były w Domisławiu ważne od dawna, na dobre i na złe. W kwietniu 1844 roku wybuchł wśród nich świerzb. Władze zamknęły miejscowość dla handlu owcami, wełną, skórami i paszą. W 1862 roku na pokazie w powiecie wyróżniono ogiera Dörschlaga, a we wrześniu 1876 roku C. Dörschlag ogłaszał w poznańskiej gazecie sprzedaż tryków francuskiej i niemiecko-francuskiej krwi. Kupujący mieli dojechać koleją do stacji Linde. [104](https://archive.org/details/pbc.gda.pl.Nr_019_74628/page/n1/mode/1up) [105](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS040439_107207401/page/n2/mode/1up) [106](https://archive.org/details/jbc.bj.uj.edu.pl.0592_NDIGCZAS040439_106772408/page/n2/mode/1up)
@@ -808,6 +810,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **21 XII 1848** — Wyznaczony, potem odwołany termin licytacji gospodarstwa sołeckiego Augusta Schmidta. [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ)
 
 **1848** — Leksykon Huhna: Domslaw, osiem domów i 50 mieszkańców. [138](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n1151/mode/1up)
+
+**1855** — Dörschlag właścicielem dóbr, według wykazu z 1857 roku. [179](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 **1868** — Wydany w Gdańsku podręcznik podaje 250 mieszkańców. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210)
 
@@ -1728,6 +1732,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 178. [Metryka Koronna, księga MK 80, k. 51–52](http://agadd2.home.net.pl/metrykalia/MK/0080/PL_1_4_1-080_0106.html) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. Przywilej na jarmarki i targi w Czarnem, Wilno, 11 sierpnia 1551 r.: „Nicolaus et Foelix Conarski, fratres germani”. Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+179. [Karl Friedrich Rauer, Hand-Matrikel der in sämmtlichen Kreisen des Preussischen Staats auf Kreis- und Landtagen vertretenen Rittergüter](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) · DE  
+   Berlin 1857, s. 53, powiat Schlochau, nr 9: „Domslaff. Hr. Dörschlag. (1855).” Objaśnienie lat przy nazwiskach: przedmowa, s. V. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
