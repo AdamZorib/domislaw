@@ -567,13 +567,13 @@ W styczniu 1947 roku ogłoszono w Szczecinie wykaz przedsiębiorstw, które prze
 
 Leśnicy mieli wtedy jednostkę o nazwie Domisław. Od 1 marca 1950 roku była jednym z ośmiu nadleśnictw podległych nowemu biuru w Człuchowie. Komunikat nie podaje, gdzie stała jego siedziba. [145](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406177/page/n4/mode/1up)
 
-Latem 1962 roku lasom w województwie zagroziły dwa gatunki motyli, strzygonia chojnówka i poproch cetyniak. Ich gąsienice żerują na sosnach. Uchwała z 1 sierpnia zakazała wtedy polowań na dziki, także w obwodzie 115 w nadleśnictwie Domisław. Jesienią pozwolono polować na polach, ale tylko do końca listopada. [154](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038477_106116201/page/n0/mode/1up) [155](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106116205/page/n0/mode/1up)
-
-W 1966 roku do nadleśnictwa Domisław należały dwa grodziska w Krępsku, wpisane wtedy do rejestru zabytków. Przy jednym z nich urzędnik napisał „w Domisławiu”. To jeszcze nie dowód, że biuro stało we wsi. [156](https://archive.org/details/jbc.bj.uj.edu.pl.0019_NDIGCZAS038477_106116375/page/n5/mode/1up)
-
 Przed wyborami do Sejmu w 1952 roku całą gminę Cierznie objęto jednym obwodem. Mieszkańcy Domisławia mieli głosować w Cierzniach, w siedzibie gminnej rady. [146](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
 
 W 1954 roku po sprawy rady gromadzkiej jeździło się do Sierpowa. Do wspólnego obszaru należały też Sokole i Krzemieniewo. Właśnie pod nazwą Sierpowo w słupskim oddziale archiwum znajduje się zespół 27/769/0 z lat 1955–1972. Tam warto szukać decyzji w sprawach wsi, zwłaszcza remontów dróg i szkoły. Opis zespołu nie podaje, w których protokołach wspomniano Domisław. [61](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=3) [65](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+Latem 1962 roku lasom w województwie zagroziły dwa gatunki motyli, strzygonia chojnówka i poproch cetyniak. Ich gąsienice żerują na sosnach. Uchwała z 1 sierpnia zakazała wtedy polowań na dziki, także w obwodzie 115 w nadleśnictwie Domisław. Jesienią pozwolono polować na polach, ale tylko do końca listopada. [154](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038477_106116201/page/n0/mode/1up) [155](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106116205/page/n0/mode/1up)
+
+W 1966 roku do nadleśnictwa Domisław należały dwa grodziska w Krępsku, wpisane wtedy do rejestru zabytków. Przy jednym z nich urzędnik napisał „w Domisławiu”. To jeszcze nie dowód, że biuro stało we wsi. [156](https://archive.org/details/jbc.bj.uj.edu.pl.0019_NDIGCZAS038477_106116375/page/n5/mode/1up)
 
 ![Wspólna rada dla sąsiednich wsi](assets/wioski.jpg)
 
