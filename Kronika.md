@@ -221,6 +221,8 @@ W lutym 1836 roku sąd wystawił na przymusową sprzedaż gospodarstwo nr 8. Tr
 
 Dwanaście lat później przyszła kolej na numer pierwszy, gospodarstwo sołeckie Augusta Schmidta. Miało 242 morgi chełmińskie, czyli około 136 hektarów, i wartość 4158 talarów. Licytację wyznaczono na 21 grudnia 1848 roku w Domisławiu. Kto kupił oba gospodarstwa, na razie nie wiadomo. [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ)
 
+Do licytacji 21 grudnia jednak nie doszło. Na początku grudnia 1848 roku sąd patrymonialny Domisławia, urzędujący w Miastku, odwołał termin. Powodu nie podał. Nie wiemy też, czy wyznaczono nowy. [175](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1052/mode/1up)
+
 ![Gospodarstwo sołtysie na sprzedaż](assets/schmidt48.webp)
 
 Ogłoszenie z 1848 r. W drugim wierszu Patrimonial-Gericht Domslaff in Rummelsburg. [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ)
@@ -796,6 +798,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **17 II 1841** — August Sommer zostaje na stałe nauczycielem. [147](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n323/mode/1up)
 
 **IV 1844** — Świerzb owiec. Miejscowość zamknięta dla handlu. [104](https://archive.org/details/pbc.gda.pl.Nr_019_74628/page/n1/mode/1up)
+
+**6 XII 1848** — Ogłoszenie o odwołaniu licytacji gospodarstwa sołeckiego. [175](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1052/mode/1up)
 
 **21 XII 1848** — Licytacja gospodarstwa sołeckiego Augusta Schmidta. [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ)
 
@@ -1706,6 +1710,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 174. [Metryka Koronna, księga MK 114, k. 92v–93](http://agadd2.home.net.pl/metrykalia/MK/0114/PL_1_4_1-114_0187.html) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. Stefan Batory nadaje Czarne i Biały Bór Krzysztofowi Lanckorońskiemu, Warszawa, czerwiec 1576 r. Miejsce na dzień zostawiono w księdze puste. Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+175. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1848, dodatek z ogłoszeniami do nr 49](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1052/mode/1up) · DE  
+   S. 653, poz. 42: termin 21 grudnia w sprawie „des Schulzengrundstücks Nro. 1. in Domslaff” zostaje odwołany („wird hierdurch aufgehoben”). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
