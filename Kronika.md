@@ -801,7 +801,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **6 XII 1848** — Ogłoszenie o odwołaniu licytacji gospodarstwa sołeckiego. [175](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1052/mode/1up)
 
-**21 XII 1848** — Licytacja gospodarstwa sołeckiego Augusta Schmidta. [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ)
+**21 XII 1848** — Wyznaczony, potem odwołany termin licytacji gospodarstwa sołeckiego Augusta Schmidta. [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ)
 
 **1848** — Leksykon Huhna: Domslaw, osiem domów i 50 mieszkańców. [138](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n1151/mode/1up)
 
