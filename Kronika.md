@@ -22,7 +22,7 @@ W pierwszej połowie XV wieku okolicę zniszczyła wojna. W 1433 roku kraj nis
 
 Kto brał wtedy dochody ze wsi? Mówią o tym krótkie wpisy w Metryce Koronnej, czyli w księgach królewskiej kancelarii. Król zapisywał komuś pieniądze na mieście lub wsi. Kto chciał przejąć takie dobra, musiał spłacić poprzednika. W 1484 roku Kazimierz Jagiellończyk zapisał 200 florenów na Czarnem Jerzemu Tworkowskiemu. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
 
-3 maja 1499 roku Jan Olbracht pozwolił Kasprowi Knutowi wykupić z rąk Tworkowskiego miasto i trzy wsie: Domisław, Nadziejewo i Sokole. 15 czerwca 1502 roku król Aleksander oddał te dobra Kasprowi i jego bratu Piotrowi na całe życie, razem z Białym Borem. Wstawił się za nimi kardynał Fryderyk, brat króla. Nazwę pisano wtedy prawie tak jak dziś, *Domislaw*. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) [149](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+3 maja 1499 roku Jan Olbracht pozwolił Kasprowi Knutowi wykupić z rąk Tworkowskiego miasto i trzy wsie: Domisław, Nadziejewo i Sokole. Wykup doszedł do skutku najpóźniej w czerwcu 1501 roku. Kasper zapłacił Tworkowskiemu 200 florenów, a król zapisał mu na mieście tę samą sumę. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) 15 czerwca 1502 roku król Aleksander oddał te dobra Kasprowi i jego bratu Piotrowi na całe życie, razem z Białym Borem. Wstawił się za nimi kardynał Fryderyk, brat króla. Nazwę pisano wtedy prawie tak jak dziś, *Domislaw*. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) [149](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
 Knutowie mogli te dobra stracić. W lutym 1503 roku zgodę na ich wykupienie dostał Piotr Górski, dzierżawca Człuchowa. Najpewniej jej nie wykorzystał, bo 9 grudnia 1504 roku Kasper nadal trzymał miasto i trzy wsie. Król dopisał mu na nich 100 florenów węgierskich za wierną służbę. [149](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
@@ -692,6 +692,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1425** — Grelle i Tyrmann oddają Domisław Zakonowi w zamian za Paglau. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft66.22823998/page/n56/mode/1up)
 
 **3 V 1499** — Kasper Knut może wykupić wieś od Jerzego Tworkowskiego. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
+
+**5 VI 1501** — Król zapisuje Knutowi 200 florenów na wykupionym Czarnem. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
 
 **15 VI 1502** — Domisław w dożywociu Kaspra i Piotra Knutów. [149](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
