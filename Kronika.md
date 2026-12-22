@@ -259,7 +259,11 @@ W czerwcu 1874 roku Dörschlag zdobył na wystawie w Człuchowie pierwszą nag
 
 W 1874 roku wyznaczono też urzędników stanu cywilnego. Gmina i dobra w Domisławiu trafiły do okręgu Krummensee, czyli Krzemieniewa. Urzędnikiem został baron von Ledebur z Breitenfelde, dzisiejszego Sierpowa. Jego zastępcą był Dörschlag, właściciel dóbr w Domisławiu i ich naczelnik. [193](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
+Agnes Dörschlag wyszła za mąż 24 lipca 1877 roku w Domisławiu. Panem młodym był Georg von Hertzberg z Bahrenbusch. [227](https://www.digitale-sammlungen.de/de/view/bsb11352273?page=119)
+
 Owce były w Domisławiu ważne od dawna, na dobre i na złe. W kwietniu 1844 roku wybuchł wśród nich świerzb. Władze zamknęły miejscowość dla handlu owcami, wełną, skórami i paszą. W 1862 roku na pokazie w powiecie wyróżniono ogiera Dörschlaga, a we wrześniu 1876 roku C. Dörschlag ogłaszał w poznańskiej gazecie sprzedaż tryków francuskiej i niemiecko-francuskiej krwi. Kupujący mieli dojechać koleją do stacji Linde. [104](https://archive.org/details/pbc.gda.pl.Nr_019_74628/page/n1/mode/1up) [105](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS040439_107207401/page/n2/mode/1up) [106](https://archive.org/details/jbc.bj.uj.edu.pl.0592_NDIGCZAS040439_106772408/page/n2/mode/1up)
+
+Taką sprzedaż Dörschlag ogłaszał już w 1874 roku, w berlińskiej gazecie i z obrazkiem barana nad tekstem. [226](https://www.digitale-sammlungen.de/de/view/bsb11175526?page=854) Jego reklama trafiła też do pisma satyrycznego. W maju 1880 roku „Berliner Wespen” odpisało czytelnikowi z Chojnic, że „niewiarygodnej gwarancji”, jaką daje w okólniku „sprzedaż tryków w Domslaff”, nie da się tu powtórzyć. Co Dörschlag gwarantował, pismo przemilczało. [225](https://www.digitale-sammlungen.de/de/view/bsb11529619?page=161)
 
 Pola też próbowano poprawić. W czerwcu 1869 roku gazety doniosły o spółce drenarskiej Breitenfelde-Domslaw, wspólnej dla okolic Sierpowa i Domisławia. Projekt na zlecenie ministerstwa rolnictwa przygotował Fegebeutel z Gdańska i objął nim 6300 mórg, czyli około 1600 hektarów. Na początek zatwierdzono wspólne rury zbiorcze. Gazeta nazwała to przedsięwzięcie pierwszym w państwie pruskim. Ile z planu wykonano, nie wiemy. [141](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up)
 
@@ -381,15 +385,25 @@ Oba ogłoszenia wydał majątek Maxa Bernstena. W marcu 1893 roku spłonęły t
 
 W grudniu 1895 roku gazeta z Grudziądza ogłosiła, że agentem pocztowym został sam Bernsten. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_284_257612/page/n4/mode/1up)
 
+Telegraf działał we wsi wcześniej niż agencja. Uruchomiono go 1 września 1888 roku przy istniejącym już punkcie pomocniczym poczty. O pożarze, powodzi albo innym nieszczęściu można było zawiadomić także w nocy. [228](https://www.digitale-sammlungen.de/de/view/bsb11575914?page=596)
+
 Kilka tygodni po pożarze zarząd dóbr poprosił o przesunięcie drogi biegnącej przy podwórzu majątku w stronę Heinrichswalde, dzisiejszego Uniechowa. Miała się odsunąć o około 18 metrów. Wniosek ogłosił 1 maja 1893 roku naczelnik okręgu Retzlaff z sąsiedniego Falkenwalde. Mieszkańcy mieli cztery tygodnie na sprzeciw. Powodu nie podano, nie wiemy też, czy drogę przełożono. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up)
 
 Pod koniec grudnia 1893 roku wśród inwentarza na folwarku Domslaff wybuchła pryszczyca. Na targi w Czarnem nie wolno było przyprowadzać bydła ani świń. Stacja w Czarnem nie mogła też przyjmować do transportu bydła, świń i owiec. [140](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_001_246640/page/n4/mode/1up)
 
-Bernsten miał Domisław najpóźniej w październiku 1890 roku. Gazeta wymieniła go wtedy wśród właścicieli dóbr, którzy zatrzymali się w gdańskim hotelu. [208](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703904/page/n2/mode/1up) Był znanym hodowcą. W październiku 1892 roku, pół roku przed pożarem, minister rolnictwa przyznał mu za bydło nagrodę państwową, żelazny medalion z wizerunkami krów. W tym samym miesiącu założyciele nowego niemieckiego związku hodowców świń powierzyli mu, wraz z innymi, przygotowanie statutu. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_237_245993/page/n1/mode/1up) [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_242_245998/page/n2/mode/1up)
+Bernsten miał Domisław najpóźniej we wrześniu 1888 roku. Prosił wtedy o trzy miesiące zwłoki w zapłacie podatku od gorzelni. Pismo trafiło aż do Rady Związkowej w Berlinie, gdzie w druku nazwano go Bernsteinem. [215](https://www.digitale-sammlungen.de/de/view/bsb11503152?page=198) W październiku 1890 roku gazeta wymieniła go wśród właścicieli dóbr, którzy zatrzymali się w gdańskim hotelu. [208](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703904/page/n2/mode/1up) Był znanym hodowcą. W październiku 1892 roku, pół roku przed pożarem, minister rolnictwa przyznał mu za bydło nagrodę państwową, żelazny medalion z wizerunkami krów. W tym samym miesiącu założyciele nowego niemieckiego związku hodowców świń powierzyli mu, wraz z innymi, przygotowanie statutu. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_237_245993/page/n1/mode/1up) [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_242_245998/page/n2/mode/1up)
+
+Berlińska gazeta giełdowa zażartowała z tej nagrody. Wiadomość przysłał jej sam majątek, więc redakcja wydrukowała ją pod tytułem „Zasłudze jej korona!” i wzięła w cudzysłów „bydłohodowlane zasługi” oraz „wizerunki bydła” na żelaznym medalionie. [216](https://www.digitale-sammlungen.de/de/view/bsb11461114?page=200) Dwa lata później Bernsten zakończył artykuł w gazecie rolniczej słowami „Dixi et Salami!”, przekręcając łacińskie „powiedziałem i ocaliłem duszę”. „Kladderadatsch” odpisał, że ten pan należy chyba do ludzi, którym „wszystko kiełbasa”, czyli wszystko jedno. [217](https://www.digitale-sammlungen.de/de/view/bsb11464408?page=502)
+
+W majątku robiono też próby polowe. Becker z Domslaff porównał czternaście odmian ziemniaków, posadzonych 12 maja na piaszczystej glinie. Najwięcej dała odmiana „Präsident von Juncker”, 504 cetnary z hektara. Pogoda była zła, a niektóre odmiany chorowały. [221](https://www.digitale-sammlungen.de/de/view/bsb11661056?page=191) W 1901 roku stacja Domslaff wysyłała żyto do siewu pod własną nazwą: „Domslaffer Brillant”, 195 marek za tonę. [222](https://www.digitale-sammlungen.de/de/view/bsb12059057?page=415) W tym samym roku „Deutsche landwirtschaftliche Presse” poświęciła dobrom artykuł z ośmioma ilustracjami. Znamy tylko jego opis w bibliografii. Numer 45 z 1901 roku warto odszukać, bo mogą w nim być zdjęcia dworu i obór. [223](https://www.digitale-sammlungen.de/de/view/bsb12079260?page=98)
 
 W 1896 roku Bernsten zaszczepił swoje stado przeciw różycy, groźnej chorobie świń. Zastrzyki robił powiatowy weterynarz Peters z Człuchowa. W trzech turach dostało je 445 zwierząt, dziewięć z nich padło. Właściciel opisał próbę w prasie rolniczej, a pismo weterynaryjne streściło artykuł i wytknęło, że nie wszystkie padłe sztuki zbadano. Do lata 1898 roku zaszczepił inną surowicą, Lorenza, ponad dwa tysiące świń. Według sprawozdania ze zjazdu hodowców tym razem nie stracił żadnej. [110](https://archive.org/details/deutsche-tierarztliche-wochenschrift-5.1897) [111](https://archive.org/details/deutsche-tierarztliche-wochenschrift-6.1898/page/n364/mode/1up)
 
 W wyborach 1893 roku dwór i wieś głosowały w dwóch różnych miejscach: dwór w okręgu Krzemieniewo, a wieś w okręgu Peterswalde. Złożono na to skargę. Komisja parlamentu ją odrzuciła, bo wieś i dwór były osobnymi gminami. [209](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=774)
+
+Bernsten sam zajmował się polityką. 11 lutego 1893 roku przemawiał w Bydgoszczy do czterystu rolników. Zgodził się, że rolnik ma być mądry jak wąż i łagodny jak gołąb. Dodał jednak, że węży nikt nie zjada, a gołębie tak, i że rolnicy mają dość roli gołębi do oskubania. [218](https://www.digitale-sammlungen.de/de/view/bsb11609341?page=161) Wiosną, gdy w Hammersteinie zakładano oddział partii konserwatywnej, miał powiedzieć: „Każdy, kto głosuje przeciw ustawie wojskowej, jest łajdakiem!”. Nieprzychylna gazeta z Hof nazwała go przywódcą tamtejszych agrariuszy. [219](https://www.digitale-sammlungen.de/de/view/bsb11457707?page=506)
+
+Dziesięć lat później na zebraniu w tym samym mieście grożono mu, bo był Żydem. Przed wyborami w czerwcu 1903 roku przemawiał tam antysemita Böckler. Bernsten zapytał, co właściwie ma się stać i czy chcą robić tak jak w Kiszyniowie. Kilka tygodni wcześniej doszło tam do pogromu. Z sali odpowiedziano: „Tak jest, my też to zrobimy!”. Padły groźby, że tym razem nie wróci zdrowy do Domisławia. Böckler wygrał wybory w okręgu. Opisał to list do berlińskiej gazety, przedrukowany przez stowarzyszenie do walki z antysemityzmem. [220](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=235)
 
 Wiosną 1898 roku Bernsten zażądał, żeby piekarnie, cukiernie i gospody wywieszały informację, czy używają margaryny, czy czystego masła. Piekarz z Grudziądza odpowiedział mu w gazecie. Skoro tak, niech właściciel Domisławia ustawi przy polach tablice z informacją, czym je nawozi. Klienci rzeźników też chętnie by się dowiedzieli, czym karmi świnie. [93](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85529166/page/n2/mode/1up)
 
@@ -574,6 +588,8 @@ Skok z 391 do 487 mieszkańców w osiem lat ma prawdopodobne wyjaśnienie. W 1
 Zestawienie z grudnia 1931 r. Domslaff otwiera listę majątków podzielonych w 1928 roku. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.50.6860238/page/n6/mode/1up)
 
 Osadnicy szybko znaleźli się w kłopotach. W marcu 1930 roku skarżyli się w gazecie, że gospodarstwo o powierzchni 56 mórg musi co roku oddać 1300 marek renty, 300 podatku i 200 ubezpieczenia, a na nawozy wydać kolejny tysiąc. Zbiory warte były niespełna 2000. Część przestała płacić. Spółka pozwała ich i jesienią 1931 roku sąd w Pile nakazał spłatę wraz z odsetkami. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS012491_1930_062/page/n2/mode/1up) [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.43.17177580/page/n7/mode/1up)
+
+O osadnikach mówiono nawet w Reichstagu. 25 czerwca 1930 roku komunistyczny poseł Putz opowiedział, że był w Bińczu i Domisławiu, dwóch „wzorcowych osiedlach” założonych latem 1929 roku. Osadnikom obiecano ziemię dobrą pod koniczynę i łąki koszone dwa razy w roku. Zastali, jak mówił, lotny piasek i pokrzywy. Rentę zapowiedziano na 14,10 marki za morgę, a w umowie miało być 17,80. Putz atakował rząd, więc jego słowa trzeba czytać ostrożnie. Skargę na wysokie renty znamy jednak także z gazety. [224](https://www.digitale-sammlungen.de/de/view/bsb00000112?page=575) [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS012491_1930_062/page/n2/mode/1up)
 
 ### Chłopcy po lewej, dziewczęta po prawej
 
@@ -1956,6 +1972,48 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 214. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1838 r., dodatek, s. 91](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=197) · DE  
    Ogłoszenie sądu patrymonialnego Domslaff z 23 lutego 1838 r. o dzierżawie gospodarstwa George’a Schmidta. — Odczyt ze skanu · XII 2026
+
+215. [Drucksachen zu den Verhandlungen des Bundesrats des Deutschen Reichs, 1889, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11503152?page=198) · DE  
+   Wykaz podań w sprawach podatku od wódki. „M. Bernstein zu Domslaff”, pisma z września i 2 X 1888 r. — Odczyt ze skanu · XII 2026
+
+216. [Berliner Börsen-Courier, 7 X 1892](https://www.digitale-sammlungen.de/de/view/bsb11461114?page=200) · DE  
+   Notatka „Dem Verdienste seine Krone!” o nagrodzie dla Maxa Bernstena. — Odczyt ze skanu · XII 2026
+
+217. [Kladderadatsch, nr 45, 11 XI 1894](https://www.digitale-sammlungen.de/de/view/bsb11464408?page=502) · DE  
+   Drugi dodatek, odpowiedzi redakcji, „Tempelhof. H. W.”. — Odczyt ze skanu · XII 2026
+
+218. [Deutscher Geschichtskalender, rocznik 9, t. 1, 1893](https://www.digitale-sammlungen.de/de/view/bsb11609341?page=161) · DE  
+   S. 139, zebranie 400 rolników w Bydgoszczy 11 II 1893 r. Głos Bernstena. — Odczyt ze skanu · XII 2026
+
+219. [Hofer Tageblatt, nr 123, 29 V 1893](https://www.digitale-sammlungen.de/de/view/bsb11457707?page=506) · DE  
+   Wiadomość z Hammersteinu o konserwatywnym oddziale i słowach Bernstena „aus Domslaf”. — Odczyt ze skanu · XII 2026
+
+220. [Mitteilungen aus dem Verein zur Abwehr des Antisemitismus, 22 VII 1903](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=235) · DE  
+   S. 227, przedruk z „Nationalzeitung”: list z kręgów Ostmarkenvereinu o wyborach w okręgu Schlochau-Flatow. — Odczyt ze skanu · XII 2026
+
+221. [Jahresbericht über die Erfahrungen und Fortschritte auf dem Gesammtgebiete der Landwirthschaft](https://www.digitale-sammlungen.de/de/view/bsb11661056?page=191) · DE  
+   S. 167–168. Próby Beckera z Domslaff z 14 odmianami ziemniaków, za „Deutsche landw. Presse”, rocznik XXII, nr 2. — Odczyt ze skanu · XII 2026
+
+222. [Mitteilungen der Deutschen Landwirtschafts-Gesellschaft, rocznik 16, 1901](https://www.digitale-sammlungen.de/de/view/bsb12059057?page=415) · DE  
+   S. 63, żyto ozime do siewu. Nr 305 „Domslaffer Brillant” i nr 302, żyto z Petkus, oba ze stacji Domslaff. — Odczyt ze skanu · XII 2026
+
+223. [Bibliographie der deutschen Zeitschriftenliteratur, t. 8, 1901](https://www.digitale-sammlungen.de/de/view/bsb12079260?page=98) · DE  
+   S. 92: „Domslaff, Rittergut, in Westpreussen”, 8 ilustracji. Kod 1319 to „Deutsche landwirtschaftliche Presse”, nr 45. — Odczyt ze skanu · XII 2026
+
+224. [Verhandlungen des Reichstages. Stenographische Berichte, t. 428](https://www.digitale-sammlungen.de/de/view/bsb00000112?page=575) · DE  
+   S. 5789, 183. posiedzenie, 25 VI 1930. Mowa posła Putza o osiedlach „Bärenwalde und Domslaff”. Głos przeciwnika rządu. — Odczyt ze skanu · XII 2026
+
+225. [Berliner Wespen, nr 21, 21 V 1880](https://www.digitale-sammlungen.de/de/view/bsb11529619?page=161) · DE  
+   Rubryka „Wespenpost”, odpowiedź dla czytelnika z Chojnic o „Bock-Verkauf in Domslaff”. — Odczyt ze skanu · XII 2026
+
+226. [Nationalzeitung, Berlin, 29 VIII 1874](https://www.digitale-sammlungen.de/de/view/bsb11175526?page=854) · DE  
+   Ogłoszenie C. Dörschlaga: „Bock-Verkauf”, 24 września o dwunastej, stałe ceny. — Odczyt ze skanu · XII 2026
+
+227. [Der deutsche Herold, rocznik 8, 1877](https://www.digitale-sammlungen.de/de/view/bsb11352273?page=119) · DE  
+   Spis ślubów: „v. Hertzberg, Georg a. Bahrenbusch u. Dörschlag, Agnes. Domslaff”, 24 VII. — Odczyt ze skanu · XII 2026
+
+228. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1888 r.](https://www.digitale-sammlungen.de/de/view/bsb11575914?page=596) · DE  
+   Ogłoszenie nr 8 poczty w Gdańsku. Telegraf w Domslaff od 1 września i służba alarmowa. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
