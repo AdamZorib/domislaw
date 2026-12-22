@@ -199,6 +199,20 @@ Wiadomość z Czarnego z 3 lutego 1884 r. Dawny właściciel Dörschlag, nowy 
 
 Książka adresowa wydana w Norymberdze w 1885 roku wciąż podaje jako właściciela C. Doerschlaga. Wymienia przy majątku gorzelnię parową i młyn zbożowy. Nazwisko było już nieaktualne, bo licytacja odbyła się rok wcześniej. [131](https://archive.org/details/17524144128888bsb-11654085)
 
+### Klamrothowie, drudzy właściciele we wsi
+
+Dörschlagowie nie byli jedynymi właścicielami ziemi w Domisławiu. W kwietniu 1865 roku do gimnazjum w Szczecinku przyjęto Helmuta Klamrotha. Urodził się 15 marca 1851 roku w Człuchowie, a jego ojciec miał dobra w Domisławiu. Maturę Helmut zdał 4 sierpnia 1870 roku, na przyspieszonym egzaminie wojennym bez części pisemnej. W 1907 roku mieszkał w Bydgoszczy i był radcą podatkowym. [132](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n43/mode/1up)
+
+![Helmut Klamroth, syn właściciela z Domisławia](assets/klamroth.webp)
+
+Spis maturzystów gimnazjum w Szczecinku, wydany w 1907 r. Nagłówek tabeli i pozycja 420. [132](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n43/mode/1up)
+
+Rodzina została we wsi na dłużej. W kwietniu 1876 roku poznańska gazeta podała wiadomość o ślubie Amande Klamroth z Domisławia z Erichem Herrmannem. W czerwcu 1895 roku właściciela dóbr Klamrotha z Domisławia ponownie wybrano do synodu powiatowego jako przedstawiciela parafii Landeck, dzisiejszego Lędyczka. [133](https://archive.org/details/jbc.bj.uj.edu.pl.0222_NDIGCZAS040439_106771652/page/n5/mode/1up) [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399/page/n5/mode/1up)
+
+18 lipca 1888 roku urodziła się w Domisławiu Elisabeth Klamroth, także córka właściciela dóbr. Przez osiem lat uczyła się w Domisławiu i Landeck, potem przez trzy lata w miejskiej wyższej szkole żeńskiej w Bydgoszczy. Może mieszkała tam u Helmuta, ale to tylko przypuszczenie. [135](https://archive.org/details/kpbc.umk.pl.193_bromberg_programm_1904_1905_207145/page/n19/mode/1up)
+
+W tych samych latach majątek należał kolejno do Dörschlagów, Müllera i Bernstena. Klamrothowie mieli więc najpewniej osobne, mniejsze gospodarstwo. Jego wielkości nie znamy. Nie wiemy też, czy ma ono związek z posiadłością, którą w 1874 roku sprzedawał v. Carstenn. [132](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n43/mode/1up) [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399/page/n5/mode/1up)
+
 ### Pierwszy grudnia 1885 roku
 
 *Podział gminy i dóbr według spisu ludności*
@@ -673,6 +687,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1868** — Wydany w Gdańsku podręcznik podaje 250 mieszkańców. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210)
 
+**12 IV 1865** — Helmut Klamroth, syn właściciela z Domisławia, w gimnazjum w Szczecinku. [132](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n43/mode/1up)
+
 **VII 1874** — Posiadłość w Domisławiu wśród sześciu majątków na sprzedaż. [92](https://archive.org/details/jbc.bj.uj.edu.pl.0190_NDIGCZAS040439_106756344/page/n4/mode/1up)
 
 **1876** — Max Dörschlag z Domisławia trafia do szkoły w Tczewie. [54](https://kpbc.umk.pl/Content/217556/PDF/dirschau_programm_1902_330_002.pdf#page=15)
@@ -694,6 +710,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1893** — Wniosek o odsunięcie drogi od podwórza majątku. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up)
 
 **7 V 1894** — Początek agencji pocztowej. [78](https://archive.org/details/pbc.gda.pl.Nr_19_75110/page/n14/mode/1up)
+
+**VI 1895** — Klamroth z Domisławia ponownie w synodzie powiatowym. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399/page/n5/mode/1up)
 
 **2 IX 1897** — Majątek ogłasza sprzedaż zboża z wysyłką z Czarnego. [19](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_205_264719/page/n7/mode/1up)
 
@@ -900,6 +918,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **C. Dörschlag** — Właściciel dóbr · 1863–1884
 
 **G. Dörschlag** — Ogłoszenie z Domisławia · 1841
+
+**Helmut, Amande i Elisabeth Klamroth** — Rodzina właścicieli mniejszych dóbr · 1865–1905
 
 **Holder-Egger** — Właściciel ziemski · 1857
 
@@ -1418,6 +1438,18 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 131. [C. Leuchs, Adressbuch aller Länder der Erde, t. 11: Westpreussen, 1885](https://archive.org/details/17524144128888bsb-11654085) · DE  
    S. 121 (obraz 187), właściciele dóbr w powiecie Schlochau. „Domslaff (Hammerstein): Doerschlag, C.”, gorzelnia parowa i młyn. — Sprawdzono na obrazie strony · XII 2026
+
+132. [Die Abiturienten des Königlichen Fürstin-Hedwig-Gymnasiums von 1793 bis 1906](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n43/mode/1up) · DE  
+   Program gimnazjum w Szczecinku, 1907, s. 42, nr 420, Helmut Klamroth. — Odczyt ze skanu · XII 2026
+
+133. [Posener Zeitung, nr 238 z 4 IV 1876 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0222_NDIGCZAS040439_106771652/page/n5/mode/1up) · DE  
+   Wiadomości rodzinne: „Verehelicht: Herr Erich Herrmann mit Frl. Amande Klamroth in Domslaff”. — Odczyt ze skanu · XII 2026
+
+134. [Der Gesellige, nr 149 z 28 VI 1895 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399/page/n5/mode/1up) · DE  
+   Wybory do synodu powiatowego w parafii Landeck: „Gutsbesitzer Klamroth-Domslaff”. — Odczyt ze skanu · XII 2026
+
+135. [Jahresbericht der Städtischen Höheren Mädchenschule, Bromberg 1904/05](https://archive.org/details/kpbc.umk.pl.193_bromberg_programm_1904_1905_207145/page/n19/mode/1up) · DE  
+   S. 23, wykaz uczennic kończących szkołę, nr 915, Elisabeth Klamroth. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
