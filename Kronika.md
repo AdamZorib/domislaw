@@ -18,6 +18,10 @@ Sprawozdanie z 1828 r., koniec s. 82 i początek s. 83. Nazwa Domslaw w drugi
 
 Gminna historia wywodzi nazwę od imienia Domasław i sięga z początkami osady XIII stulecia. Datowane formy, jakie przytacza, są późniejsze. Około 1400 roku pojawia się *Domeslaw*, w latach 1414–1438 *Domislov*. Po 1466 roku wieś należała do starostwa hamersztyńskiego z siedzibą w dzisiejszym Czarnem. W Domisławiu Górnym zachował się układ owalnicy. Drogi otaczają wydłużony środek dawnej wsi. [1](https://czarne.pl/solectwo-domislaw.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35)
 
+Z 1408 roku pochodzi jeszcze jeden zapis. W księdze wydatków podskarbiego krzyżackiego w Malborku, przy pobycie w Czarnem, wieś nazwano *Thomasloff*. Znamy go z omówienia w szczecińskim czasopiśmie z 1901 roku. [71](https://archive.org/details/rcin.org.pl.WA303_9537_C14-1901-7_MGPGA_19509/page/n9/mode/1up)
+
+Program gminy podaje, że w XIV wieku Zakon nadał wieś rycerzom Thyrmenowi i Grelemu. Obaj wracają w dokumencie z 1425 roku. Lorencz Grelle i Hannos Tyrmann otrzymali wtedy od Zakonu dobra Paglau, czyli Pawłowo pod Chojnicami, w zamian za Domisław. Friedrich Lorentz wnioskował stąd, że wieś przeszła w bezpośrednie władanie Zakonu i mogła zostać na nowo osadzona jako chłopska. Przywileju lokacyjnego na to nie znał. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft66.22823998/page/n56/mode/1up)
+
 W pierwszej połowie XV wieku okolicę zniszczyła wojna. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. W 1437 roku komisja zakonna objechała komturię człuchowską. We wsiach zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Ile w Domisławiu, historyk Karl Kasiske nie podaje. [150](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
 
 Kto brał wtedy dochody ze wsi? Mówią o tym krótkie wpisy w Metryce Koronnej, czyli w księgach królewskiej kancelarii. Król zapisywał komuś pieniądze na mieście lub wsi. Kto chciał przejąć takie dobra, musiał spłacić poprzednika. W czerwcu 1478 roku Czarne z młynem trzymał Jerzy Tworkowski. Kazimierz Jagiellończyk pozwolił wtedy Mikołajowi Kościeleckiemu wykupić od niego miasto. [171](http://agadd2.home.net.pl/metrykalia/MK/0014/PL_1_4_1-014_0024.html) Najpewniej do tego nie doszło, bo w 1484 roku król zapisał Tworkowskiemu na Czarnem 200 florenów. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
@@ -50,10 +54,6 @@ Książę twierdził, że ten grunt od dawna trzymają od biskupów w lenno Knu
 
 Następnym starostą był Michał Konarski. Starostwa zrzekła się na jego rzecz matka, najpewniej owa wdowa po Feliksie. Król dał mu je na całe życie za walkę przy oblężeniu Pskowa, a wstawił się za nim Jan Zamoyski. Daty tego nadania nie znamy. Mówi o nim dokument z 3 marca 1585 roku, w którym Batory rozszerzył dożywocie na żonę Michała, Dorotę z Rembowa. W 1593 roku Zygmunt III potwierdził prawa obojga. [168](http://agadd2.home.net.pl/metrykalia/MK/0133/PL_1_4_1-133_0385.html)
 
-Z 1408 roku pochodzi jeszcze jeden zapis. W księdze wydatków podskarbiego krzyżackiego w Malborku, przy pobycie w Czarnem, wieś nazwano *Thomasloff*. Znamy go z omówienia w szczecińskim czasopiśmie z 1901 roku. [71](https://archive.org/details/rcin.org.pl.WA303_9537_C14-1901-7_MGPGA_19509/page/n9/mode/1up)
-
-Program gminy podaje, że w XIV wieku Zakon nadał wieś rycerzom Thyrmenowi i Grelemu. Obaj wracają w dokumencie z 1425 roku. Lorencz Grelle i Hannos Tyrmann otrzymali wtedy od Zakonu dobra Paglau, czyli Pawłowo pod Chojnicami, w zamian za Domisław. Friedrich Lorentz wnioskował stąd, że wieś przeszła w bezpośrednie władanie Zakonu i mogła zostać na nowo osadzona jako chłopska. Przywileju lokacyjnego na to nie znał. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft66.22823998/page/n56/mode/1up)
-
 W 1565 roku odnotowano 55 włók. Pięć należało do sołtysa, cztery do plebana, 36 było osiadłych, a dziesięć pustych przeznaczono na folwark. Pięć lat później poborca liczył ziemię inaczej. [1](https://czarne.pl/solectwo-domislaw.html) [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
 ![Domiszlaw i Rautenberg w 1570 roku](assets/pobor.jpg)
@@ -78,8 +78,6 @@ Określenie *fabri* można tu odczytać jako kowali, choć ma też szersze znacz
 
 W 1617 roku arcybiskup Wawrzyniec Gembicki zaliczył kościół w Domisławiu do dekanatu w Czarnem, razem z osiemnastoma innymi. [152](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
-W 1653 roku dożywotnim posiadaczem wsi był Andrzej Galimski, który gruntownie naprawił kościół. W gminnym zarysie jego nazwisko brzmi Galijski. Opis z 1695 roku pozwala policzyć, co należało się plebanowi. Dzierżawa czterech włók przynosiła 44 złote rocznie, dwie gęsi i cztery kury. Gospodarze dawali po dwa korce żyta, chałupnicy po dwie kury. Bogatsi dokładali przy kolędzie kiełbasę i bochenek białego chleba, a na Wielkanoc każda rodzina dziesięć jaj. Nabożeństwo odprawiał zwykle co trzecią niedzielę dziekan przyjeżdżający z Czarnego. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [1](https://czarne.pl/solectwo-domislaw.html)
-
 ![Hansfelde i Domslaff](assets/pastor.jpg)
 
 Hermann Freytag odnalazł obie nazwy w wykazie ordynacji. Nadziejewo występuje jako Hansfelde. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79)
@@ -92,25 +90,21 @@ W 1621 roku dożywotnie prawa do wsi otrzymali miecznik pruski Andrzej Zalewski 
 |---:|---:|---:|
 | 17 | 4 | 5000 zł |
 
-Wpis zobowiązywał dzierżawcę do osadzenia tych ludzi i wsparcia ich w odbudowie gospodarstw. Wadium było zabezpieczeniem umowy. 2 maja 1636 roku Zaleski wpisał do ksiąg grodzkich w Wałczu zobowiązanie, że wypełni wszystkie warunki odbudowy. Król potwierdził to w marcu 1637 roku. Sprawozdania z wykonania robót nie mamy. W 1695 roku mieszkał we wsi Henryk Wejher. [5](https://www.agad.gov.pl/inwentarze/4SumariuszMK182.pdf#page=6) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [1](https://czarne.pl/solectwo-domislaw.html)
+Wpis zobowiązywał dzierżawcę do osadzenia tych ludzi i wsparcia ich w odbudowie gospodarstw. Wadium było zabezpieczeniem umowy. 2 maja 1636 roku Zaleski wpisał do ksiąg grodzkich w Wałczu zobowiązanie, że wypełni wszystkie warunki odbudowy. Król potwierdził to w marcu 1637 roku. Sprawozdania z wykonania robót nie mamy. [5](https://www.agad.gov.pl/inwentarze/4SumariuszMK182.pdf#page=6) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [1](https://czarne.pl/solectwo-domislaw.html)
 
 Domysław wymieniono też w rewizji z 1649 roku. Sprawdzano wtedy prawa do dzierżaw, które Władysław IV rozdał w Prusach w dobrach „woyną szwedzką spustoszałe”. Chodziło o wojnę sprzed potopu. Po tej rewizji obniżono w pruskich województwach nową kwartę, czyli podatek z dóbr królewskich. Znamy ją z katalogu rękopisów z 1917 roku. [151](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n221/mode/1up)
 
-Odrębność wsi widać też w lustracjach, czyli spisach dóbr królewskich. W 1565 roku Domisław należał do starostwa hamersztyńskiego razem z Czarnem, Nadziejewem, Falkenwalde i opustoszałą już Dembienitzą. W latach 1624 i 1765 zapisano go już osobno, jako wieś oddaną w wieczystą dzierżawę. Znamy te wpisy z niemieckiego opracowania z 1938 roku. [119](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up) Osobne karty Domysław ma też w rękopisie lustracji z 1664 roku. Tam trzeba szukać opisu wsi po potopie. [151](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n221/mode/1up) W rejestrze podatkowym z 1682 roku Domslaff stoi obok wsi szlacheckich. Autor opracowania uznał, że wieś była wtedy zapewne nadana komuś z łaski króla. [152](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+W 1653 roku dożywotnim posiadaczem wsi był Andrzej Galimski, który gruntownie naprawił kościół. W gminnym zarysie jego nazwisko brzmi Galijski. Opis z 1695 roku pozwala policzyć, co należało się plebanowi. Dzierżawa czterech włók przynosiła 44 złote rocznie, dwie gęsi i cztery kury. Gospodarze dawali po dwa korce żyta, chałupnicy po dwie kury. Bogatsi dokładali przy kolędzie kiełbasę i bochenek białego chleba, a na Wielkanoc każda rodzina dziesięć jaj. Nabożeństwo odprawiał zwykle co trzecią niedzielę dziekan przyjeżdżający z Czarnego. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [1](https://czarne.pl/solectwo-domislaw.html)
+
+Odrębność wsi widać też w lustracjach, czyli spisach dóbr królewskich. W 1565 roku Domisław należał do starostwa hamersztyńskiego razem z Czarnem, Nadziejewem, Falkenwalde i opustoszałą już Dembienitzą. W latach 1624 i 1765 zapisano go już osobno, jako wieś oddaną w wieczystą dzierżawę. Znamy te wpisy z niemieckiego opracowania z 1938 roku. [119](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up) Dokumenty z królewskiej kancelarii mówią co innego. W 1621 roku wieś dostali na całe życie Zalewscy, a w 1635 roku Zalewski wziął ją w dzierżawę na dwadzieścia lat. W latach 1720–1768 na każdą znaną nam zmianę posiadacza musiał zgodzić się król. Skąd ta różnica, nie wiemy. [1](https://czarne.pl/solectwo-domislaw.html) [5](https://www.agad.gov.pl/inwentarze/4SumariuszMK182.pdf#page=6) [189](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0244.htm) [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm) Osobne karty Domysław ma też w rękopisie lustracji z 1664 roku. Tam trzeba szukać opisu wsi po potopie. [151](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n221/mode/1up) W rejestrze podatkowym z 1682 roku Domslaff stoi obok wsi szlacheckich. Autor opracowania uznał, że wieś była wtedy zapewne nadana komuś z łaski króla. [152](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) Komu, nie podał. W 1695 roku mieszkał tu Henryk Weyher, a od 1720 roku wieś przechodziła między Weyherami. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [189](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0244.htm) [188](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0040.htm)
 
 ## 1700–1800 · Krawcowa, która prowadziła szkołę
 
 O nauczycielu z wykazu wydanego w 1887 roku wiemy nawet, którego dnia się urodził. O kobiecie, która uczyła dzieci ponad sto lat wcześniej, wiadomo zaledwie tyle, że była również krawcową. [1](https://czarne.pl/solectwo-domislaw.html) [15](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
 
-### Jeden dokument z Gdańska
-
-W 1751 roku Mikołaj Wejher wystawił w Gdańsku dokument zwalniający rodzinę Zalewskich z poddaństwa. Znamy ten epizod z opracowania historyków gminy. Nie znamy imion członków rodziny ani związku z noszącym podobne nazwisko dzierżawcą z XVII wieku. W katastrze z lat 1772–1773 zapisano w Domisławiu Friedricha Saleske. Brzmienie nazwiska jest bliskie, lecz bez metryk nie da się powiedzieć, czy pochodził z tej rodziny. [1](https://czarne.pl/solectwo-domislaw.html) [7](https://www.odessa3.org/collections/land/wprussia/)
-
-W czasach Aleksandra Unruha, ostatniego starosty hamersztyńskiego, wieś miała kuźnię, karczmę i folwark. Opis drugiej połowy stulecia mówi o pięciu robotnikach folwarcznych i osiemnastu rodzinach chłopskich. Dwanaście prowadziło gospodarstwa rolne, jedna hodowała pięćdziesiąt owiec, pięć nie miało ziemi. Tego zestawienia nie można dopasować osoba po osobie do pruskiego katastru. [1](https://czarne.pl/solectwo-domislaw.html) [7](https://www.odessa3.org/collections/land/wprussia/)
-
 ### Jak wieś trafiła do Unruha
 
-Skąd Unruh miał Domisław, widać w rejestrach królewskiej kancelarii. Pisarz notował w nich w kilku słowach każdy dokument z pieczęcią. 5 marca 1720 roku wpisał zgodę dla Marii Renaty z domu Barszczówny, wdowy po Weyherze. Mogła odstąpić Domisław Janowi Weyherowi. Imienia zmarłego męża tu nie ma, ale w 1718 roku ta sama Maria Renata występuje z mężem Henrykiem Krzysztofem Weyherem, majorem wojsk koronnych. Może to Henryk Wejher, który mieszkał we wsi w 1695 roku. [189](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0244.htm) Już 7 stycznia 1723 roku król pozwolił oddać wieś Mikołajowi Weyherowi. Imię oddającego pisarz skrócił, ale to najpewniej ten sam Jan. Pokrewieństwa nie podał. [188](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0040.htm) 28 grudnia 1738 roku zapisał zgodę dla Mikołaja Weyhera, królewskiego podpułkownika, na odstąpienie wsi synowi. Imienia syna nie podał. To najpewniej ten sam Mikołaj, który w 1751 roku uwolnił Zalewskich, choć mógł to być też syn. [186](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2026/pages/PL_1_4_3-26_0081.htm)
+Kto trzymał królewską wieś, mógł ją przekazać komuś innemu tylko za zgodą króla. Takie zgody notowano w kilku słowach w rejestrach królewskiej kancelarii. Dzięki nim wiemy, przez czyje ręce Domisław przeszedł w ciągu pół wieku, zanim dostał go Unruh. 5 marca 1720 roku pisarz wpisał zgodę dla Marii Renaty z domu Barszczówny, wdowy po Weyherze. Mogła odstąpić Domisław Janowi Weyherowi. Imienia zmarłego męża tu nie ma, ale w 1718 roku ta sama Maria Renata występuje z mężem Henrykiem Krzysztofem Weyherem, majorem wojsk koronnych. Może to Henryk Weyher, który mieszkał we wsi w 1695 roku. [189](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0244.htm) Już 7 stycznia 1723 roku król pozwolił oddać wieś Mikołajowi Weyherowi. Imię oddającego pisarz skrócił, ale to najpewniej ten sam Jan. Pokrewieństwa nie podał. [188](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0040.htm) 28 grudnia 1738 roku zapisał zgodę dla Mikołaja Weyhera, królewskiego podpułkownika, na odstąpienie wsi synowi. Imienia syna nie podał. [186](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2026/pages/PL_1_4_3-26_0081.htm)
 
 W 1762 roku wieś miał Ernst Teodor Weyher. 20 lutego król pozwolił mu odstąpić ją małżonkom Wedelstedtom. [187](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0298.htm) Zgodę powtórzono 17 czerwca 1766 roku. Czemu trzeba było dwóch, nie wiemy. Wedelstedt nazywał się Ernst Michał, a jego żona Anna była z domu Kalckreuth. Drugi wpis podaje „Kalckreyter”. Ernst Teodor mógł być owym synem Mikołaja, ale żaden z wpisów tego nie mówi. [183](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0079.htm)
 
@@ -127,6 +121,10 @@ Na każdą z tych zmian musiał pozwolić król, więc Domisław był najpewnie
 ### Domisławianin zostaje gdańszczaninem
 
 W 1746 roku prawo miejskie w Gdańsku otrzymał Johann Gottfried Dittmer z Domisławia. Zapisano go jako *Arbeitsmann*, czyli robotnika, nie kupca ani rzemieślnika. Dziewiętnaście lat wcześniej w tej samej grupie przyjęto Martina George’a Dittmara z sąsiedniego Sokola. Nazwiska są niemal takie same. Czy łączyło ich pokrewieństwo, wykaz nie mówi. [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft73.23588689/page/n127/mode/1up)
+
+### Jeden dokument z Gdańska
+
+W 1751 roku Mikołaj Weyher wystawił w Gdańsku dokument zwalniający rodzinę Zalewskich z poddaństwa. Znamy ten epizod z opracowania historyków gminy. Czy to ten sam Mikołaj, który przejmował wieś w 1723 roku, nie wiemy. [188](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0040.htm) Nie znamy imion członków rodziny ani związku z noszącym podobne nazwisko dzierżawcą z XVII wieku. W katastrze z lat 1772–1773 zapisano w Domisławiu Friedricha Saleske. Brzmienie nazwiska jest bliskie, lecz bez metryk nie da się powiedzieć, czy pochodził z tej rodziny. [1](https://czarne.pl/solectwo-domislaw.html) [7](https://www.odessa3.org/collections/land/wprussia/)
 
 ### Domslau pod lupą
 
@@ -147,7 +145,7 @@ Oba zestawy mają po 25 wierszy. Powtarzają się osoby o identycznym zapisie, a
 
 ### Karczma, kuźnia i pięćdziesiąt owiec
 
-W opisie z czasów ostatniego starosty hamersztyńskiego Aleksandra Unruha mieszkańców Domisławia da się rozdzielić według zajęć. Dwanaście rodzin chłopskich gospodarowało na roli, jedna trzymała pięćdziesiąt owiec, pięć nie miało ziemi. Razem osiemnaście rodzin. Osobno autorzy wspominają pięciu pracowników folwarku. Do tego obrazu wsi należą jeszcze karczma i kuźnia. [1](https://czarne.pl/solectwo-domislaw.html)
+W opisie z czasów ostatniego starosty hamersztyńskiego Aleksandra Unruha mieszkańców Domisławia da się rozdzielić według zajęć. Dwanaście rodzin chłopskich gospodarowało na roli, jedna trzymała pięćdziesiąt owiec, pięć nie miało ziemi. Razem osiemnaście rodzin. Osobno autorzy wspominają pięciu pracowników folwarku. Do tego obrazu wsi należą jeszcze karczma i kuźnia. [1](https://czarne.pl/solectwo-domislaw.html) Tego zestawienia nie można dopasować osoba po osobie do pruskiego katastru. [7](https://www.odessa3.org/collections/land/wprussia/)
 
 W tej samej krótkiej charakterystyce znalazła się nauczycielka. Szyła i uczyła dzieci. Przetrwały dwa wykonywane przez nią zajęcia, a zaginęło to, czego szukalibyśmy w pierwszej kolejności w szkolnej kronice, jej imię i nazwisko. W indeksie katastru są imiona kobiet, w tym Eva i Barbara. Przypisanie jednej z nich pracy w szkole wymagałoby choćby zapisu o zawodzie. Samo występowanie w wykazie gospodarstw pozostawia tę kwestię otwartą. [1](https://czarne.pl/solectwo-domislaw.html) [7](https://www.odessa3.org/collections/land/wprussia/) [8](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt)
 
@@ -165,7 +163,7 @@ W części opisowej tej samej książki Domisław stoi obok dóbr hamersztyński
 
 Jak królewska domena trafiła do hrabiego? Goldbeck wyjaśnia to kilka stron wcześniej. Po rozbiorze w zamku w Czarnem urządzono urząd królewskich dóbr. W 1787 roku król pruski oddał zamek i kilka miejscowości Unruhowi, bo dawny starosta potrafił dowieść, że kupił je za własne pieniądze. Czy dotyczyło to także Domisławia, książka nie mówi. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up)
 
-Domisław należał do Unruha już wcześniej. Pruska lista właścicieli z 1774 roku zapisuje go jako jego dobra, trzynaście lat przed zwrotem zamku. Dawny starosta hamersztyński, hrabia von Unruh, miał wtedy 52 lata i mieszkał w Warszawie. Lista podaje przy nim imię Uhland. Opracowanie historyków gminy nazywa ostatniego starostę Aleksandrem. Aleksandrem jest też w królewskim rejestrze z 1768 roku, przy przejęciu Domisławia. Najpewniej chodzi o tego samego człowieka, ale skąd różnica imion, nie wiemy. [137](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27) [1](https://czarne.pl/solectwo-domislaw.html) [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm)
+Domisław Unruh miał osobno i wcześniej. Już 18 maja 1768 roku król pozwolił Wedelstedtom odstąpić mu wieś. [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm) Pruska lista właścicieli z 1774 roku też zapisuje ją jako jego dobra, trzynaście lat przed zwrotem zamku. Dawny starosta hamersztyński, hrabia von Unruh, miał wtedy 52 lata i mieszkał w Warszawie. Lista podaje przy nim imię Uhland. Opracowanie historyków gminy nazywa ostatniego starostę Aleksandrem. Aleksandrem jest też we wpisie z 1768 roku. Najpewniej chodzi o tego samego człowieka, ale skąd różnica imion, nie wiemy. [137](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27) [1](https://czarne.pl/solectwo-domislaw.html) [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm)
 
 Goldbeck podaje więc kościół jeszcze w 1789 roku, choć według Sikorry zniesiono go po przejściu pod panowanie pruskie. Nie wiemy, czy budynek wtedy stał, czy autor przepisał starsze dane. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
 
@@ -247,7 +245,7 @@ Ogłoszenie z 1848 r. W drugim wierszu Patrimonial-Gericht Domslaff in Rummels
 
 W maju 1841 roku G. Dörschlag podpisał w Domisławiu ogłoszenie o sprzedaży innego majątku, Gemel. W listopadzie 1857 roku w gdańskim hotelu zatrzymał się właściciel dóbr Holder-Egger, przy którym zapisano Domslaff. Sześć lat później ojcem syna urodzonego we wsi był C. Dörschlag. To on najpewniej jest także ojcem Maxa. Nie wiemy, jak dzielili się własnością ludzie wymienieni w 1841 i 1857 roku. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67174907/page/n7/mode/1up) [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67603561/page/n2/mode/1up) [73](https://archive.org/details/jbc.bj.uj.edu.pl.0453_NDIGCZAS041932_112228105/page/n7/mode/1up)
 
-Pomaga tu wykaz dóbr rycerskich Prus z 1857 roku. Przy Domslaff stoi „Hr. Dörschlag (1855)”. Autor wyjaśnia, że rok po nazwisku oznacza czas osobistego posiadania. Ten Dörschlag był więc właścicielem najpewniej od 1855 roku. Nazwiska zebrano według stanu z początku 1856 roku, a dla dużej części dóbr późniejsze zmiany właścicieli uzupełniono. Dlaczego pod koniec 1857 roku z Domisławiem łączono Holder-Eggera, wciąż nie wiemy. Kto miał dobra tuż przed 1855 rokiem, wykaz nie podaje. [179](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+Pomaga tu wykaz dóbr rycerskich Prus z 1857 roku. Przy Domslaff stoi „Hr. Dörschlag (1855)”. Autor wyjaśnia, że rok po nazwisku oznacza czas osobistego posiadania. Ten Dörschlag był więc właścicielem najpewniej od 1855 roku. Nazwiska zebrano według stanu z początku 1856 roku, a dla dużej części dóbr późniejsze zmiany właścicieli uzupełniono. Dlaczego pod koniec 1857 roku z Domisławiem łączono Holder-Eggera, wciąż nie wiemy. Kto miał dobra tuż przed 1855 rokiem, wykaz nie podaje. [179](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) Nie wiemy też, kiedy i komu oddali Domisław Unruhowie.
 
 W czerwcu 1874 roku Dörschlag zdobył na wystawie w Człuchowie pierwszą nagrodę za bydło, a jego owca okazała się najlepszą w swojej klasie. W kwietniu 1881 roku z powodu choroby szukał dzierżawcy na osiemnaście lat. Opisał 929 hektarów, nową gorzelnię parową, młyn i stado owiec rambouillet. Do objęcia gospodarstwa potrzeba było 50 000 talarów. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77297514/page/n2/mode/1up) [76](https://archive.org/details/jbc.bj.uj.edu.pl.0155_NDIGCZAS042923_110113695/page/n3/mode/1up)
 
@@ -1056,7 +1054,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Katarzyna Konarska** — Prawa do wsi · 1621
 
-**Henryk Wejher** — Mieszkaniec · 1695
+**Henryk Weyher** — Mieszkaniec · 1695
 
 **Andrzej Galimski** — Posiadacz wsi · 1653
 
@@ -1064,7 +1062,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Jan Weyher** — Przejmował wieś · 1720
 
-**Mikołaj Wejher** — Posiadacz wsi · 1723, 1738, 1751
+**Mikołaj Weyher** — Posiadacz wsi · 1723, 1738, 1751
 
 **Ernst Teodor Weyher** — Odstępował wieś · 1762, 1766
 
@@ -1090,7 +1088,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **August Nitz** — Nauczyciel · 1887
 
-**Holzenbach** — Dwór w Dolnym · 1920
+**Holzenbach** — Dwór w Dolnym · 1920
 
 **Paul Stahlke** — Burmistrz · 1942
 
@@ -1098,9 +1096,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Löscher** — Resztówka majątku · 1942
 
-**Klementyna Dominas** — Pamiętnik z okolicy · 1946
+**Klementyna Dominas** — Pamiętnik z okolicy · 1946
 
-**Grażyna Jastrzębowska** — Szkoła i turniej · 1988, 2002
+**Grażyna Jastrzębowska** — Szkoła i turniej · 1988, 2002
 
 **Jan Radzikowski** — Sołtys · budowa kaplicy
 
@@ -1110,21 +1108,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Kazimiera Müller** — List do gazety · 1992
 
-**Ryszard Borko** — Kaplica i cmentarz · 1991, 2002
+**Ryszard Borko** — Kaplica i cmentarz · 1991, 2002
 
 **August Hinze i Wilhelmine Kaschke** — Ślub · 1832
 
-**Andreas i Appollonia Rehbronn** — Gospodarstwo nr 8 · 1836
+**Andreas i Appollonia Rehbronn** — Gospodarstwo nr 8 · 1836
 
 **August Schmidt** — Gospodarstwo sołeckie · 1848
 
-**Max Dörschlag** — Wykaz uczniów szkoły w Tczewie · 1876
+**Max Dörschlag** — Wykaz uczniów szkoły w Tczewie · 1876
 
 **C. Dörschlag** — Właściciel dóbr · 1863–1884
 
 **G. Dörschlag** — Ogłoszenie z Domisławia · 1841
 
-**Helmut, Amande i Elisabeth Klamroth** — Rodzina właścicieli mniejszych dóbr · 1865–1905
+**Helmut, Amande i Elisabeth Klamroth** — Rodzina właścicieli mniejszych dóbr · 1865–1905
 
 **Holder-Egger** — Właściciel ziemski · 1857
 
@@ -1142,21 +1140,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Hugo Nitz** — Maturzysta, jeniec wojenny · 1903, 1916
 
-**Tadeusz Kubik** — Relacja o gospodarstwie · 1967
+**Tadeusz Kubik** — Relacja o gospodarstwie · 1967
 
 **Wiktor Radzikowski** — Budowa kaplicy
 
-**Roman i Tadeusz Cabajowie** — Budowa kaplicy
+**Roman i Tadeusz Cabajowie** — Budowa kaplicy
 
 **Leszek Walkowiak** — Budowa kaplicy
 
 **Kazimierz Lorenc** — Puchar burmistrza · 1992
 
-**Mieczysław Kaszuba** — Pszczelarz z Debrzna · 1999
+**Mieczysław Kaszuba** — Pszczelarz z Debrzna · 1999
 
 ### Gdzie szukać metryk?
 
-W 1885 roku obie części wsi podlegały pod urząd stanu cywilnego Krummensee (Krzemieniewo). Dla katolików szukaj Hammerstein (Czarne). Dla ewangelików spis z 1885 roku wskazuje Landeck (Lędyczek), a ten z 1910 roku Breitenfelde (Sierpowo). [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [24](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+W 1885 roku obie części wsi podlegały pod urząd stanu cywilnego Krummensee (Krzemieniewo). Dla katolików szukaj Hammerstein (Czarne). Dla ewangelików spis z 1885 roku wskazuje Landeck (Lędyczek), a ten z 1910 roku Breitenfelde (Sierpowo). [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [24](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html).
 
