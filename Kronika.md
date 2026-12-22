@@ -627,6 +627,8 @@ Szczeciński Dziennik Wojewódzki, 5 sierpnia 1948 r. W prawej kolumnie zachowa
 
 W styczniu 1947 roku ogłoszono w Szczecinie wykaz przedsiębiorstw, które przechodziły na własność państwa. Był w nim parowy tartak w Domisławiu. Właściciela nie wpisano, a zakładem zarządzała Dyrekcja Lasów Państwowych. Miesiąc później ten sam dziennik podał nazwę firmy, „Berliner Holzkantor”, poprawnie Holzkontor, czyli berlińskiej spółki drzewnej. 3 kwietnia 1948 roku minister leśnictwa orzekł, że tartak przechodzi na własność państwa. [201](https://api.sejm.gov.pl/eli/acts/MP/1948/364/text.pdf#page=18) Latem 1949 roku tartak figurował wśród nieczynnych. Kiedy przestał pracować, nie wiemy. [142](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) [143](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [144](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038538_106406156/page/n2/mode/1up)
 
+Od sierpnia 1948 roku nie z każdą sprawą trzeba było jechać do Człuchowa. W drugi czwartek miesiąca o godzinie dziesiątej starosta miał przyjmować mieszkańców w urzędzie gminy w Cierzniach. Zalecono, żeby byli przy tym także urzędnicy od podatków, szkół i mienia poniemieckiego. Ogłoszenia miały wisieć przed urzędem gminy i przy kancelariach sołtysów. Czy starosta rzeczywiście co miesiąc przyjeżdżał, nie wiemy. [206](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406119/page/n2/mode/1up)
+
 Na początku 1949 roku wieś miała własną placówkę pocztowo-telefoniczną z miejscową siecią. Należała do najniższej grupy taryfowej. [195](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS096152_1949_0001/page/n1/mode/1up) W 1994 roku listy przynosili już doręczyciele z Wyczech. [46](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
 
 Po wojnie leśnicy mieli jednostkę o nazwie Domisław. Od 1 marca 1950 roku była jednym z ośmiu nadleśnictw podległych nowemu biuru w Człuchowie. Komunikat nie podaje, gdzie stała jego siedziba. [145](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406177/page/n4/mode/1up)
@@ -1915,6 +1917,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 205. [Dziennik Urzędowy WRN w Koszalinie, nr 11 z 5 IX 1969 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up) · PL  
    Poz. 91, s. 2. Obwieszczenie z 25 VIII 1969 r. o założeniu ewidencji gruntów, wśród jednostek gromady Sierpowo i Wyczechy. — Odczyt ze skanu · XII 2026
+
+206. [Szczeciński Dziennik Wojewódzki, nr 12 z 1948 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406119/page/n2/mode/1up) · PL  
+   Poz. 94, s. 140–141. Zarządzenie wojewody o rokach urzędowych, czyli wyjazdowych dyżurach starostów, w życie od 1 VIII 1948 r. Cierznie: drugi czwartek miesiąca, godz. 10. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
