@@ -20,7 +20,7 @@ Gminna historia wywodzi nazwę od imienia Domasław i sięga z początkami osady
 
 W pierwszej połowie XV wieku okolicę zniszczyła wojna. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. W 1437 roku komisja zakonna objechała komturię człuchowską. We wsiach zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Ile w Domisławiu, historyk Karl Kasiske nie podaje. [150](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
 
-Kto brał wtedy dochody ze wsi? Mówią o tym krótkie wpisy w Metryce Koronnej, czyli w księgach królewskiej kancelarii. Król zapisywał komuś pieniądze na mieście lub wsi. Kto chciał przejąć takie dobra, musiał spłacić poprzednika. W 1484 roku Kazimierz Jagiellończyk zapisał 200 florenów na Czarnem Jerzemu Tworkowskiemu. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
+Kto brał wtedy dochody ze wsi? Mówią o tym krótkie wpisy w Metryce Koronnej, czyli w księgach królewskiej kancelarii. Król zapisywał komuś pieniądze na mieście lub wsi. Kto chciał przejąć takie dobra, musiał spłacić poprzednika. W czerwcu 1478 roku Czarne z młynem trzymał Jerzy Tworkowski. Kazimierz Jagiellończyk pozwolił wtedy Mikołajowi Kościeleckiemu wykupić od niego miasto. [171](http://agadd2.home.net.pl/metrykalia/MK/0014/PL_1_4_1-014_0024.html) Najpewniej do tego nie doszło, bo w 1484 roku król zapisał Tworkowskiemu na Czarnem 200 florenów. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
 
 3 maja 1499 roku Jan Olbracht pozwolił Kasprowi Knutowi wykupić z rąk Tworkowskiego miasto i trzy wsie: Domisław, Nadziejewo i Sokole. Wykup doszedł do skutku najpóźniej w czerwcu 1501 roku. Kasper zapłacił Tworkowskiemu 200 florenów, a król zapisał mu na mieście tę samą sumę. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) 15 czerwca 1502 roku król Aleksander oddał te dobra Kasprowi i jego bratu Piotrowi na całe życie, razem z Białym Borem. Wstawił się za nimi kardynał Fryderyk, brat króla. Nazwę pisano wtedy prawie tak jak dziś, *Domislaw*. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) [149](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
@@ -40,7 +40,11 @@ W 1545 roku Knutów już tu nie było. Czarne trzymał Jan Kościelecki, wojewo
 
 Następny był Feliks Konarski. Zygmunt August oddał mu Czarne i Biały Bór prawem lennym, za służbę na dworze. W 1557 roku zgodził się, by Konarski zabezpieczył na tych dobrach posag żony, Barbary z Zelisławia. [165](http://agadd2.home.net.pl/metrykalia/MK/0089/PL_1_4_1-089_0780.html) [166](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) Później ustawy unieważniły takie darowizny. 3 lipca 1567 roku król dał więc małżonkom te same starostwa z wsiami na całe życie. Mieli co roku oddawać czwartą część dochodów, czyli kwartę. [166](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) To ten sam Konarski, który w 1570 roku rozliczał podatek z Domisławia. [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
-W maju 1577 roku Feliks już nie żył, a dobra trzymała wdowa po nim. Toczył się wtedy spór z pomorskim sąsiadem. Stefan Batory pisał do księcia szczecińskiego Jana Fryderyka, że wezwał wdowę do wytłumaczenia się ze swego postępku. Zakazał jej też wszelkich zmian. Miała trzymać ziemię tak jak dotąd, aż obie strony przyślą komisarzy do wytyczenia granicy. Co zrobiła i o który kawałek ziemi chodziło, list nie mówi. [167](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm)
+Wiosną 1577 roku Feliks już nie żył, a wdowa po nim miała spór z pomorskim sąsiadem. 18 marca poskarżył się na nią Stefanowi Batoremu książę Kazimierz, biskup kamieński. Chodziło o grunt Linow w okolicy Bobolic. Ziemia długo leżała odłogiem. Dawała tylko tyle, ile las, polowanie i pastwiska. Wdowa zaczęła ją mierzyć, a podobno także sprowadzać osadników i stawiać chaty. [172](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0005v.htm)
+
+Książę twierdził, że ten grunt od dawna trzymają od biskupów w lenno Knutowie, ta sama rodzina, która miała wcześniej Czarne. Dodał, że Feliks sam prosił kiedyś o to lenno. Posłał w tej sprawie proboszcza z Białego Boru Joachima Schmidta i szlachcica Marcina Zartena. [172](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0005v.htm) Linow to najpewniej późniejsza wieś o tej nazwie. W 1784 roku opisano ją milę od Bobolic, przy drodze do Białego Boru. Od Domisławia to daleko, ale dochody z obu starostw szły do tych samych rąk. [172](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0005v.htm) [173](https://archive.org/details/10000743bsb/page/n91)
+
+8 maja król odpisał, że zażądał od wdowy wyjaśnień i zakazał jej wszelkich zmian. Miała trzymać ziemię tak jak dotąd, aż obie strony przyślą komisarzy do wytyczenia granicy. Jak skończył się spór, nie wiemy. [167](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm)
 
 3 marca 1585 roku starostwa hamersztyńskie i białoborskie dostał Michał Konarski. Była to nagroda za walkę pod Pskowem, a wstawił się za nim Jan Zamoyski. W 1593 roku Zygmunt III potwierdził dożywocie Michałowi i jego żonie Dorocie z Rembowa. [168](http://www.agad.gov.pl/pomoce/MK_133.xml)
 
@@ -719,6 +723,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1425** — Grelle i Tyrmann oddają Domisław Zakonowi w zamian za Paglau. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft66.22823998/page/n56/mode/1up)
 
+**13 VI 1478** — Jerzy Tworkowski trzyma Czarne, Mikołaj Kościelecki może je wykupić. [171](http://agadd2.home.net.pl/metrykalia/MK/0014/PL_1_4_1-014_0024.html)
+
 **3 V 1499** — Kasper Knut może wykupić wieś od Jerzego Tworkowskiego. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
 
 **5 VI 1501** — Król zapisuje Knutowi 200 florenów na wykupionym Czarnem. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
@@ -736,6 +742,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **3 VII 1567** — Feliks i Barbara Konarscy dostają starostwo na całe życie. [166](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html)
 
 **1570** — Domiszlaw i należące do parafii Raciniewo. [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+
+**18 III 1577** — Skarga księcia Kazimierza na wdowę po Feliksie Konarskim o grunt Linow. [172](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0005v.htm)
 
 **8 V 1577** — List Stefana Batorego o sporze granicznym wdowy po Feliksie Konarskim z Pomorzem. [167](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm)
 
@@ -1672,7 +1680,7 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
    Archiwum Główne Akt Dawnych w Warszawie. Starostwa hamersztyńskie i białoborskie w dożywociu Feliksa Konarskiego i jego żony, Knyszyn, 3 lipca 1567 r. (data za streszczeniem). Tekst łaciński. — Odczyt ze skanu · XII 2026
 
 167. [Metryka Koronna, Księgi Poselstw, LL 21, k. 8v](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm) · PL  
-   Archiwum Główne Akt Dawnych w Warszawie. List Stefana Batorego do Jana Fryderyka, księcia szczecińskiego, Brodnica, 8 maja 1577 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
+   Archiwum Główne Akt Dawnych w Warszawie. List Stefana Batorego do księcia pomorskiego, Brodnica, 8 maja 1577 r. Katalog archiwum podaje jako adresata Jana Fryderyka. Król pisze o nim jednak w trzeciej osobie, więc list dostał najpewniej książę Kazimierz. Tekst łaciński. — Odczyt ze skanu · XII 2026
 
 168. [Sumariusz Metryki Koronnej. Seria Nowa, t. II, MK 133](http://www.agad.gov.pl/pomoce/MK_133.xml) · PL  
    Archiwum Główne Akt Dawnych. Poz. 345, k. 561v–562, Lublin, 10 maja 1593 r. Dożywocie Michała i Doroty Konarskich. W przypisie wydawcy nadanie z 3 marca 1585 r., k. 190v–191. — Streszczenie wpisu, bez oględzin rękopisu · XII 2026
@@ -1682,6 +1690,15 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 170. [Geschichte der Organisation der Landwehr in Pommern und Westpreußen im Jahre 1813](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up) · DE  
    Beiheft zum Militair-Wochenblatt, Berlin 1858. S. 87, 92, 105, 143 i 162–163, powiat chojnicki. — Odczyt ze skanu · XII 2026
+
+171. [Metryka Koronna, księga MK 14, k. 17](http://agadd2.home.net.pl/metrykalia/MK/0014/PL_1_4_1-014_0024.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Zgoda na wykup dóbr dla Mikołaja Kościeleckiego, Piotrków, 13 czerwca 1478 r. Tekst łaciński, bez początku. Streszczenie: „Matricularum Regni Poloniae summaria”, cz. 1, poz. 1459. — Odczyt ze skanu · XII 2026
+
+172. [Metryka Koronna, Księgi Poselstw, LL 21, k. 5v–6v](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0005v.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. List Kazimierza, księcia pomorskiego i biskupa kamieńskiego, do Stefana Batorego, 18 marca 1577 r. Tekst łaciński. W rękopisie miejsce „Coslini”, czyli Koszalin. Katalog archiwum podaje Kostrzyn. — Odczyt ze skanu · XII 2026
+
+173. [Ludwig Wilhelm Brüggemann, Ausführliche Beschreibung… Vor- und Hinter-Pommern, cz. 2, t. 2](https://archive.org/details/10000743bsb/page/n91) · DE  
+   Szczecin 1784. S. 542, hasło „Ulrichsschäferey oder Linow” w urzędzie Bublitz. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
