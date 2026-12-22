@@ -123,6 +123,8 @@ Goldbeck, część opisowa, s. 77, punkt 5. Domslaw w dwóch ostatnich wierszach
 
 W słowniku miejscowości Mützella z 1821 roku przy *Domslaw* zapisano 104 mieszkańców. Wieś była w prywatnych, szlacheckich rękach. Należała do filii parafii w Czarnem i tam miała pocztę. Dymów słownik nie podaje, więc tych dwóch liczb nie da się porównać. [129](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n299/mode/1up)
 
+Leksykon Niemiec Eugena Huhna, w tomie z 1848 roku, ma przy Domslaw tylko osiem domów i 50 mieszkańców. To mniej niż połowa liczby Mützella. Najpewniej ujęto tylko część miejscowości, ale książka tego nie wyjaśnia. [138](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n1151/mode/1up) [129](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n299/mode/1up)
+
 ![Domslaw, 104 mieszkańców](assets/mutzell.webp)
 
 Mützell, t. 1, s. 288. Pozycja 1732. Kolejno: rodzaj, powiat, właściciel, parafia, mieszkańcy, poczta. [129](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n299/mode/1up)
@@ -689,6 +691,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **21 XII 1848** — Licytacja gospodarstwa sołeckiego Augusta Schmidta. [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ)
 
+**1848** — Leksykon Huhna: Domslaw, osiem domów i 50 mieszkańców. [138](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n1151/mode/1up)
+
 **1868** — Wydany w Gdańsku podręcznik podaje 250 mieszkańców. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210)
 
 **12 IV 1865** — Helmut Klamroth, syn właściciela z Domisławia, w gimnazjum w Szczecinku. [132](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n43/mode/1up)
@@ -830,6 +834,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Liczba | Podstawa |
 |---|---|---|
 | 1821 | 104 | Wieś, rok wydania słownika. Nie wiadomo, czy z folwarkiem. [129](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n299/mode/1up) |
+| 1848 | 50 | Osiem domów, rok wydania leksykonu Huhna. Liczba najpewniej niepełna. [138](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n1151/mode/1up) |
 | 1858 | 132 | Majątek i wieś, rok wydania książki. Liczba podejrzanie niska, może niepełna. [95](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
 | 1868 | 250 | Wieś i majątek, rok wydania książki. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210) |
 | 1885 | 254 | 80 w gminie i 174 w dobrach. [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
@@ -1462,6 +1467,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 137. [Max Bär, Der Adel und der adlige Grundbesitz in Polnisch-Preussen zur Zeit der preussischen Besitzergreifung](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27) · DE  
    Lipsk 1911, s. 16, poz. 363. Lista właścicieli z powiatu chojnickiego, sporządzona w 1774 roku przez landrata von Weihera. — Odczyt ze skanu · XII 2026
+
+138. [Eugen Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 1](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n1151/mode/1up) · DE  
+   Hildburghausen 1848, s. 1126. „Domslaw”, powiat Schlochau, wieś, 8 domów i 50 mieszkańców. Leksykon korzystał ze starszych wykazów, więc liczby mogą być wcześniejsze. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
