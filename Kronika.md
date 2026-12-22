@@ -625,7 +625,7 @@ W powojennej gminie Cierznie było osiem gromad. Przy trójce wydrukowano Domis
 
 Szczeciński Dziennik Wojewódzki, 5 sierpnia 1948 r. W prawej kolumnie zachowano starszą nazwę Domslaff. [60](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
-W styczniu 1947 roku ogłoszono w Szczecinie wykaz przedsiębiorstw, które przechodziły na własność państwa. Był w nim parowy tartak w Domisławiu. Właściciela nie wpisano, a zakładem zarządzała Dyrekcja Lasów Państwowych. Miesiąc później ten sam dziennik podał nazwę firmy, „Berliner Holzkantor”, poprawnie Holzkontor, czyli berlińskiej spółki drzewnej. Latem 1949 roku tartak figurował wśród nieczynnych. Kiedy przestał pracować, nie wiemy. [142](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) [143](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [144](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038538_106406156/page/n2/mode/1up)
+W styczniu 1947 roku ogłoszono w Szczecinie wykaz przedsiębiorstw, które przechodziły na własność państwa. Był w nim parowy tartak w Domisławiu. Właściciela nie wpisano, a zakładem zarządzała Dyrekcja Lasów Państwowych. Miesiąc później ten sam dziennik podał nazwę firmy, „Berliner Holzkantor”, poprawnie Holzkontor, czyli berlińskiej spółki drzewnej. 3 kwietnia 1948 roku minister leśnictwa orzekł, że tartak przechodzi na własność państwa. [201](https://api.sejm.gov.pl/eli/acts/MP/1948/364/text.pdf#page=18) Latem 1949 roku tartak figurował wśród nieczynnych. Kiedy przestał pracować, nie wiemy. [142](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) [143](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [144](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038538_106406156/page/n2/mode/1up)
 
 Na początku 1949 roku wieś miała własną placówkę pocztowo-telefoniczną z miejscową siecią. Należała do najniższej grupy taryfowej. [195](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS096152_1949_0001/page/n1/mode/1up) W 1994 roku listy przynosili już doręczyciele z Wyczech. [46](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
 
@@ -633,13 +633,19 @@ Po wojnie leśnicy mieli jednostkę o nazwie Domisław. Od 1 marca 1950 roku by�
 
 W 1950 roku miesięcznik leśników pisał o wywożeniu drewna z lasu w pierwszym półroczu. Nadleśnictwo Domisław wywiozło 94 procent drewna i było pierwsze w zespole człuchowskim. Wszystkie nadleśnictwa zespołu wykonały razem 43 procent planu. [196](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS095406_1950_007/page/n19/mode/1up)
 
+Jesienią 1950 roku w pobliskich Cierzniach, siedzibie gminy, zaczął się obowiązkowy kurs czytania i pisania. Miał trwać do końca marca. Lekcje były wieczorami, trzy razy w tygodniu po trzy godziny. Chodziło na nie ponad 50 osób. Nauczyciel wspominał po latach, że kilka osób wstydziło się przyznać, że nie umie czytać. Czy podobny kurs był w Domisławiu, nie wiemy. [202](https://doi.org/10.18778/1506-6541.13.14)
+
+W maju 1951 roku wagi i odważniki z gminy Cierznie miano sprawdzać w Lędyczku, od 15 do 17 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych lub areszt do sześciu tygodni. [204](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
+
 Przed wyborami do Sejmu w 1952 roku całą gminę Cierznie objęto jednym obwodem. Mieszkańcy Domisławia mieli głosować w Cierzniach, w siedzibie gminnej rady. [146](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
 
-W spisie telefonów na 1954 rok Domisław ma własną sieć. Przy nazwie podano godziny pracy centrali, od ósmej do piętnastej. Telefon miały gminna spółdzielnia „Samopomoc Chłopska”, nadleśnictwo, miejscowy PGR, sołtys i Rolniczy Zespół Spółdzielczy, czyli spółdzielnia rolnicza. Przy tej ostatniej nie podano miejscowości, więc działała najpewniej w Domisławiu. Kiedy powstała i jak długo istniała, nie wiemy. Do tej samej sieci należeli sołtysi Krzemieniewa i Sierpowa oraz gospodarstwa państwowe w Krzemieniewie i Malinowie. Osobny numer miał w niej zespół PGR Wyczechy. [197](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up)
+W spisie telefonów na 1954 rok Domisław ma własną sieć. Przy nazwie podano godziny pracy centrali, od ósmej do piętnastej. Telefon miały gminna spółdzielnia „Samopomoc Chłopska”, nadleśnictwo, miejscowy PGR, sołtys i Rolniczy Zespół Spółdzielczy, czyli spółdzielnia rolnicza. Przy tej ostatniej nie podano miejscowości. Najpewniej była to spółdzielnia „Zwycięstwo” z Domisławia. Do tej samej sieci należeli sołtysi Krzemieniewa i Sierpowa oraz gospodarstwa państwowe w Krzemieniewie i Malinowie. Osobny numer miał w niej zespół PGR Wyczechy. [197](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up)
 
 Latem 1954 roku ogłoszono nowe granice obwodów łowieckich. Obwód nr 120 dostał nazwę Domisław. Miał 6510 hektarów. Granica biegła od Wyczech przez Biernatkę i Bińcze, dalej rzeką Szczyrą i przez Krzemieniewo, Sierpowo, Sokole, Czarne i Nadziejewo z powrotem do Wyczech. [198](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106109757/page/n11/mode/1up)
 
 W 1954 roku po sprawy rady gromadzkiej jeździło się do Sierpowa. Do wspólnego obszaru należały też Sokole i Krzemieniewo. Właśnie pod nazwą Sierpowo w słupskim oddziale archiwum znajduje się zespół 27/769/0 z lat 1955–1972. Tam warto szukać decyzji w sprawach wsi, zwłaszcza remontów dróg i szkoły. Opis zespołu nie podaje, w których protokołach wspomniano Domisław. [61](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=3) [65](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+Rolniczy Zespół Spółdzielczy „Zwycięstwo” w Domisławiu był spółdzielnią produkcyjną, w której ziemię uprawiano wspólnie. W marcu 1957 roku ogłoszono, że ogólne zebranie członków uchwaliło jego rozwiązanie i likwidację. Kiedy powstał, nie wiemy. [200](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106109912/page/n1/mode/1up)
 
 Latem 1962 roku lasom w województwie zagroziły dwa gatunki motyli, strzygonia chojnówka i poproch cetyniak. Ich gąsienice żerują na sosnach. Uchwała z 1 sierpnia zakazała wtedy polowań na dziki, także w obwodzie 115 w nadleśnictwie Domisław. Jesienią pozwolono polować na polach, ale tylko do końca listopada. [154](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038477_106116201/page/n0/mode/1up) [155](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106116205/page/n0/mode/1up)
 
@@ -967,6 +973,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **14 IX 1947** — We wsi 58 rodzin polskich i jedna ukraińska. [194](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
 
+**3 IV 1948** — Tartak przechodzi na własność państwa. [201](https://api.sejm.gov.pl/eli/acts/MP/1948/364/text.pdf#page=18)
+
 **5 VIII 1948** — Wykaz gminy Cierznie wymienia Domisław pod numerem 3. [60](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
 **1 I 1949** — Domisław wśród placówek z miejscową siecią telefoniczną. [195](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS096152_1949_0001/page/n1/mode/1up)
@@ -978,6 +986,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **14 VII 1954** — Ogłoszenie granic obwodu łowieckiego nr 120 „Domisław”. [198](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106109757/page/n11/mode/1up)
 
 **5 X 1954** — Domisław w granicach gromady Sierpowo. [61](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=3)
+
+**20 III 1957** — Ogłoszenie o rozwiązaniu spółdzielni „Zwycięstwo”. [200](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106109912/page/n1/mode/1up)
+
+**1 I 1960** — Urząd stanu cywilnego dla gromady w Czarnem. [203](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up)
 
 **IV 1961** — Gorzelnia PGR na liście zakładów przyjmujących zagrożone ziemniaki. [153](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153/page/n5/mode/1up)
 
@@ -1197,6 +1209,8 @@ W 1885 roku obie części wsi podlegały pod urząd stanu cywilnego Krummensee 
 Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html).
 
 W 1929 roku Domslaff stało się samodzielną gminą ewangelicką. Według Westpreussen.de miejscowe księgi mogły ulec zniszczeniu w czasie drugiej wojny światowej. To przypuszczenie dotyczy ksiąg kościelnych. Wciąż warto szukać w rejestrach cywilnych. [31](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=607)
+
+Od 1 stycznia 1960 roku urodzenia, śluby i zgony z gromady Sierpowo, do której należał Domisław, miał zapisywać urząd stanu cywilnego w Czarnem. Księgi były wspólne dla miasta i dwóch gromad, Wyczechy i Sierpowo, bez podziału na gromady. [203](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) Kto szuka dawnych właścicieli ziemi, może też zapytać o ewidencję gruntów. W sierpniu 1969 roku ogłoszono, że założono ją dla gromady Sierpowo. [205](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
 
 ### Siedem teczek w Pile
 
@@ -1883,6 +1897,24 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 199. [Główny Urząd Statystyczny, ludność w miejscowościach statystycznych, spisy z 1988, 2002 i 2021 r.](https://bdl.stat.gov.pl/bdl/start) · PL  
    Bank Danych Lokalnych, tematy P2883, P2867 i P4182, Domisław, identyfikator 0742500: 355 osób w 1988 r., 361 w 2002 r. i 329 w 2021 r. Bank podaje pierwszą liczbę pod rokiem 1998, bo spis z 1988 r. przeliczono na podział terytorialny z 1 I 1998 r. Odczytano przez interfejs programistyczny banku. — Sprawdzono ze źródłem · XII 2026
+
+200. [Dziennik Urzędowy WRN w Koszalinie, nr 1 z 20 III 1957 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0002_NDIGCZAS038477_106109912/page/n1/mode/1up) · PL  
+   Poz. 3, s. 2, lp. 50. Ogłoszenie komisji likwidacyjnych o rozwiązaniu spółdzielni produkcyjnych: „RZS im. Zwycięstwo”, Domisław, powiat człuchowski. — Odczyt ze skanu · XII 2026
+
+201. [Monitor Polski, nr 60 z 30 VI 1948 r., poz. 364](https://api.sejm.gov.pl/eli/acts/MP/1948/364/text.pdf#page=18) · PL  
+   Orzeczenie nr 5 Ministra Leśnictwa z 3 IV 1948 r. o przejściu przedsiębiorstw na własność państwa, s. 18, lp. 1339: tartak parowy Domisław, „Domslaw”. — Odczyt ze skanu · XII 2026
+
+202. [Józef Pożoga, Kursy dla analfabetów, „Zeszyty Wiejskie” 13, 2008](https://doi.org/10.18778/1506-6541.13.14) · PL  
+   S. 242–247. Wspomnienie nauczyciela o kursach w Cierzniach i Rozworach, spisane po latach. — Tekst cyfrowy · XII 2026
+
+203. [Dziennik Urzędowy WRN w Koszalinie, nr 12 z 31 XII 1959 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) · PL  
+   Poz. 60, uchwała nr XXXI/334 z 31 XII 1959 r. o rejonowych urzędach stanu cywilnego, § 3 pkt 2, § 17 i § 21. Czarne z gromadami Wyczechy i Sierpowo. — Odczyt ze skanu · XII 2026
+
+204. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 25 V 1951 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up) · PL  
+   Poz. 13, s. 3–4. Plan sprawdzania narzędzi mierniczych w powiecie człuchowskim, pkt 3, gmina Cierznie. — Odczyt ze skanu · XII 2026
+
+205. [Dziennik Urzędowy WRN w Koszalinie, nr 11 z 5 IX 1969 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up) · PL  
+   Poz. 91, s. 2. Obwieszczenie z 25 VIII 1969 r. o założeniu ewidencji gruntów, wśród jednostek gromady Sierpowo i Wyczechy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
