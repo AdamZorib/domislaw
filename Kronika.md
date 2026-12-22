@@ -233,11 +233,13 @@ W samym Domisławiu 17 lutego 1841 roku na stałe zatrudniono nauczyciela Augus
 
 Domisław miał własny sąd patrymonialny, czyli sąd właściciela dóbr nad mieszkańcami. Statystyka z 1839 roku wymienia w powiecie człuchowskim 46 takich sądów, także w Sierpowie, Krzemieniewie, Łoży i Uniechowie. [103](https://archive.org/details/bub_gb_rdVDAAAAcAAJ/page/n127/mode/1up) Sędzia nie urzędował jednak na miejscu. W 1836 roku ogłoszenia podpisywano w Czarnem, w 1848 w Rummelsburgu, dzisiejszym Miastku. [98](https://archive.org/details/bub_gb_vKwDAAAAcAAJ) [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ) Tam mieszkał Zernin, referendarz sądowy. W 1845 roku był sędzią nie tylko w Domisławiu, ale też w siedmiu innych majątkach, między innymi w Demmin i Gotzkau. [139](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up)
 
-W lutym 1836 roku sąd wystawił na przymusową sprzedaż gospodarstwo nr 8. Trzymali je w wieczystej dzierżawie Andreas Rehbronn i jego żona Appollonia z domu Kluck. Wyceniono je na 500 talarów. Pierwszy termin, 18 marca, okazał się pomyłką w druku. W sprostowaniu przesunięto go na 18 maja. [98](https://archive.org/details/bub_gb_vKwDAAAAcAAJ)
+W lutym 1836 roku sąd wystawił na przymusową sprzedaż gospodarstwo nr 8. Trzymali je w wieczystej dzierżawie Andreas Rehbronn i jego żona Appollonia z domu Kluck. Wyceniono je na 500 talarów. Pierwszy termin, 18 marca, okazał się pomyłką w druku. W sprostowaniu przesunięto go na 18 maja. [98](https://archive.org/details/bub_gb_vKwDAAAAcAAJ) Dwa dni po tym terminie ogłoszono następny, na 30 czerwca w Czarnem. W maju gospodarstwa więc najpewniej nie sprzedano. Kto je w końcu kupił, nie wiemy. [213](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=424)
+
+W 1838 roku kłopoty miał chłop George Schmidt. Sąd ogłosił, że jego gospodarstwo zostanie na rok przymusowo oddane w dzierżawę. Termin wyznaczono na 22 marca w Domisławiu. [214](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=197)
 
 Jesienią 1842 roku w Domisławiu wybuchła ospa owiec. 7 listopada ogłoszono, że wieś jest zamknięta. Nie wolno było handlować owcami, wełną, skórami ani paszą. [211](https://www.digitale-sammlungen.de/de/view/bsb10014914?page=853)
 
-Dwanaście lat później przyszła kolej na numer pierwszy, gospodarstwo sołeckie Augusta Schmidta. Miało 242 morgi chełmińskie, czyli około 136 hektarów, i wartość 4158 talarów. Licytację wyznaczono na 21 grudnia 1848 roku w Domisławiu. Kto kupił oba gospodarstwa, na razie nie wiadomo. [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ)
+W 1848 roku na licytację wystawiono numer pierwszy, gospodarstwo sołeckie Augusta Schmidta. Miało 242 morgi chełmińskie, czyli około 136 hektarów, i wartość 4158 talarów. Licytację wyznaczono na 21 grudnia 1848 roku w Domisławiu. [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ)
 
 Do licytacji 21 grudnia jednak nie doszło. Na początku grudnia 1848 roku sąd patrymonialny Domisławia, urzędujący w Miastku, odwołał termin. Powodu nie podał. Nie wiemy też, czy wyznaczono nowy. [175](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1052/mode/1up)
 
@@ -1948,6 +1950,12 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 212. [Metryka Koronna, Sigillata 12](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2012/pages/PL_1_4_3-12_0135.htm) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. S. 135, 18 III 1672, prawo do sołectwa we wsi „Domysław”, zapisanej w starostwie człuchowskim. — Odczyt ze skanu · XII 2026
+
+213. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1836 r., dodatek, s. 254](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=424) · DE  
+   Ogłoszenie sądu patrymonialnego Domslaff z 20 maja 1836 r. o nowym terminie sprzedaży gospodarstwa nr 8. — Odczyt ze skanu · XII 2026
+
+214. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1838 r., dodatek, s. 91](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=197) · DE  
+   Ogłoszenie sądu patrymonialnego Domslaff z 23 lutego 1838 r. o dzierżawie gospodarstwa George’a Schmidta. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
