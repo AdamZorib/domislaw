@@ -259,6 +259,8 @@ W czerwcu 1874 roku Dörschlag zdobył na wystawie w Człuchowie pierwszą nag
 
 W 1874 roku wyznaczono też urzędników stanu cywilnego. Gmina i dobra w Domisławiu trafiły do okręgu Krummensee, czyli Krzemieniewa. Urzędnikiem został baron von Ledebur z Breitenfelde, dzisiejszego Sierpowa. Jego zastępcą był Dörschlag, właściciel dóbr w Domisławiu i ich naczelnik. [193](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
+Dörschlagów było stać na kuracje. W czerwcu 1869 roku do uzdrowiska Bad Kissingen w Bawarii przyjechała Elfride Dörschlag z Domisławia z córeczką. To najpewniej żona właściciela. Na liście gości tuż za nią jest Agnes Dörschlag, właścicielka dóbr z Pomorza Przedniego. [229](https://archive.org/details/bub_gb_2flDAAAAcAAJ/page/n128)
+
 Agnes Dörschlag wyszła za mąż 24 lipca 1877 roku w Domisławiu. Panem młodym był Georg von Hertzberg z Bahrenbusch. [227](https://www.digitale-sammlungen.de/de/view/bsb11352273?page=119)
 
 Owce były w Domisławiu ważne od dawna, na dobre i na złe. W kwietniu 1844 roku wybuchł wśród nich świerzb. Władze zamknęły miejscowość dla handlu owcami, wełną, skórami i paszą. W 1862 roku na pokazie w powiecie wyróżniono ogiera Dörschlaga, a we wrześniu 1876 roku C. Dörschlag ogłaszał w poznańskiej gazecie sprzedaż tryków francuskiej i niemiecko-francuskiej krwi. Kupujący mieli dojechać koleją do stacji Linde. [104](https://archive.org/details/pbc.gda.pl.Nr_019_74628/page/n1/mode/1up) [105](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS040439_107207401/page/n2/mode/1up) [106](https://archive.org/details/jbc.bj.uj.edu.pl.0592_NDIGCZAS040439_106772408/page/n2/mode/1up)
@@ -300,6 +302,8 @@ Rodzina została we wsi na dłużej. W kwietniu 1876 roku poznańska gazeta poda
 18 lipca 1888 roku urodziła się w Domisławiu Elisabeth Klamroth, także córka właściciela dóbr. Przez osiem lat uczyła się w Domisławiu i Landeck, potem przez trzy lata w miejskiej wyższej szkole żeńskiej w Bydgoszczy. Może mieszkała tam u Helmuta, ale to tylko przypuszczenie. [135](https://archive.org/details/kpbc.umk.pl.193_bromberg_programm_1904_1905_207145/page/n19/mode/1up)
 
 W tych samych latach majątek należał kolejno do Dörschlagów, Müllera i Bernstena. Klamrothowie mieli więc najpewniej osobne, mniejsze gospodarstwo. Jego wielkości nie znamy. Nie wiemy też, czy ma ono związek z posiadłością, którą w 1874 roku sprzedawał v. Carstenn. [132](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n43/mode/1up) [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399/page/n5/mode/1up)
+
+Osobny właściciel był tu także później. W lipcu 1897 roku, gdy majątek należał do Bernstena, botanik z Chojnic dostał dziwną gałązkę brzozy od „właściciela dóbr Rieka z Domslaff”. Liście były zgrubiałe i szorstkie, najpewniej od pleśni. Ludzie mówili, że to brzoza, która na końcach gałęzi jest olchą. [230](https://archive.org/details/schriften383918971898phys/page/n282)
 
 ### Pierwszy grudnia 1885 roku
 
@@ -379,6 +383,10 @@ We wrześniu 1897 roku klient majątku mógł zamówić materiał siewny. Wśró
 
 W lutym 1900 roku ten sam majątek ogłaszał sprzedaż świń hodowlanych. Teraz do ceny wliczano klatkę. Przy dwóch miesiącach życia za knurka żądano 45 marek, za loszkę 35. Przy czterech odpowiednio 85 i 75. Przy każdej parze różnica wynosiła dziesięć marek. Dla dziejów kolei najważniejszy jest jednak dopisek o nadaniu ze stacji Domslaff. Między jednym ogłoszeniem a drugim otwarto przystanek. [22](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_030_260129/page/n6/mode/1up) [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528781/page/n4/mode/1up)
 
+O dostawie na ten przystanek rozstrzygał nawet najwyższy sąd w Lipsku. W lutym 1899 roku handlarz z Halle przysłał koleją do Domisławia czternaście cielnych krów, po 430 marek, dla mieszkańca pobliskiego Gockowa. Jedna przyjechała chora i w maju padła. Kupujący pozwał handlarza w Chojnicach. Handlarz przegrał spór o to, który sąd jest właściwy. [233](https://www.digitale-sammlungen.de/de/view/bsb12080368?page=628)
+
+Domisławskie świnie trafiały do całej okolicy. Około 1900 roku powiatowe towarzystwo rolnicze miało dziewiętnaście stacji z knurami i brało je z tutejszej hodowli. [234](https://www.digitale-sammlungen.de/de/view/bsb12059028?page=477)
+
 ### Max Bernsten, świnie i poczta
 
 Oba ogłoszenia wydał majątek Maxa Bernstena. W marcu 1893 roku spłonęły tu dwie duże stajnie, a w nich 125 cennych świń i krowa. Rok później, 7 maja 1894 roku, we wsi zaczęła działać agencja pocztowa. Listy docierały do niej wozem i posłańcem z Czarnego. Obsługiwała też Sierpowo i kilka mniejszych miejscowości. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.068.10132728/page/n2/mode/1up) [78](https://archive.org/details/pbc.gda.pl.Nr_19_75110/page/n14/mode/1up)
@@ -386,6 +394,8 @@ Oba ogłoszenia wydał majątek Maxa Bernstena. W marcu 1893 roku spłonęły t
 W grudniu 1895 roku gazeta z Grudziądza ogłosiła, że agentem pocztowym został sam Bernsten. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_284_257612/page/n4/mode/1up)
 
 Telegraf działał we wsi wcześniej niż agencja. Uruchomiono go 1 września 1888 roku przy istniejącym już punkcie pomocniczym poczty. O pożarze, powodzi albo innym nieszczęściu można było zawiadomić także w nocy. [228](https://www.digitale-sammlungen.de/de/view/bsb11575914?page=596)
+
+Ze wsi wysłano także wynalazek. W lutym 1902 roku branżowe pismo wymieniło wśród zgłoszeń patentowych zamek zatrzaskowy Friedricha Bergera z Domisławia. Czym Berger zajmował się na co dzień, nie wiemy. [235](https://archive.org/details/metallarbeiter2819unse/page/n133)
 
 Kilka tygodni po pożarze zarząd dóbr poprosił o przesunięcie drogi biegnącej przy podwórzu majątku w stronę Heinrichswalde, dzisiejszego Uniechowa. Miała się odsunąć o około 18 metrów. Wniosek ogłosił 1 maja 1893 roku naczelnik okręgu Retzlaff z sąsiedniego Falkenwalde. Mieszkańcy mieli cztery tygodnie na sprzeciw. Powodu nie podano, nie wiemy też, czy drogę przełożono. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up)
 
@@ -399,11 +409,17 @@ W majątku robiono też próby polowe. Becker z Domslaff porównał czternaście
 
 W 1896 roku Bernsten zaszczepił swoje stado przeciw różycy, groźnej chorobie świń. Zastrzyki robił powiatowy weterynarz Peters z Człuchowa. W trzech turach dostało je 445 zwierząt, dziewięć z nich padło. Właściciel opisał próbę w prasie rolniczej, a pismo weterynaryjne streściło artykuł i wytknęło, że nie wszystkie padłe sztuki zbadano. Do lata 1898 roku zaszczepił inną surowicą, Lorenza, ponad dwa tysiące świń. Według sprawozdania ze zjazdu hodowców tym razem nie stracił żadnej. [110](https://archive.org/details/deutsche-tierarztliche-wochenschrift-5.1897) [111](https://archive.org/details/deutsche-tierarztliche-wochenschrift-6.1898/page/n364/mode/1up)
 
+Bernsten lubił spory. W 1897 roku w długiej serii artykułów zaatakował wielkie towarzystwo ubezpieczające od gradu, choć sam był jego członkiem. Zarzucał mu, że sprzyja małym rolnikom kosztem dużych i za dużo wydaje na zarząd. Pismo ubezpieczycieli odpowiedziało, że wymyśla „wszystko, co możliwe i niemożliwe”. [232](https://www.digitale-sammlungen.de/de/view/bsb11850630?page=101)
+
+Pokłócił się też z aptekarzem. Siegfried Riess z Hammersteinu dawał majątkowi 25 procent rabatu na leki. W 1896 roku chciał tę umowę zmienić. Potem wyrwał z książeczki z rachunkami kilka kartek, przepisał je na nowo i pozwał Bernstena o 9,05 marki. Sam trafił przed sąd w Chojnicach za niszczenie dokumentów. Prokurator żądał dwóch miesięcy więzienia, ale sąd go uniewinnił, bo chodziło o drobną sumę. [231](https://www.digitale-sammlungen.de/de/view/bsb11853818?page=469)
+
 W wyborach 1893 roku dwór i wieś głosowały w dwóch różnych miejscach: dwór w okręgu Krzemieniewo, a wieś w okręgu Peterswalde. Złożono na to skargę. Komisja parlamentu ją odrzuciła, bo wieś i dwór były osobnymi gminami. [209](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=774)
 
 Bernsten sam zajmował się polityką. 11 lutego 1893 roku przemawiał w Bydgoszczy do czterystu rolników. Zgodził się, że rolnik ma być mądry jak wąż i łagodny jak gołąb. Dodał jednak, że węży nikt nie zjada, a gołębie tak, i że rolnicy mają dość roli gołębi do oskubania. [218](https://www.digitale-sammlungen.de/de/view/bsb11609341?page=161) Wiosną, gdy w Hammersteinie zakładano oddział partii konserwatywnej, miał powiedzieć: „Każdy, kto głosuje przeciw ustawie wojskowej, jest łajdakiem!”. Nieprzychylna gazeta z Hof nazwała go przywódcą tamtejszych agrariuszy. [219](https://www.digitale-sammlungen.de/de/view/bsb11457707?page=506)
 
 Dziesięć lat później na zebraniu w tym samym mieście grożono mu, bo był Żydem. Przed wyborami w czerwcu 1903 roku przemawiał tam antysemita Böckler. Bernsten zapytał, co właściwie ma się stać i czy chcą robić tak jak w Kiszyniowie. Kilka tygodni wcześniej doszło tam do pogromu. Z sali odpowiedziano: „Tak jest, my też to zrobimy!”. Padły groźby, że tym razem nie wróci zdrowy do Domisławia. Böckler wygrał wybory w okręgu. Opisał to list do berlińskiej gazety, przedrukowany przez stowarzyszenie do walki z antysemityzmem. [220](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=235)
+
+Antysemici opisali te wybory po swojemu. Ich pismo twierdziło, że to Bernsten wystawił liberalnego kandydata Wagnera, żeby odebrać mandat posłowi Hilgendorfowi. Powodem miała być uraza. Gdy Bernsten starał się o miejsce w sejmiku powiatowym, Hilgendorf miał mu odpowiedzieć, że nie poprze Żyda, dopóki zna choć jednego odpowiedniego chrześcijanina. To relacja wrogiego mu pisma, więc trzeba ją czytać ostrożnie. [236](https://archive.org/details/bub_gb_iDwZAAAAYAAJ/page/n358)
 
 Wiosną 1898 roku Bernsten zażądał, żeby piekarnie, cukiernie i gospody wywieszały informację, czy używają margaryny, czy czystego masła. Piekarz z Grudziądza odpowiedział mu w gazecie. Skoro tak, niech właściciel Domisławia ustawi przy polach tablice z informacją, czym je nawozi. Klienci rzeźników też chętnie by się dowiedzieli, czym karmi świnie. [93](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85529166/page/n2/mode/1up)
 
@@ -2014,6 +2030,30 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 228. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1888 r.](https://www.digitale-sammlungen.de/de/view/bsb11575914?page=596) · DE  
    Ogłoszenie nr 8 poczty w Gdańsku. Telegraf w Domslaff od 1 września i służba alarmowa. — Odczyt ze skanu · XII 2026
+
+229. [Kurliste von Bad Kissingen, czerwiec 1869](https://archive.org/details/bub_gb_2flDAAAAcAAJ/page/n128) · DE  
+   Nr 1538: „Elfride Dörschlag-Domslaff, Gutsbesitzerin mit Töchterchen aus Westpreussen”. Nr 1539: Agnes Dörschlag z Pomorza Przedniego. — Odczyt ze skanu · XII 2026
+
+230. [Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, rocznik 39, 1898](https://archive.org/details/schriften383918971898phys/page/n282) · DE  
+   S. 43, list Praetoriusa z Chojnic, poz. 15: gałązka brzozy „von Herrn Gutsbesitzer Riek aus Domslaff”, 15 VII 1897. — Odczyt ze skanu · XII 2026
+
+231. [Drogisten-Zeitung, rocznik 24, 1898](https://www.digitale-sammlungen.de/de/view/bsb11853818?page=469) · DE  
+   Sprawozdanie z procesu aptekarza Siegfrieda Riessa z Hammersteinu przed izbą karną w Chojnicach. — Odczyt ze skanu · XII 2026
+
+232. [Deutsche Versicherungszeitung, rocznik 39, 1898](https://www.digitale-sammlungen.de/de/view/bsb11850630?page=101) · DE  
+   O artykułach Bernstena przeciw towarzystwu „Norddeutsche” z poprzedniego roku. Pismo broni towarzystwa. — Odczyt ze skanu · XII 2026
+
+233. [Beiträge zur Erläuterung des deutschen Rechts, rocznik 44, 1900](https://www.digitale-sammlungen.de/de/view/bsb12080368?page=628) · DE  
+   Nr 125, wyrok Sądu Rzeszy z 26 V 1900 r.: krowy „franko Bahnhof Domslaff bei Gotzkau”. — Odczyt ze skanu · XII 2026
+
+234. [Landwirtschaftliche Jahrbücher, tom uzupełniający za 1900 rok](https://www.digitale-sammlungen.de/de/view/bsb12059028?page=477) · DE  
+   S. 465, powiatowe towarzystwo rolnicze w Człuchowie: knury na stacje z Domslaff. — Odczyt ze skanu · XII 2026
+
+235. [Metallarbeiter, nr 16 z 22 II 1902](https://archive.org/details/metallarbeiter2819unse/page/n133) · DE  
+   Spis zgłoszeń, klasa 68a, B. 28833: „Fallenschloß. Friedrich Berger, Domslaff, W.-Pr.” — Odczyt ze skanu · XII 2026
+
+236. [Deutsch-Soziale Blätter, lato 1903](https://archive.org/details/bub_gb_iDwZAAAAYAAJ/page/n358) · DE  
+   Pismo antysemickie. Notatka o wygranej Böcklera i o roli „Bernsten-Domslaff”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
