@@ -110,7 +110,9 @@ W czasach Aleksandra Unruha, ostatniego starosty hamersztyńskiego, wieś miała
 
 ### Jak wieś trafiła do Unruha
 
-Skąd Unruh miał Domisław, widać w rejestrach królewskiej kancelarii. Pisarz notował w nich w kilku słowach każdy dokument z pieczęcią. 17 czerwca 1766 roku król pozwolił Ernstowi Weyherowi odstąpić wieś Domisław małżonkom Wedelstedtom, Michałowi i Annie z domu Kalckreyter. Czy Ernst był krewnym Mikołaja Wejhera z 1751 roku, nie wiemy. [183](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0079.htm)
+Skąd Unruh miał Domisław, widać w rejestrach królewskiej kancelarii. Pisarz notował w nich w kilku słowach każdy dokument z pieczęcią. 28 grudnia 1738 roku zapisał zgodę dla Mikołaja Weyhera, królewskiego podpułkownika, na odstąpienie Domisławia synowi. Imienia syna nie podał. To najpewniej ten sam Mikołaj, który w 1751 roku uwolnił Zalewskich, choć mógł to być też syn. [186](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2026/pages/PL_1_4_3-26_0081.htm)
+
+17 czerwca 1766 roku król pozwolił Ernstowi Weyherowi odstąpić wieś Domisław małżonkom Wedelstedtom, Michałowi i Annie z domu Kalckreyter. Ernst mógł być owym synem Mikołaja, ale żaden z wpisów tego nie mówi. [183](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0079.htm)
 
 Osobno liczono pięć włók we wsi. 31 stycznia 1766 roku dostał je Sabin Mańkowski, bo po śmierci ostatnich posiadaczy były wolne. Już 9 sierpnia król pozwolił mu oddać je Wedelstedtom. W styczniu 1767 roku kancelaria zawiadomiła o tym Komisję Skarbową. Pięć włók miał tu w 1565 roku sołtys. Czy chodzi o tę samą ziemię, wpisy nie mówią. [183](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0079.htm) [182](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0123.htm)
 
@@ -797,6 +799,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1695** — Opis dochodów plebana i nabożeństw w kościele św. Katarzyny. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
 
+**28 XII 1738** — Mikołaj Weyher może odstąpić Domisław synowi. [186](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2026/pages/PL_1_4_3-26_0081.htm)
+
 **1746** — Johann Gottfried Dittmer z Domisławia obywatelem Gdańska. [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft73.23588689/page/n127/mode/1up)
 
 **1751** — Uwolnienie rodziny Zalewskich z poddaństwa. [1](https://czarne.pl/solectwo-domislaw.html)
@@ -1050,7 +1054,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Andrzej Galimski** — Posiadacz wsi · 1653
 
-**Mikołaj Wejher** — Dokument z Gdańska · 1751
+**Mikołaj Wejher** — Posiadacz wsi · 1738, 1751
 
 **Ernst Weyher** — Odstąpił wieś · 1766
 
@@ -1791,6 +1795,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 185. [Metryka Koronna, Sigillata 33, od 1767 roku](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. S. 7, 30 I 1768, zgoda na odstąpienie starostwa hamersztyńskiego Aleksandrowi Unruhowi. Tamże, 12 II 1768, prawa jego żony. — Odczyt ze skanu · XII 2026
+
+186. [Metryka Koronna, Sigillata 26, lata 1735–1746](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2026/pages/PL_1_4_3-26_0081.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. K. 80–81, 28 XII 1738, zgoda dla Mikołaja Weyhera na odstąpienie Domisławia synowi. Tamże dwie podobne zgody na wsie Bielsk i Jabłowo. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
