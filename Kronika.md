@@ -243,7 +243,7 @@ Ogłoszenie z 1848 r. W drugim wierszu Patrimonial-Gericht Domslaff in Rummels
 
 ### Dobra Dörschlagów pod młotkiem
 
-Najwcześniejszy znany ślad Dörschlaga prowadzi do Stralsundu. W styczniu 1840 roku tamtejsza gazeta zapisała wśród przyjezdnych gospodarza rolnego Dörschlaga „aus Domslaff in Hinterpommern”. Zatrzymał się w gospodzie „König von Preußen”. Domisław nie leżał na Pomorzu Tylnym, ale chodzi najpewniej o niego, bo rok później Dörschlag podpisał tu ogłoszenie. Czy był już właścicielem dóbr, gazeta nie mówi. [192](https://www.digitale-sammlungen.de/de/view/bsb10618032?page=60)
+Najwcześniejszy znany ślad Dörschlaga prowadzi do Stralsundu. W styczniu 1840 roku tamtejsza gazeta zapisała wśród przyjezdnych gospodarza rolnego Dörschlaga „aus Domslaff in Hinterpommern”. Zatrzymał się w gospodzie „König von Preußen”. Domisław nie leżał na Pomorzu Tylnym, ale chodzi najpewniej o tę wieś, bo rok później Dörschlag podpisał tu ogłoszenie. Czy był już właścicielem dóbr, gazeta nie mówi. [192](https://www.digitale-sammlungen.de/de/view/bsb10618032?page=60)
 
 W maju 1841 roku G. Dörschlag podpisał w Domisławiu ogłoszenie o sprzedaży innego majątku, Gemel. W listopadzie 1857 roku w gdańskim hotelu zatrzymał się właściciel dóbr Holder-Egger, przy którym zapisano Domslaff. Sześć lat później ojcem syna urodzonego we wsi był C. Dörschlag. To on najpewniej jest także ojcem Maxa. Nie wiemy, jak dzielili się własnością ludzie wymienieni w 1841 i 1857 roku. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67174907/page/n7/mode/1up) [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67603561/page/n2/mode/1up) [73](https://archive.org/details/jbc.bj.uj.edu.pl.0453_NDIGCZAS041932_112228105/page/n7/mode/1up)
 
@@ -629,13 +629,13 @@ W styczniu 1947 roku ogłoszono w Szczecinie wykaz przedsiębiorstw, które prze
 
 Na początku 1949 roku wieś miała własną placówkę pocztowo-telefoniczną z miejscową siecią. Należała do najniższej grupy taryfowej. [195](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS096152_1949_0001/page/n1/mode/1up) W 1994 roku listy przynosili już doręczyciele z Wyczech. [46](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
 
-Leśnicy mieli wtedy jednostkę o nazwie Domisław. Od 1 marca 1950 roku była jednym z ośmiu nadleśnictw podległych nowemu biuru w Człuchowie. Komunikat nie podaje, gdzie stała jego siedziba. [145](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406177/page/n4/mode/1up)
+Po wojnie leśnicy mieli jednostkę o nazwie Domisław. Od 1 marca 1950 roku była jednym z ośmiu nadleśnictw podległych nowemu biuru w Człuchowie. Komunikat nie podaje, gdzie stała jego siedziba. [145](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406177/page/n4/mode/1up)
 
-W 1950 roku miesięcznik leśników pisał o wywożeniu drewna z lasu w pierwszym półroczu. Nadleśnictwo Domisław wywiozło 94 procent tego, co zaplanowano, najwięcej w zespole człuchowskim. Wszystkie nadleśnictwa zespołu wykonały razem 43 procent planu. [196](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS095406_1950_007/page/n19/mode/1up)
+W 1950 roku miesięcznik leśników pisał o wywożeniu drewna z lasu w pierwszym półroczu. Nadleśnictwo Domisław wywiozło 94 procent drewna i było pierwsze w zespole człuchowskim. Wszystkie nadleśnictwa zespołu wykonały razem 43 procent planu. [196](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS095406_1950_007/page/n19/mode/1up)
 
 Przed wyborami do Sejmu w 1952 roku całą gminę Cierznie objęto jednym obwodem. Mieszkańcy Domisławia mieli głosować w Cierzniach, w siedzibie gminnej rady. [146](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
 
-W spisie telefonów na 1954 rok Domisław ma własną sieć. Centrala pracowała od ósmej do piętnastej. Telefon miały gminna spółdzielnia „Samopomoc Chłopska”, nadleśnictwo, miejscowy PGR, sołtys i Rolniczy Zespół Spółdzielczy, czyli spółdzielnia rolnicza. Przy tej ostatniej nie podano miejscowości, więc działała najpewniej w Domisławiu. Kiedy powstała i jak długo istniała, nie wiemy. Do tej samej sieci należeli sołtysi Krzemieniewa i Sierpowa oraz gospodarstwa państwowe w Krzemieniewie i Malinowie. [197](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up)
+W spisie telefonów na 1954 rok Domisław ma własną sieć. Przy nazwie podano godziny pracy centrali, od ósmej do piętnastej. Telefon miały gminna spółdzielnia „Samopomoc Chłopska”, nadleśnictwo, miejscowy PGR, sołtys i Rolniczy Zespół Spółdzielczy, czyli spółdzielnia rolnicza. Przy tej ostatniej nie podano miejscowości, więc działała najpewniej w Domisławiu. Kiedy powstała i jak długo istniała, nie wiemy. Do tej samej sieci należeli sołtysi Krzemieniewa i Sierpowa oraz gospodarstwa państwowe w Krzemieniewie i Malinowie. Osobny numer miał w niej zespół PGR Wyczechy. [197](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up)
 
 Latem 1954 roku ogłoszono nowe granice obwodów łowieckich. Obwód nr 120 dostał nazwę Domisław. Miał 6510 hektarów. Granica biegła od Wyczech przez Biernatkę i Bińcze, dalej rzeką Szczyrą i przez Krzemieniewo, Sierpowo, Sokole, Czarne i Nadziejewo z powrotem do Wyczech. [198](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106109757/page/n11/mode/1up)
 
@@ -1053,6 +1053,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1936 | 500 | Zarys dziejów gminy. [1](https://czarne.pl/solectwo-domislaw.html) |
 | 1939 | 512 | Wykaz Rademachera. [29](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1970 | 472 | Opracowanie gminy. [1](https://czarne.pl/solectwo-domislaw.html) |
+| 1988 | 355 | Spis powszechny. [199](https://bdl.stat.gov.pl/bdl/start) |
+| 2002 | 361 | Spis powszechny. [199](https://bdl.stat.gov.pl/bdl/start) |
+| 2011 | 373 | Spis powszechny. [176](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) |
+| 2021 | 329 | Spis powszechny. [199](https://bdl.stat.gov.pl/bdl/start) |
 | 2025 | 288 | Zameldowani na koniec roku. [52](https://bip.czarne.pl/pobierz/13669#page=14) |
 
 ### Jak szukać w różnych językach
@@ -1872,10 +1876,13 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
    Obraz 19. Zwózka drewna w nadleśnictwach zespołu Człuchów, Domisław na pierwszym miejscu. — Odczyt ze skanu · XII 2026
 
 197. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up) · PL  
-   S. 57, sieć Domisław. Godziny pracy centrali według objaśnień na początku spisu. — Odczyt ze skanu · XII 2026
+   S. 57, sieć Domisław. Przy nazwie „L (8–15)”. Litera L oznacza według objaśnień na s. 8 ograniczoną służbę dzienną. — Odczyt ze skanu · XII 2026
 
 198. [Dziennik Urzędowy WRN w Koszalinie, nr 7 z 14 VII 1954 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106109757/page/n11/mode/1up) · PL  
    Poz. 19. Granice obwodów łowieckich, nr 120 „Domisław”. — Odczyt ze skanu · XII 2026
+
+199. [Główny Urząd Statystyczny, ludność w miejscowościach statystycznych, spisy z 1988, 2002 i 2021 r.](https://bdl.stat.gov.pl/bdl/start) · PL  
+   Bank Danych Lokalnych, tematy P2883, P2867 i P4182, Domisław, identyfikator 0742500: 355 osób w 1988 r., 361 w 2002 r. i 329 w 2021 r. Bank podaje pierwszą liczbę pod rokiem 1998, bo spis z 1988 r. przeliczono na podział terytorialny z 1 I 1998 r. Odczytano przez interfejs programistyczny banku. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
