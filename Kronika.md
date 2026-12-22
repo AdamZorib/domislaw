@@ -195,6 +195,8 @@ Ogłoszenie z lipca 1874 r. Pozycja 4 opisuje zagrodę we wsi i ziemię w pob
 
 Wiadomość z Czarnego z 3 lutego 1884 r. Dawny właściciel Dörschlag, nowy Müller z Berlina. [77](https://archive.org/details/jbc.bj.uj.edu.pl.0062_NDIGCZAS042923_103076576/page/n1/mode/1up)
 
+Książka adresowa wydana w Norymberdze w 1885 roku wciąż podaje jako właściciela C. Doerschlaga. Wymienia przy majątku gorzelnię parową i młyn zbożowy. Nazwisko było już nieaktualne, bo licytacja odbyła się rok wcześniej. [131](https://archive.org/details/17524144128888bsb-11654085)
+
 ### Pierwszy grudnia 1885 roku
 
 *Podział gminy i dóbr według spisu ludności*
@@ -230,6 +232,8 @@ Na dawnej mapie wystarczy znaleźć dwie litery „Sch.” i pójść wzrokiem n
 ### August Nitz i 54 uczniów
 
 Urodzony 28 listopada 1854 roku August Nitz kształcił się w seminarium nauczycielskim w Malborku. Przy nazwie seminarium widnieje rok 1876. W schematyzmie z 1887 roku jest jedynym nauczycielem jednoklasowej szkoły ewangelickiej w Domisławiu. Patronat sprawował miejscowy majątek. W opisie pojawia się również pastor Müller z Lędyczka. [15](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90) [16](https://poewangelicku.pl/przewodnik/de/schulen.html)
+
+Także w 1911 roku pracował tu jeden nauczyciel. Gdański almanach szkolny podaje tylko liczbę, bez nazwiska. [130](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
 ![Pozycja 10 w wykazie szkół](assets/nitz.jpg)
 
@@ -714,6 +718,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1910** — Nowy budynek szkoły i pałac według źródeł gminnych. [1](https://czarne.pl/solectwo-domislaw.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35)
 
 **1911** — Pieniądze na drogę do Krzemieniewa. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up)
+
+**1911** — Szkoła ma jednego nauczyciela. [130](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
 **13 IX 1912** — Następca tronu rusza stąd konno na manewry. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1/mode/1up)
 
@@ -1400,10 +1406,16 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
    Pommersches Geschlechterbuch, t. 7, Limburg 1967, s. 74–75. Ślub Augusta Gottlieba Hinzego i Wilhelmine Kaschke, Domslaff 14 IX 1832. Opracowanie genealogiczne, metryki nie widzieliśmy. — Odczyt ze skanu · XII 2026
 
 128. [Johann Friedrich Goldbeck, Volständige Topographie des Königreichs Preussen, cz. II](https://archive.org/details/10000859bsb/page/n192/mode/1up) · DE  
-   Marienwerder 1789. Wykaz miejscowości, s. 43, wiersz Domslav. Część opisowa, s. 77, punkt 5, dobra hamersztyńskie: https://archive.org/details/10000859bsb/page/n92/mode/1up — Odczyt ze skanu · XII 2026
+   Marienwerder 1789. Wykaz miejscowości, s. 43, wiersz Domslav. [Część opisowa, s. 77](https://archive.org/details/10000859bsb/page/n92/mode/1up), punkt 5, dobra hamersztyńskie. — Odczyt ze skanu · XII 2026
 
 129. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 1](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n299/mode/1up) · DE  
    Halle 1821, s. 288, poz. 1732, Domslaw. — Odczyt ze skanu · XII 2026
+
+130. [P. Gehrke, Danziger Schulalmanach für Westpreussen, 1911](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89) · DE  
+   Rocznik VII, s. 91, obraz 89. Powiat Schlochau, szkoły według liczby nauczycieli, bez nazwisk. Domslaff w grupie szkół z jedną siłą nauczycielską. Pomorska Biblioteka Cyfrowa. — Sprawdzono na obrazie strony · XII 2026
+
+131. [C. Leuchs, Adressbuch aller Länder der Erde, t. 11: Westpreussen, 1885](https://archive.org/details/17524144128888bsb-11654085) · DE  
+   S. 121 (obraz 187), właściciele dóbr w powiecie Schlochau. „Domslaff (Hammerstein): Doerschlag, C.”, gorzelnia parowa i młyn. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
