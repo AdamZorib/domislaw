@@ -22,6 +22,8 @@ Z 1408 roku pochodzi jeszcze jeden zapis. W księdze wydatków podskarbiego kr
 
 Program gminy podaje, że w XIV wieku Zakon nadał wieś rycerzom Thyrmenowi i Grelemu. Obaj wracają w dokumencie z 1425 roku. Lorencz Grelle i Hannos Tyrmann otrzymali wtedy od Zakonu dobra Paglau, czyli Pawłowo pod Chojnicami, w zamian za Domisław. Friedrich Lorentz wnioskował stąd, że wieś przeszła w bezpośrednie władanie Zakonu i mogła zostać na nowo osadzona jako chłopska. Przywileju lokacyjnego na to nie znał. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft66.22823998/page/n56/mode/1up)
 
+Jeszcze przed husytami, w 1410 roku, Domisław miał stać pusty. Napisał o tym geograf Walther Maas, powołując się na Kasiskego. W tamtym roku Zakon walczył z Polską pod Grunwaldem, ale czy wieś zniszczyła wojna, Maas nie mówi. Uważał, że wieś założono potem drugi raz i że w spisach podatkowych wraca dopiero w 1564 roku. Osiemnastu chłopów, zobowiązanych do pracy na folwarku, uprawiało wtedy 36 włók. [238](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=84) [239](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383)
+
 W pierwszej połowie XV wieku okolicę zniszczyła wojna. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. W 1437 roku komisja zakonna objechała komturię człuchowską. We wsiach zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Ile w Domisławiu, historyk Karl Kasiske nie podaje. [150](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
 
 Kto brał wtedy dochody ze wsi? Mówią o tym krótkie wpisy w Metryce Koronnej, czyli w księgach królewskiej kancelarii. Król zapisywał komuś pieniądze na mieście lub wsi. Kto chciał przejąć takie dobra, musiał spłacić poprzednika. W czerwcu 1478 roku Czarne z młynem trzymał Jerzy Tworkowski. Kazimierz Jagiellończyk pozwolił wtedy Mikołajowi Kościeleckiemu wykupić od niego miasto. [171](http://agadd2.home.net.pl/metrykalia/MK/0014/PL_1_4_1-014_0024.html) Najpewniej do tego nie doszło, bo w 1484 roku król zapisał Tworkowskiemu na Czarnem 200 florenów. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
@@ -2060,6 +2062,12 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 237. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) · DE  
    S. 128, poz. 470: „Domslaff”, właściciel hrabia Unruh, 26 włók, 136 mieszkańców. S. 23: właściciel mieszka w Warszawie. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
+
+238. [Walther Maas, Zur Siedlungskunde Westpreußens 1466–1772, 1958](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=84) · DE  
+   S. 76, nr 492, „Domslaff”. Za Karlem Kasiskem (wieś pusta w 1410 roku) i A. Blankem (dane z 1564 roku). Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+239. [Walther Maas, Mittelalterliche und spätere Siedlungsräume. Dargestellt am Schlochauer Land, 1956](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383) · DE  
+   „Zeitschrift für Ostforschung” 5, s. 369 i 374: „1410 wüst, Neugründung 1564”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
