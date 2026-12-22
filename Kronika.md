@@ -619,7 +619,7 @@ W 1970 roku wieś liczyła 472 mieszkańców. W opisie lat siedemdziesiątych po
 
 Gorzelnia pracowała już wiosną 1961 roku. Znalazła się wtedy na liście zakładów, do których wolno było wywozić ziemniaki z pól zagrożonych mątwikiem, szkodnikiem korzeni. [153](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153/page/n5/mode/1up)
 
-W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać usługi dla całej okolicy. Pod Czarnem wskazano dwie, Domisław i Wyczechy. W takiej wsi przewidywano między innymi ośmioklasową szkołę, przedszkole, ośrodek zdrowia, pocztę, wodociąg i bazę maszynową. To był plan. Szkoła w Domisławiu miała w 1986 roku cztery klasy. [157](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
+W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać usługi dla całej okolicy. Pod Czarnem wskazano dwie, Domisław i Wyczechy. W takiej wsi przewidywano między innymi ośmioklasową szkołę, przedszkole, ośrodek zdrowia, pocztę, wodociąg i bazę maszynową. To był plan. W tym samym wykazie przewidziano dla takich wsi także szkoły niepełne. Szkoła w Domisławiu miała w 1986 roku cztery klasy. [157](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
 PGR Domisław utrzymywał też drogę do gospodarstwa Sokole III. Tak zapisano w spisie według stanu z końca 1966 roku. Gdzie dokładnie leżało Sokole III, wykaz nie podaje. [158](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up)
 
