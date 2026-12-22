@@ -10,6 +10,12 @@ W 1570 roku poborca policzył w Domisławiu sześciu zagrodników. Trzech wpisa�
 
 ### Domeslaw, Domislov, Domiszlaw
 
+W lesie przy Domisławiu leżało kiedyś kilka czworokątnych grobów z kamieni. Pisze o nich sprawozdanie szczecińskiego towarzystwa historycznego z 1828 roku. Jeden otwarto około dziesięciu lat wcześniej. Urn w nim nie było. Znaleziono resztki spalonych kości, węgle i kilka całych czaszek bez śladów ognia, ułożonych między kamieniami. Wieku grobów nie podano, a ich miejsca nie znamy. [118](https://archive.org/details/jahresberichtvo00kunsgoog/page/n348/mode/1up)
+
+![Kamienne groby w lesie](assets/groby28.webp)
+
+Sprawozdanie z 1828 r., koniec s. 82 i początek s. 83. Nazwa Domslaw w drugim wierszu. [118](https://archive.org/details/jahresberichtvo00kunsgoog/page/n348/mode/1up)
+
 Gminna historia wywodzi nazwę od imienia Domasław i sięga z początkami osady XIII stulecia. Datowane formy, jakie przytacza, są późniejsze. Około 1400 roku pojawia się *Domeslaw*, w latach 1414–1438 *Domislov*. Po 1466 roku wieś należała do starostwa hamersztyńskiego z siedzibą w dzisiejszym Czarnem. W Domisławiu Górnym zachował się układ owalnicy. Drogi otaczają wydłużony środek dawnej wsi. [1](https://czarne.pl/solectwo-domislaw.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35)
 
 Z 1408 roku pochodzi jeszcze jeden zapis. W księdze wydatków podskarbiego krzyżackiego w Malborku, przy pobycie w Czarnem, wieś nazwano *Thomasloff*. Znamy go z omówienia w szczecińskim czasopiśmie z 1901 roku. [71](https://archive.org/details/rcin.org.pl.WA303_9537_C14-1901-7_MGPGA_19509/page/n9/mode/1up)
@@ -47,6 +53,8 @@ Hermann Freytag odnalazł obie nazwy w wykazie ordynacji. Nadziejewo występuje 
 ### Dwadzieścia lat na odbudowę
 
 W 1621 roku dożywotnie prawa do wsi otrzymali miecznik pruski Andrzej Zalewski i Katarzyna z Konarskich. Sumariusz Metryki Koronnej zapisuje nazwisko miecznika jako *Zaleski*. W Warszawie 12 grudnia 1635 roku król nadał mu spustoszoną wojną wieś w dwudziestoletnią dzierżawę, z zachowaniem praw dożywotnich. [1](https://czarne.pl/solectwo-domislaw.html) [5](https://www.agad.gov.pl/inwentarze/4SumariuszMK182.pdf#page=6)
+
+Odrębność wsi widać też w lustracjach, czyli spisach dóbr królewskich. W 1565 roku Domisław należał do starostwa hamersztyńskiego razem z Czarnem, Nadziejewem i Falkenwalde. W latach 1624 i 1765 zapisano go już osobno, jako wieś oddaną w wieczystą dzierżawę. Znamy te wpisy z niemieckiego opracowania z 1938 roku. [119](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up)
 
 | gburów | zagrodników | wadium |
 |---:|---:|---:|
@@ -94,6 +102,8 @@ W tej samej krótkiej charakterystyce znalazła się nauczycielka. Szyła i uc
 ### Co się stało z czterema włókami
 
 Według opracowania Łukasza Sikorry drewniana świątynia stała jeszcze w 1766 roku. Po przejściu tych ziem pod panowanie pruskie kościół zniesiono. W 1787 roku grunty plebańskie oddano w dzierżawę dziedziczną. Nie znamy stąd daty fizycznej rozbiórki budynku. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
+
+Max Toeppen wymienił w 1858 roku Domisław wśród dawnych filii katolickiej parafii w Czarnem. Dodał, że w wykazie z 1854 roku z czterech filii pozostało tylko Nadziejewo. [120](https://archive.org/details/bub_gb_rNvgBI0ualUC/page/n381/mode/1up)
 
 ## 1801–1886 · Dwie rubryki jednej miejscowości
 
@@ -241,6 +251,8 @@ W lutym 1900 roku ten sam majątek ogłaszał sprzedaż świń hodowlanych. Ter
 
 Oba ogłoszenia wydał majątek Maxa Bernstena. W marcu 1893 roku spłonęły tu dwie duże stajnie, a w nich 125 cennych świń i krowa. Rok później, 7 maja 1894 roku, we wsi zaczęła działać agencja pocztowa. Listy docierały do niej wozem i posłańcem z Czarnego. Obsługiwała też Sierpowo i kilka mniejszych miejscowości. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.068.10132728/page/n2/mode/1up) [78](https://archive.org/details/pbc.gda.pl.Nr_19_75110/page/n14/mode/1up)
 
+W grudniu 1895 roku gazeta z Grudziądza ogłosiła, że agentem pocztowym został sam Bernsten. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_284_257612/page/n4/mode/1up)
+
 Kilka tygodni po pożarze zarząd dóbr poprosił o przesunięcie drogi biegnącej przy podwórzu majątku w stronę Heinrichswalde, dzisiejszego Uniechowa. Miała się odsunąć o około 18 metrów. Wniosek ogłosił 1 maja 1893 roku naczelnik okręgu Retzlaff z sąsiedniego Falkenwalde. Mieszkańcy mieli cztery tygodnie na sprzeciw. Powodu nie podano, nie wiemy też, czy drogę przełożono. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up)
 
 Bernsten był znanym hodowcą. W październiku 1892 roku, pół roku przed pożarem, minister rolnictwa przyznał mu za bydło nagrodę państwową, żelazny medalion z wizerunkami krów. W tym samym miesiącu założyciele nowego niemieckiego związku hodowców świń powierzyli mu, wraz z innymi, przygotowanie statutu. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_237_245993/page/n1/mode/1up) [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_242_245998/page/n2/mode/1up)
@@ -257,9 +269,13 @@ Wiosną 1901 roku Bernsten stracił pieniądze przez człowieka, któremu ufał 
 
 Latem tego samego roku sąd w Pile skazał na miesiąc więzienia Ernsta Hoffmanna, dwudziestodwuletniego pracownika biurowego. Do 15 czerwca 1901 roku miał on posadę w majątku. Potem mieszkał w pilskim hotelu, podawał się za prawnika i kandydata na oficera i nie płacił rachunków. Z innym zakończeniem odszedł ze służby dawny karbowy Panknin. W 1899 roku dostał państwową odznakę honorową. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520679/page/n1/mode/1up) [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_180_160946/page/n4/mode/1up)
 
+Praca w oborach bywała niebezpieczna. W listopadzie 1896 roku siedemdziesięciojednoletni Pankow, który karmił bydło, spadł ze strychu z sianem i rozbił czaszkę. Zmarł następnego dnia. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_280_257844/page/n1/mode/1up)
+
 W 1903 roku Bernsten miał 912 hektarów, gorzelnię parową, młyn, mleczarnię parową i cegielnię. Na polach pracowało 68 koni. W oborach stało 251 sztuk bydła, z tego 183 krowy, do tego 509 owiec i 279 świń. [96](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) O stosunkach między pracownikami mówi wiadomość z grudnia 1902 roku. Trzej oborowi od pewnego czasu żyli w niezgodzie z parobkami. Ich przełożony przywiózł z Czarnego dwa rewolwery. W domu broń wypaliła w ręku jednego z oborowych i zabiła drugiego. Nazwisk gazeta nie podała. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [84](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72357443/page/n1/mode/1up)
 
 W sierpniu 1906 roku Bernsten otrzymał tytuł radcy ekonomicznego, po niemiecku *Oekonomierat*. Gazeta nadal nazywała go właścicielem dóbr rycerskich w Domisławiu, choć dwa miesiące wcześniej pisano już o odsprzedaży majątku przez bank. [102](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592323/page/n1/mode/1up) [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3)
+
+Książka adresowa z 1906 roku też wymienia go jako właściciela, w druku „Bernstein in Charlottenburg”. Charlottenburg był wtedy osobnym miastem pod Berlinem. Dane mogły być starsze niż rok wydania, dlatego wpis nie przesuwa daty sprzedaży. [121](https://archive.org/details/Posen)
 
 Po sprzedaży dóbr Bernsten mieszkał w Berlinie. W czasie wojny zgłosił się na ochotnika do służby na zapleczu frontu. Zmarł w Lublinie 18 czerwca 1916 roku, mając 67 lat. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_154_169789/page/n6/mode/1up)
 
@@ -332,6 +348,44 @@ Dwa lata później Timm był już w wojsku. W sierpniu 1916 roku szukał przez
 ![Timm z Domisławia, obecnie na froncie](assets/timm16.webp)
 
 Molkerei-Zeitung, 18 sierpnia 1916 r. Ogłoszenie 6193. [117](https://archive.org/details/molkereizeitung302unse/page/n119/mode/1up)
+
+### Siedemnaście nazwisk na listach strat
+
+W czasie pierwszej wojny światowej armia ogłaszała listy żołnierzy zabitych, rannych i zaginionych. W indeksie do nich przy Domisławiu są 73 wpisy z lat 1914–1919. To mniej więcej pięćdziesiąt osób, bo niektórzy wracają kilka razy. 32 wpisy mówią o ranach, 17 o śmierci, 12 o zaginięciu, 10 o niewoli, a dwa o powrocie. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Przy nazwisku podawano z reguły miejsce urodzenia. Nie wiemy więc, kto z tych ludzi nadal mieszkał we wsi. Data w tabeli to dzień wydania listy, a nie dzień śmierci. Od grudnia 1916 roku do końca 1918 roku nie drukowano oddziałów. Nie jest to też na pewno pełny spis poległych. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+*Polegli i zmarli urodzeni w Domisławiu, według list strat*
+
+| Nazwisko i imię | Lista z dnia | Oddział | Zapis |
+|---|---|---|---|
+| Sprenz Otto | 31 X 1914 | 91. pułk piechoty | poległ |
+| Fenner Hugo | 16 III 1915 | 34. pułk fizylierów | poległ |
+| Wollenberg Otto | 18 III 1915 | 21. rezerwowy pułk piechoty | poległ |
+| Krause Paul | 26 V 1915 | 61. pułk piechoty | poległ |
+| Braun Karl | 1 VI 1915 | 3. rezerwowy pułk piechoty | wcześniej ranny, zmarł 29 XI 1914 |
+| Kohls Otto | 14 VI 1915 | 114. pułk piechoty | poległ |
+| Pankow August | 4 X 1915 | 2. pułk grenadierów | poległ |
+| Wollenberg Paul | 21 II 1916 | 4. pułk piechoty Landwehry | poległ |
+| Küfer Friedrich | 5 IV 1916 | 4. pułk piechoty Landwehry | poległ |
+| Schnick Otto | 4 V 1916 | 2. pułk grenadierów | poległ |
+| Reske Wilhelm | 15 IX 1916 | 216. rezerwowy pułk piechoty | wcześniej ciężko ranny, zmarł |
+| Stern Gustav | 26 X 1916 | 42. pułk piechoty | poległ |
+| Kohls Wilhelm | 1 XI 1917 | — | zmarł z powodu choroby |
+| Pankow Paul | 6 III 1918 | — | wcześniej ciężko ranny, zmarł |
+| Reske Emil | 13 IX 1918 | — | poległ |
+| Labkau Otto | 2 X 1918 | — | poległ |
+| Krüger Paul | 30 XI 1918 | 265. pułk artylerii polowej | zmarł z ran 3 X 1918 |
+
+Kohls, Pankow, Reske i Wollenberg pojawiają się w tabeli po dwa razy. Lista nie mówi, czy byli to krewni. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Otto Pommerening, urodzony 21 sierpnia 1894 roku, trafił na listę pod błędnym nazwiskiem. W listopadzie 1916 roku wydrukowano, że zaginął Otto *Domereming*. Dwa miesiące później nazwisko poprawiono i dodano, że jest w niewoli. Lista z 28 lutego 1918 roku podaje, że był w obozie Carpiagne, został wymieniony i przebywa w Altonie. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+![Od zaginięcia do wymiany](assets/pommerening.webp)
+
+Trzy listy strat, z 28 XI 1916, 22 I 1917 i 28 II 1918 r. Na dole dopisek Ausgetauscht, wymieniony. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Hugo Nitz, urodzony w Domisławiu 15 października 1884 roku, był synem nauczyciela. Jego ojcem był najpewniej August Nitz, który uczył tu w 1887 roku. Hugo zdał maturę w Szczecinku w 1903 roku. W sierpniu 1915 roku ogłoszono, że zaginął jako zastępca oficera w 20. rezerwowym pułku piechoty. Rok później był już na liście jeńców. Ta sama data urodzenia w obu źródłach pokazuje, że chodzi o jednego człowieka. W dwóch wpisach wieś nazwano *Damschlaff*, dlatego nie ma ich wśród policzonych 73. [124](https://des.genealogy.net/eingabe-verlustlisten/search) [125](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20) [15](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
 
 ### Dwa domy, dwie daty
 
@@ -557,6 +611,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **11 III 1591** — Ordynacja Joachima Fabriciusa. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79)
 
+**1624** — Lustracja zapisuje Domisław osobno, poza starostwem. [119](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up)
+
 **12 XII 1635** — Umowa o odbudowę gospodarstw. [5](https://www.agad.gov.pl/inwentarze/4SumariuszMK182.pdf#page=6)
 
 **1695** — Opis dochodów plebana i nabożeństw w kościele św. Katarzyny. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
@@ -568,6 +624,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1772–1773** — Domslau w dwóch zestawieniach katastru. [7](https://www.odessa3.org/collections/land/wprussia/)
 
 **1787** — Dzierżawa ziemi plebańskiej. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
+
+**1828** — Wiadomość o kamiennych grobach w lesie. [118](https://archive.org/details/jahresberichtvo00kunsgoog/page/n348/mode/1up)
 
 **1836** — Sąd patrymonialny licytuje gospodarstwo Rehbronnów. [98](https://archive.org/details/bub_gb_vKwDAAAAcAAJ)
 
@@ -628,6 +686,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **13 IX 1912** — Następca tronu rusza stąd konno na manewry. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1/mode/1up)
 
 **VII–VIII 1914** — Mleczarnia szuka dzierżawcy, potem Timm kupuje sery. [115](https://archive.org/details/molkereizeitung282unse/page/n16/mode/1up) [116](https://archive.org/details/molkereizeitung282unse/page/n207/mode/1up)
+
+**1914–1919** — Na listach strat 73 wpisy z Domisławia, w tym 17 o śmierci. [124](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 **18 VIII 1916** — Ogłoszenie Timma, który jest na froncie. [117](https://archive.org/details/molkereizeitung302unse/page/n119/mode/1up)
 
@@ -809,6 +869,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Gustav Schreiber** — Nabywca majątku · 1906
 
 **Timm** — Mleczarnia · 1914–1916
+
+**Otto Pommerening** — Jeniec wojenny · 1916–1918
+
+**Hugo Nitz** — Maturzysta, jeniec wojenny · 1903, 1916
 
 **Tadeusz Kubik** — Relacja o gospodarstwie · 1967
 
@@ -1265,6 +1329,30 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 117. [„Molkerei-Zeitung”, nr 33, 18 VIII 1916](https://archive.org/details/molkereizeitung302unse/page/n119/mode/1up) · DE  
    Ogłoszenie 6193 z podpisem Timm, Domslaff, z. Zt. im Felde. — Odczyt ze skanu · XII 2026
+
+118. [Trzecie sprawozdanie towarzystwa historii i starożytności Pomorza, Szczecin 1828](https://archive.org/details/jahresberichtvo00kunsgoog/page/n348/mode/1up) · DE  
+   S. 82–83. Kamienne groby w lesie przy Domslaw i otwarcie jednego z nich. — Odczyt ze skanu · XII 2026
+
+119. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up) · DE  
+   „Zeitschrift des Westpreußischen Geschichtsvereins”, z. 74, 1938, s. 100. Skład starostwa hamersztyńskiego według lustracji z 1565, 1624 i 1765 roku. Rękopisów nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+120. [Max Toeppen, Historisch-comparative Geographie von Preussen](https://archive.org/details/bub_gb_rNvgBI0ualUC/page/n381/mode/1up) · DE  
+   Gotha 1858. Kościoły katolickie powiatu człuchowskiego. Domslaw wśród filii Czarnego i porównanie z wykazem z 1854 roku. — Odczyt ze skanu · XII 2026
+
+121. [Deutsches Reichs-Adreßbuch, 1906](https://archive.org/details/Posen) · DE  
+   Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich, s. 614, powiat Schlochau. Hasło Domsloff b. Hammerstein. — Odczyt ze skanu · XII 2026
+
+122. [„Der Gesellige”, nr 284, Grudziądz, 4 XII 1895 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_284_257612/page/n4/mode/1up) · DE  
+   Personalien bei der Post. Bernsten przyjęty jako agent pocztowy w Domisławiu. — Odczyt ze skanu · XII 2026
+
+123. [„Der Gesellige”, nr 280, Grudziądz, 28 XI 1896 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_280_257844/page/n1/mode/1up) · DE  
+   Korespondencja z Człuchowa z 26 listopada. Śmierć Pankowa. — Odczyt ze skanu · XII 2026
+
+124. [Deutsche Verlustlisten 1914–1919](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
+   Urzędowe listy strat. Indeks i skany Verein für Computergenealogie, CC0, doi 10.5281/zenodo.18330751. Szukaj miejscowości Domslaff. Obejrzano wszystkie 17 wpisów o śmierci i opisane losy. — Odczyt ze skanu · XII 2026
+
+125. [Gimnazjum w Szczecinku, sprawozdanie za rok 1903/04](https://kpbc.umk.pl/Content/235394/PDF/1686_Neustettin_programm_1904_001.pdf#page=20) · DE  
+   S. 20, maturzyści z Wielkanocy 1903, nr 1. Hugo Nitz, urodzony w Domslaff 15 X 1884 r. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
