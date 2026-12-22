@@ -40,7 +40,7 @@ W 1545 roku Knutów już tu nie było. Czarne trzymał Jan Kościelecki, wojewo
 
 Następny był Feliks Konarski. Zygmunt August oddał mu Czarne i Biały Bór prawem lennym, za służbę na dworze. Konarski zapisał na nich posag żonie Barbarze, córce zmarłego Michała z Zelisławia. Zrobił to bez zgody króla. W 1557 roku Zygmunt August zatwierdził ten zapis. [165](http://agadd2.home.net.pl/metrykalia/MK/0089/PL_1_4_1-089_0780.html) [166](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) Później ustawy unieważniły takie darowizny. 3 lipca 1567 roku król dał więc małżonkom te same starostwa z wsiami na całe życie. Mieli co roku oddawać czwartą część dochodów, czyli kwartę. [166](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) To ten sam Konarski, który w 1570 roku rozliczał podatek z Domisławia. [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
-W czerwcu 1576 roku Konarscy mogli wszystko stracić. Feliks i Mikołaj Konarscy nie oddali kwarty do Zielonych Świątek. Stefan Batory uznał, że z mocy prawa stracili starostwo, i nadał je dożywotnio Krzysztofowi Lanckorońskiemu, kasztelanowi małogoskiemu. Kim był Mikołaj dla Feliksa, wpis nie mówi. [174](http://agadd2.home.net.pl/metrykalia/MK/0114/PL_1_4_1-114_0187.html) Nadanie najpewniej nie weszło w życie. Rok później ziemią zarządzała wdowa po Feliksie, a potem starostą był Michał Konarski. [172](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0005v.htm) [168](http://agadd2.home.net.pl/metrykalia/MK/0133/PL_1_4_1-133_0385.html)
+W czerwcu 1576 roku Konarscy mogli wszystko stracić. Feliks i Mikołaj Konarscy nie oddali kwarty do Zielonych Świątek. Stefan Batory uznał, że z mocy prawa stracili starostwo, i nadał je dożywotnio Krzysztofowi Lanckorońskiemu, kasztelanowi małogoskiemu. Mikołaj był najpewniej bratem Feliksa. Przywilej na jarmarki w Czarnem z 1551 roku nazywa Mikołaja i Feliksa Konarskich rodzonymi braćmi. [178](http://agadd2.home.net.pl/metrykalia/MK/0080/PL_1_4_1-080_0106.html) [174](http://agadd2.home.net.pl/metrykalia/MK/0114/PL_1_4_1-114_0187.html) Nadanie najpewniej nie weszło w życie. Rok później ziemią zarządzała wdowa po Feliksie, a potem starostą był Michał Konarski. [172](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0005v.htm) [168](http://agadd2.home.net.pl/metrykalia/MK/0133/PL_1_4_1-133_0385.html)
 
 Wiosną 1577 roku Feliks już nie żył, a wdowa po nim miała spór z pomorskim sąsiadem. 18 marca poskarżył się na nią Stefanowi Batoremu książę Kazimierz, biskup kamieński. Chodziło o grunt Linow w okolicy Bobolic. Ziemia długo leżała odłogiem. Dawała tylko tyle, ile las, polowanie i pastwiska. Wdowa zaczęła ją mierzyć, a podobno także sprowadzać osadników i stawiać chaty. [172](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0005v.htm)
 
@@ -173,7 +173,7 @@ Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przes
 
 Sześć lat później Prusy powołały obronę krajową, Landwehrę. Domisław leżał wtedy w powiecie chojnickim. Miał on wystawić 1700 piechurów i 140 jeźdźców. Losowanie zaczęło się 19 kwietnia 1813 roku. 24 maja pięć kompanii zebrało się w Hammersteinie, dzisiejszym Czarnem, i utworzyło batalion kapitana von Czarneckiego. [170](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
-Wielu ludzi nie chciało iść do wojska. W nocy z 19 na 20 czerwca urządzono obławę. W całym powiecie zatrzymano 372 Polaków i 62 Niemców, a w następnych dniach jeszcze około 60 osób. Ludzi było już zresztą mniej. W pięciu powiatach na zachód od Wisły od 1811 do marca 1813 roku ubyło ich około 18 tysięcy. Kto z Domisławia trafił do Landwehry, nie wiemy. [170](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+Wielu ludzi nie chciało iść do wojska. Źródło pisze tak przede wszystkim o wsiach polskojęzycznych. W niemieckich częściach powiatu ludzie stawili się przeważnie bez przymusu. W nocy z 19 na 20 czerwca urządzono obławę. W całym powiecie zatrzymano 372 Polaków i 62 Niemców, a w następnych dniach jeszcze około 60 osób. Ludzi było już zresztą mniej. W pięciu powiatach na zachód od Wisły od 1811 do marca 1813 roku ubyło ich około 18 tysięcy. Kto z Domisławia trafił do Landwehry, nie wiemy. [170](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
 ## 1801–1886 · Dwie rubryki jednej miejscowości
 
@@ -1725,6 +1725,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 177. [Raport o stanie Gminy Czarne za 2025 rok](https://bip.czarne.pl/pobierz/13669) · PL  
    S. 163, obraz 165. Domisław Górny: wiek i długość sieci, projekt nowego wodociągu. — Odczyt ze skanu · XII 2026
+
+178. [Metryka Koronna, księga MK 80, k. 51–52](http://agadd2.home.net.pl/metrykalia/MK/0080/PL_1_4_1-080_0106.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Przywilej na jarmarki i targi w Czarnem, Wilno, 11 sierpnia 1551 r.: „Nicolaus et Foelix Conarski, fratres germani”. Tekst łaciński. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
