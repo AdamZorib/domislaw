@@ -122,7 +122,7 @@ Wedelstedtowie nie zostali długo. 18 maja 1768 roku dostali zgodę na odstąpie
 
 Zgoda na odstąpienie wsi, zapisana pod 18 maja 1768 roku. W pierwszym wierszu „de Villa Domysław”, w czwartym „Alexandri Unrug”. Sigillata 32, k. 27. [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm)
 
-Na każdą z tych zmian musiał pozwolić król, więc Domisław był najpewniej nadal dobrem królewskim. W 1789 roku Goldbeck opisał go już jako szlacheckie dobro hrabiego. Kiedy dokładnie wieś stała się prywatną własnością, z rejestrów nie wynika. [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm) [128](https://archive.org/details/10000859bsb/page/n192/mode/1up)
+Na każdą z tych zmian musiał pozwolić król, więc Domisław był najpewniej nadal dobrem królewskim. Jeszcze lustracja z 1765 roku zapisała go jako wieś w wieczystej dzierżawie. [119](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up) W 1789 roku Goldbeck opisał go już jako szlacheckie dobro hrabiego. Kiedy dokładnie wieś stała się prywatną własnością, z rejestrów nie wynika. [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm) [128](https://archive.org/details/10000859bsb/page/n192/mode/1up)
 
 ### Domisławianin zostaje gdańszczaninem
 
