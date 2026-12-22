@@ -233,6 +233,8 @@ Domisław miał własny sąd patrymonialny, czyli sąd właściciela dóbr nad m
 
 W lutym 1836 roku sąd wystawił na przymusową sprzedaż gospodarstwo nr 8. Trzymali je w wieczystej dzierżawie Andreas Rehbronn i jego żona Appollonia z domu Kluck. Wyceniono je na 500 talarów. Pierwszy termin, 18 marca, okazał się pomyłką w druku. W sprostowaniu przesunięto go na 18 maja. [98](https://archive.org/details/bub_gb_vKwDAAAAcAAJ)
 
+Jesienią 1842 roku w Domisławiu wybuchła ospa owiec. 7 listopada ogłoszono, że wieś jest zamknięta. Nie wolno było handlować owcami, wełną, skórami ani paszą. [211](https://www.digitale-sammlungen.de/de/view/bsb10014914?page=853)
+
 Dwanaście lat później przyszła kolej na numer pierwszy, gospodarstwo sołeckie Augusta Schmidta. Miało 242 morgi chełmińskie, czyli około 136 hektarów, i wartość 4158 talarów. Licytację wyznaczono na 21 grudnia 1848 roku w Domisławiu. Kto kupił oba gospodarstwa, na razie nie wiadomo. [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ)
 
 Do licytacji 21 grudnia jednak nie doszło. Na początku grudnia 1848 roku sąd patrymonialny Domisławia, urzędujący w Miastku, odwołał termin. Powodu nie podał. Nie wiemy też, czy wyznaczono nowy. [175](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1052/mode/1up)
@@ -278,6 +280,8 @@ Książka adresowa wydana w Norymberdze w 1885 roku wciąż podaje jako właś
 ### Klamrothowie, drudzy właściciele we wsi
 
 Dörschlagowie nie byli jedynymi właścicielami ziemi w Domisławiu. W kwietniu 1865 roku do gimnazjum w Szczecinku przyjęto Helmuta Klamrotha. Urodził się 15 marca 1851 roku w Człuchowie, a jego ojciec miał dobra w Domisławiu. Maturę Helmut zdał 4 sierpnia 1870 roku, na przyspieszonym egzaminie wojennym bez części pisemnej. W 1907 roku mieszkał w Bydgoszczy i był radcą podatkowym. [132](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n43/mode/1up)
+
+Obie rodziny są na liście udziałowców przyszłej kolei z przełomu 1869 i 1870 roku. C. Dörschlag zapisał się na tysiąc talarów, a E. Klamroth na dwieście. Czy zapłacili, nie wiemy, bo wielu podpisanych po cichu zwolniono z wpłaty. [207](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
 ![Helmut Klamroth, syn właściciela z Domisławia](assets/klamroth.webp)
 
@@ -377,9 +381,11 @@ Kilka tygodni po pożarze zarząd dóbr poprosił o przesunięcie drogi biegną
 
 Pod koniec grudnia 1893 roku wśród inwentarza na folwarku Domslaff wybuchła pryszczyca. Na targi w Czarnem nie wolno było przyprowadzać bydła ani świń. Stacja w Czarnem nie mogła też przyjmować do transportu bydła, świń i owiec. [140](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_001_246640/page/n4/mode/1up)
 
-Bernsten był znanym hodowcą. W październiku 1892 roku, pół roku przed pożarem, minister rolnictwa przyznał mu za bydło nagrodę państwową, żelazny medalion z wizerunkami krów. W tym samym miesiącu założyciele nowego niemieckiego związku hodowców świń powierzyli mu, wraz z innymi, przygotowanie statutu. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_237_245993/page/n1/mode/1up) [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_242_245998/page/n2/mode/1up)
+Bernsten miał Domisław najpóźniej w październiku 1890 roku. Gazeta wymieniła go wtedy wśród właścicieli dóbr, którzy zatrzymali się w gdańskim hotelu. [208](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703904/page/n2/mode/1up) Był znanym hodowcą. W październiku 1892 roku, pół roku przed pożarem, minister rolnictwa przyznał mu za bydło nagrodę państwową, żelazny medalion z wizerunkami krów. W tym samym miesiącu założyciele nowego niemieckiego związku hodowców świń powierzyli mu, wraz z innymi, przygotowanie statutu. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_237_245993/page/n1/mode/1up) [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_242_245998/page/n2/mode/1up)
 
 W 1896 roku Bernsten zaszczepił swoje stado przeciw różycy, groźnej chorobie świń. Zastrzyki robił powiatowy weterynarz Peters z Człuchowa. W trzech turach dostało je 445 zwierząt, dziewięć z nich padło. Właściciel opisał próbę w prasie rolniczej, a pismo weterynaryjne streściło artykuł i wytknęło, że nie wszystkie padłe sztuki zbadano. Do lata 1898 roku zaszczepił inną surowicą, Lorenza, ponad dwa tysiące świń. Według sprawozdania ze zjazdu hodowców tym razem nie stracił żadnej. [110](https://archive.org/details/deutsche-tierarztliche-wochenschrift-5.1897) [111](https://archive.org/details/deutsche-tierarztliche-wochenschrift-6.1898/page/n364/mode/1up)
+
+W wyborach 1893 roku dwór i wieś głosowały w dwóch różnych miejscach: dwór w okręgu Krzemieniewo, a wieś w okręgu Peterswalde. Złożono na to skargę. Komisja parlamentu ją odrzuciła, bo wieś i dwór były osobnymi gminami. [209](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=774)
 
 Wiosną 1898 roku Bernsten zażądał, żeby piekarnie, cukiernie i gospody wywieszały informację, czy używają margaryny, czy czystego masła. Piekarz z Grudziądza odpowiedział mu w gazecie. Skoro tak, niech właściciel Domisławia ustawi przy polach tablice z informacją, czym je nawozi. Klienci rzeźników też chętnie by się dowiedzieli, czym karmi świnie. [93](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85529166/page/n2/mode/1up)
 
@@ -388,6 +394,8 @@ Latem 1899 roku przedsiębiorca budowlany P. Tschierschke szukał od piętnastu 
 ### Rachmistrz, oszust i karbowy
 
 Wiosną 1901 roku Bernsten stracił pieniądze przez człowieka, któremu ufał bez zastrzeżeń. Dał rachmistrzowi Grohemu 1500 marek w banknotach do wysłania władzom w Kwidzynie. Grohe zaniósł list na dworzec i zniknął. Bernsten zapytał telegraficznie, czy przesyłka dotarła. Dotarła. Pod wieczór przyszła druga depesza. W kopercie były tylko skrawki papieru. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520490/page/n1/mode/1up)
+
+11 kwietnia 1903 roku wieczorem na przystanku w Domisławiu przetaczano pociąg towarowy. Zderzaki przygniotły hamulcowego Schmidta ze Szczecinka. Czy przeżył, gazeta nie wiedziała. [210](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_088_164252/page/n2/mode/1up)
 
 Latem tego samego roku sąd w Pile skazał na miesiąc więzienia Ernsta Hoffmanna, dwudziestodwuletniego pracownika biurowego. Do 15 czerwca 1901 roku miał on posadę w majątku. Potem mieszkał w pilskim hotelu, podawał się za prawnika i kandydata na oficera i nie płacił rachunków. Z innym zakończeniem odszedł ze służby dawny karbowy Panknin. W 1899 roku dostał państwową odznakę honorową. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520679/page/n1/mode/1up) [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_180_160946/page/n4/mode/1up)
 
@@ -1920,6 +1928,21 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 206. [Szczeciński Dziennik Wojewódzki, nr 12 z 1948 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406119/page/n2/mode/1up) · PL  
    Poz. 94, s. 140–141. Zarządzenie wojewody o rokach urzędowych, czyli wyjazdowych dyżurach starostów, w życie od 1 VIII 1948 r. Cierznie: drugi czwartek miesiąca, godz. 10. — Odczyt ze skanu · XII 2026
+
+207. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) · DE  
+   S. 37–57. Poz. 263: E. Klamroth, właściciel dóbr, 200 talarów. Poz. 432: C. Doerschlag, właściciel dóbr rycerskich, 1000 talarów. W druku „Damslaff”. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+
+208. [Danziger Zeitung, nr 18552 z 17 X 1890 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703904/page/n2/mode/1up) · DE  
+   Lista gości hotelowych: „Bernstens a. Domslaff” wśród właścicieli dóbr rycerskich. — Odczyt ze skanu · XII 2026
+
+209. [Haus der Abgeordneten 1894, druk nr 85, skargi na wybory w powiecie człuchowskim](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=774) · DE  
+   S. 1474–1475. Dwór Domslaff przydzielono do okręgu Krummensee, gminę do okręgu Peterswalde. Komisja uznała skargę za bezzasadną. — Odczyt ze skanu · XII 2026
+
+210. [Thorner Presse, nr 88 z kwietnia 1903 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_088_164252/page/n2/mode/1up) · DE  
+   Wiadomość ze Szczecinka z 12 kwietnia o wypadku na przystanku Domslaff. — Odczyt ze skanu · XII 2026
+
+211. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1842, s. 393, pkt IV](https://www.digitale-sammlungen.de/de/view/bsb10014914?page=853) · DE  
+   Ogłoszenie z 7 listopada 1842 r. o ospie owiec w Domslaw w powiecie człuchowskim. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
