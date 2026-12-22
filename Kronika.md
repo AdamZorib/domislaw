@@ -902,6 +902,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 W 1885 roku obie części wsi podlegały pod urząd stanu cywilnego Krummensee (Krzemieniewo). Dla katolików szukaj Hammerstein (Czarne). Dla ewangelików spis z 1885 roku wskazuje Landeck (Lędyczek), a ten z 1910 roku Breitenfelde (Sierpowo). [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [24](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html).
+
 W 1929 roku Domslaff stało się samodzielną gminą ewangelicką. Według Westpreussen.de miejscowe księgi mogły ulec zniszczeniu w czasie drugiej wojny światowej. To przypuszczenie dotyczy ksiąg kościelnych. Wciąż warto szukać w rejestrach cywilnych. [31](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=607)
 
 ### Siedem teczek w Pile
