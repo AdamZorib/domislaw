@@ -108,6 +108,20 @@ W 1751 roku Mikołaj Wejher wystawił w Gdańsku dokument zwalniający rodzinę 
 
 W czasach Aleksandra Unruha, ostatniego starosty hamersztyńskiego, wieś miała kuźnię, karczmę i folwark. Opis drugiej połowy stulecia mówi o pięciu robotnikach folwarcznych i osiemnastu rodzinach chłopskich. Dwanaście prowadziło gospodarstwa rolne, jedna hodowała pięćdziesiąt owiec, pięć nie miało ziemi. Tego zestawienia nie można dopasować osoba po osobie do pruskiego katastru. [1](https://czarne.pl/solectwo-domislaw.html) [7](https://www.odessa3.org/collections/land/wprussia/)
 
+### Jak wieś trafiła do Unruha
+
+Skąd Unruh miał Domisław, widać w rejestrach królewskiej kancelarii. Pisarz notował w nich w kilku słowach każdy dokument z pieczęcią. 17 czerwca 1766 roku król pozwolił Ernstowi Weyherowi odstąpić wieś Domisław małżonkom Wedelstedtom, Michałowi i Annie z domu Kalckreyter. Czy Ernst był krewnym Mikołaja Wejhera z 1751 roku, nie wiemy. [183](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0079.htm)
+
+Osobno liczono pięć włók we wsi. 31 stycznia 1766 roku dostał je Sabin Mańkowski, bo po śmierci ostatnich posiadaczy były wolne. Już 9 sierpnia król pozwolił mu oddać je Wedelstedtom. W styczniu 1767 roku kancelaria zawiadomiła o tym Komisję Skarbową. Pięć włók miał tu w 1565 roku sołtys. Czy chodzi o tę samą ziemię, wpisy nie mówią. [183](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0079.htm) [182](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0123.htm)
+
+Wedelstedtowie nie zostali długo. 18 maja 1768 roku dostali zgodę na odstąpienie wsi i pięciu włók Aleksandrowi Unruhowi i jego żonie, Marii Annie Wilhelminie z domu Berlepsch. Wpis nazywa ich starostami hamersztyńskimi. Samo starostwo Unruh przejmował od Kazimierza Raczyńskiego kilka miesięcy wcześniej, za zgodą z 30 stycznia. [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm) [185](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm)
+
+![Domisław przechodzi na Unruhów](assets/sig1768.webp)
+
+Zgoda na odstąpienie wsi, zapisana pod 18 maja 1768 roku. W pierwszym wierszu „de Villa Domysław”, w czwartym „Alexandri Unrug”. Sigillata 32, k. 27. [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm)
+
+Na każdą z tych zmian musiał pozwolić król, więc Domisław był najpewniej nadal dobrem królewskim. W 1789 roku Goldbeck opisał go już jako szlacheckie dobro hrabiego. Kiedy dokładnie wieś stała się prywatną własnością, z rejestrów nie wynika. [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm) [128](https://archive.org/details/10000859bsb/page/n192/mode/1up)
+
 ### Domisławianin zostaje gdańszczaninem
 
 W 1746 roku prawo miejskie w Gdańsku otrzymał Johann Gottfried Dittmer z Domisławia. Zapisano go jako *Arbeitsmann*, czyli robotnika, nie kupca ani rzemieślnika. Dziewiętnaście lat wcześniej w tej samej grupie przyjęto Martina George’a Dittmara z sąsiedniego Sokola. Nazwiska są niemal takie same. Czy łączyło ich pokrewieństwo, wykaz nie mówi. [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft73.23588689/page/n127/mode/1up)
@@ -149,7 +163,7 @@ W części opisowej tej samej książki Domisław stoi obok dóbr hamersztyński
 
 Jak królewska domena trafiła do hrabiego? Goldbeck wyjaśnia to kilka stron wcześniej. Po rozbiorze w zamku w Czarnem urządzono urząd królewskich dóbr. W 1787 roku król pruski oddał zamek i kilka miejscowości Unruhowi, bo dawny starosta potrafił dowieść, że kupił je za własne pieniądze. Czy dotyczyło to także Domisławia, książka nie mówi. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up)
 
-Domisław należał do Unruha już wcześniej. Pruska lista właścicieli z 1774 roku zapisuje go jako jego dobra, trzynaście lat przed zwrotem zamku. Dawny starosta hamersztyński, hrabia von Unruh, miał wtedy 52 lata i mieszkał w Warszawie. Lista podaje przy nim imię Uhland. Opracowanie historyków gminy nazywa ostatniego starostę Aleksandrem. Najpewniej chodzi o tego samego człowieka, ale skąd różnica imion, nie wiemy. [137](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27) [1](https://czarne.pl/solectwo-domislaw.html)
+Domisław należał do Unruha już wcześniej. Pruska lista właścicieli z 1774 roku zapisuje go jako jego dobra, trzynaście lat przed zwrotem zamku. Dawny starosta hamersztyński, hrabia von Unruh, miał wtedy 52 lata i mieszkał w Warszawie. Lista podaje przy nim imię Uhland. Opracowanie historyków gminy nazywa ostatniego starostę Aleksandrem. Aleksandrem jest też w królewskim rejestrze z 1768 roku, przy przejęciu Domisławia. Najpewniej chodzi o tego samego człowieka, ale skąd różnica imion, nie wiemy. [137](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27) [1](https://czarne.pl/solectwo-domislaw.html) [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm)
 
 Goldbeck podaje więc kościół jeszcze w 1789 roku, choć według Sikorry zniesiono go po przejściu pod panowanie pruskie. Nie wiemy, czy budynek wtedy stał, czy autor przepisał starsze dane. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
 
@@ -787,6 +801,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1751** — Uwolnienie rodziny Zalewskich z poddaństwa. [1](https://czarne.pl/solectwo-domislaw.html)
 
+**31 I 1766** — Pięć włók w Domisławiu dla Sabina Mańkowskiego. [183](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0079.htm)
+
+**17 VI 1766** — Ernst Weyher może odstąpić wieś Wedelstedtom. [183](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0079.htm)
+
+**18 V 1768** — Wedelstedtowie mogą odstąpić wieś Aleksandrowi Unruhowi i jego żonie. [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm)
+
 **1772–1773** — Domslau w dwóch zestawieniach katastru. [7](https://www.odessa3.org/collections/land/wprussia/)
 
 **1774** — Domisław na liście właścicieli jako dobra hrabiego Unruha, dawnego starosty. [137](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27)
@@ -1031,6 +1051,14 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Andrzej Galimski** — Posiadacz wsi · 1653
 
 **Mikołaj Wejher** — Dokument z Gdańska · 1751
+
+**Ernst Weyher** — Odstąpił wieś · 1766
+
+**Sabin Mańkowski** — Pięć włók · 1766
+
+**Michał i Anna Wedelstedtowie** — Posiadacze wsi · 1766–1768
+
+**Maria Anna Wilhelmina Unruh** — Z domu Berlepsch · 1768
 
 **Aleksander Unruh** — Starosta · XVIII w.
 
@@ -1751,6 +1779,18 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 181. [Raport o stanie Gminy Czarne za 2018 rok](https://bip.czarne.pl/pobierz/7072) · PL  
    S. 49, obraz 51. Mieszkania chronione. — Odczyt ze skanu · XII 2026
+
+182. [Metryka Koronna, Sigillata 30, lata 1764–1767](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0123.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. K. 123, 9 VIII 1766, zgoda na odstąpienie pięciu włók w Domisławiu. K. 186–186v, 29 I 1767, list do Komisji Skarbowej. — Odczyt ze skanu · XII 2026
+
+183. [Metryka Koronna, Sigillata 31, lata 1764–1767](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0079.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. K. 55, 31 I 1766, pięć włók dla Sabina Mańkowskiego. K. 79, 17 VI 1766, zgoda dla Ernsta Weyhera na odstąpienie wsi. — Odczyt ze skanu · XII 2026
+
+184. [Metryka Koronna, Sigillata 32, od 1767 roku](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. K. 27, 18 V 1768, dwie zgody: na odstąpienie wsi i na odstąpienie pięciu włók, obie dla małżonków Unruhów. — Odczyt ze skanu · XII 2026
+
+185. [Metryka Koronna, Sigillata 33, od 1767 roku](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. S. 7, 30 I 1768, zgoda na odstąpienie starostwa hamersztyńskiego Aleksandrowi Unruhowi. Tamże, 12 II 1768, prawa jego żony. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
