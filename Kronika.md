@@ -159,6 +159,16 @@ Leksykon Niemiec Eugena Huhna, w tomie z 1848 roku, ma przy Domslaw tylko osiem 
 
 Mützell, t. 1, s. 288. Pozycja 1732. Kolejno: rodzaj, powiat, właściciel, parafia, mieszkańcy, poczta. [129](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n299/mode/1up)
 
+### Wojsko w okolicy, 1807 i 1813
+
+W lutym 1807 roku wojska Napoleona ciągnęły pod Gdańsk. Dywizja z Badenii szła ze Szczecinka przez Człuchów i Chojnice, a przed nią legia złożona z Polaków. Badeński generał von Cloßmann skarżył się na legię. Pisał, że tam, skąd odchodzi, zostają tylko ślady spustoszenia. Na nocleg wojsko schodziło nieraz trzy, cztery godziny w bok od rozjeżdżonej drogi. [169](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
+
+Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przeszła niedaleko. Czy ktoś nocował w Domisławiu, książka nie mówi. Generał pisał o sojusznikach, z którymi szedł. Głosu mieszkańców nie znamy.
+
+Sześć lat później Prusy powołały obronę krajową, Landwehrę. Domisław leżał wtedy w powiecie chojnickim. Miał on wystawić 1700 piechurów i 140 jeźdźców. Losowanie zaczęło się 19 kwietnia 1813 roku. 24 maja pięć kompanii zebrało się w Hammersteinie, dzisiejszym Czarnem, i utworzyło batalion kapitana von Czarneckiego. [170](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+
+Wielu ludzi nie chciało iść do wojska. W nocy z 19 na 20 czerwca urządzono obławę. W całym powiecie zatrzymano 372 Polaków i 62 Niemców, a w następnych dniach jeszcze około 60 osób. Ludzi było już zresztą mniej. W pięciu powiatach na zachód od Wisły od 1811 do marca 1813 roku ubyło ich około 18 tysięcy. Kto z Domisławia trafił do Landwehry, nie wiemy. [170](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+
 ## 1801–1886 · Dwie rubryki jednej miejscowości
 
 W wykazie z 1868 roku wystarcza jeden wiersz. W spisie z 1885 roku trzeba obejrzeć cztery strony. Nazwa pozostaje ta sama, zmienia się sposób liczenia. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210) [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
@@ -758,6 +768,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1787** — Dzierżawa ziemi plebańskiej. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
 
 **1789** — Domslav u Goldbecka: 22 dymy, właścicielem hrabia Unruh. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up)
+
+**II 1807** — Wojska badeńskie i polska legia idą ze Szczecinka przez Człuchów pod Gdańsk. [169](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
+
+**24 V 1813** — W Hammersteinie zbiera się pięć kompanii Landwehry powiatu chojnickiego. [170](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
 **1821** — Domslaw w słowniku Mützella: 104 mieszkańców. [129](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n299/mode/1up)
 
@@ -1662,6 +1676,12 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 168. [Sumariusz Metryki Koronnej. Seria Nowa, t. II, MK 133](http://www.agad.gov.pl/pomoce/MK_133.xml) · PL  
    Archiwum Główne Akt Dawnych. Poz. 345, k. 561v–562, Lublin, 10 maja 1593 r. Dożywocie Michała i Doroty Konarskich. W przypisie wydawcy nadanie z 3 marca 1585 r., k. 190v–191. — Streszczenie wpisu, bez oględzin rękopisu · XII 2026
+
+169. [Theophil von Barsewisch, Geschichte des Großherzoglich Badischen Leib-Grenadier-Regiments](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up) · DE  
+   Karlsruhe 1893. S. 43–44, marsz spod Szczecina do Starogardu Gdańskiego w lutym 1807 roku. — Odczyt ze skanu · XII 2026
+
+170. [Geschichte der Organisation der Landwehr in Pommern und Westpreußen im Jahre 1813](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up) · DE  
+   Beiheft zum Militair-Wochenblatt, Berlin 1858. S. 87, 92, 105, 143 i 162–163, powiat chojnicki. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
