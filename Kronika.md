@@ -34,19 +34,21 @@ Po słowach „Item Byalborgk” stoją kolejno Domisław, Sokole i Nadziejewo:
 
 Chętnych mimo to nie brakowało. 30 czerwca 1526 roku król pozwolił wykupić Czarne z należącymi do niego wsiami Maciejowi Tuczyńskiemu, staroście wałeckiemu. Miasto trzymali wtedy Piotr Knut, jego syn Paweł i bratanek Andrzej. [160](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0152.html) Do wykupu najpewniej nie doszło. Już we wrześniu 1527 roku król zostawił dobra Andrzejowi i Pawłowi na całe życie. [161](http://agadd2.home.net.pl/metrykalia/MK/0043/PL_1_4_1-043_0112.html) W 1531 roku chciał je jednak odebrać. Wezwał Knutów z dokumentami i ustąpił dopiero po ich prośbach. [162](http://agadd2.home.net.pl/metrykalia/MK/0047/PL_1_4_1-047_0130.html) W marcu 1533 roku zgodę na wykup miasta dostał Joachim, starosta drahimski. [163](http://agadd2.home.net.pl/metrykalia/MK/0048/PL_1_4_1-048_0657.html) Wsi w tych czterech wpisach nie wymieniono z nazwy.
 
-W 1545 roku Knutów już tu nie było. Czarne trzymał Jan Kościelecki, wojewoda łęczycki i starosta człuchowski. Zygmunt Stary pozwolił wykupić je od niego własnemu synowi, Zygmuntowi Augustowi. W marcu 1546 roku Janusz Kościelecki oddał królowi stare zapisy długów na dobrach człuchowskich. Do dóbr należało wtedy ponad trzydzieści wsi. Domisławia nie rozpoznajemy na tej liście na pewno. Może kryje się pod zapisem *Dobieslawie*. [164](http://agadd2.home.net.pl/metrykalia/MK/0070/PL_1_4_1-070_0731.html)
+W 1545 roku Knutów już tu nie było. Czarne trzymał Jan Kościelecki, wojewoda łęczycki i starosta człuchowski. Zygmunt Stary pozwolił wykupić je od niego własnemu synowi, Zygmuntowi Augustowi. W marcu 1546 roku Janusz Kościelecki oddał królowi stare zapisy długów na dobrach człuchowskich. Pochodziły jeszcze z czasów Kazimierza Jagiellończyka. Wpis powtarza z nich listę ponad trzydziestu wsi. Domisławia nie rozpoznajemy na niej na pewno. Może kryje się pod zapisem *Dobieslawie*. Taka lista nie dowodzi, kto trzymał te wsie w 1546 roku. [164](http://agadd2.home.net.pl/metrykalia/MK/0070/PL_1_4_1-070_0731.html)
 
 ### Konarscy na starostwie
 
-Następny był Feliks Konarski. Zygmunt August oddał mu Czarne i Biały Bór prawem lennym, za służbę na dworze. W 1557 roku zgodził się, by Konarski zabezpieczył na tych dobrach posag żony, Barbary z Zelisławia. [165](http://agadd2.home.net.pl/metrykalia/MK/0089/PL_1_4_1-089_0780.html) [166](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) Później ustawy unieważniły takie darowizny. 3 lipca 1567 roku król dał więc małżonkom te same starostwa z wsiami na całe życie. Mieli co roku oddawać czwartą część dochodów, czyli kwartę. [166](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) To ten sam Konarski, który w 1570 roku rozliczał podatek z Domisławia. [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+Następny był Feliks Konarski. Zygmunt August oddał mu Czarne i Biały Bór prawem lennym, za służbę na dworze. Konarski zapisał na nich posag żonie Barbarze, córce zmarłego Michała z Zelisławia. Zrobił to bez zgody króla. W 1557 roku Zygmunt August zatwierdził ten zapis. [165](http://agadd2.home.net.pl/metrykalia/MK/0089/PL_1_4_1-089_0780.html) [166](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) Później ustawy unieważniły takie darowizny. 3 lipca 1567 roku król dał więc małżonkom te same starostwa z wsiami na całe życie. Mieli co roku oddawać czwartą część dochodów, czyli kwartę. [166](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) To ten sam Konarski, który w 1570 roku rozliczał podatek z Domisławia. [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+
+W czerwcu 1576 roku Konarscy mogli wszystko stracić. Feliks i Mikołaj Konarscy nie oddali kwarty do Zielonych Świątek. Stefan Batory uznał, że z mocy prawa stracili starostwo, i nadał je dożywotnio Krzysztofowi Lanckorońskiemu, kasztelanowi małogoskiemu. Kim był Mikołaj dla Feliksa, wpis nie mówi. [174](http://agadd2.home.net.pl/metrykalia/MK/0114/PL_1_4_1-114_0187.html) Nadanie najpewniej nie weszło w życie. Rok później ziemią zarządzała wdowa po Feliksie, a potem starostą był Michał Konarski. [172](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0005v.htm) [168](http://agadd2.home.net.pl/metrykalia/MK/0133/PL_1_4_1-133_0385.html)
 
 Wiosną 1577 roku Feliks już nie żył, a wdowa po nim miała spór z pomorskim sąsiadem. 18 marca poskarżył się na nią Stefanowi Batoremu książę Kazimierz, biskup kamieński. Chodziło o grunt Linow w okolicy Bobolic. Ziemia długo leżała odłogiem. Dawała tylko tyle, ile las, polowanie i pastwiska. Wdowa zaczęła ją mierzyć, a podobno także sprowadzać osadników i stawiać chaty. [172](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0005v.htm)
 
 Książę twierdził, że ten grunt od dawna trzymają od biskupów w lenno Knutowie, ta sama rodzina, która miała wcześniej Czarne. Dodał, że Feliks sam prosił kiedyś o to lenno. Posłał w tej sprawie proboszcza z Białego Boru Joachima Schmidta i szlachcica Marcina Zartena. [172](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0005v.htm) Linow to najpewniej późniejsza wieś o tej nazwie. W 1784 roku opisano ją milę od Bobolic, przy drodze do Białego Boru. Od Domisławia to daleko, ale dochody z obu starostw szły do tych samych rąk. [172](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0005v.htm) [173](https://archive.org/details/10000743bsb/page/n91)
 
-8 maja król odpisał, że zażądał od wdowy wyjaśnień i zakazał jej wszelkich zmian. Miała trzymać ziemię tak jak dotąd, aż obie strony przyślą komisarzy do wytyczenia granicy. Jak skończył się spór, nie wiemy. [167](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm)
+8 maja król odpisał, najpewniej Kazimierzowi, że zażądał od wdowy wyjaśnień i zakazał jej wszelkich zmian. Miała trzymać ziemię tak jak dotąd, aż obie strony przyślą komisarzy do wytyczenia granicy. Jak skończył się spór, nie wiemy. [167](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm)
 
-3 marca 1585 roku starostwa hamersztyńskie i białoborskie dostał Michał Konarski. Była to nagroda za walkę pod Pskowem, a wstawił się za nim Jan Zamoyski. W 1593 roku Zygmunt III potwierdził dożywocie Michałowi i jego żonie Dorocie z Rembowa. [168](http://www.agad.gov.pl/pomoce/MK_133.xml)
+Następnym starostą był Michał Konarski. Starostwa zrzekła się na jego rzecz matka, najpewniej owa wdowa po Feliksie. Król dał mu je na całe życie za walkę przy oblężeniu Pskowa, a wstawił się za nim Jan Zamoyski. Daty tego nadania nie znamy. Mówi o nim dokument z 3 marca 1585 roku, w którym Batory rozszerzył dożywocie na żonę Michała, Dorotę z Rembowa. W 1593 roku Zygmunt III potwierdził prawa obojga. [168](http://agadd2.home.net.pl/metrykalia/MK/0133/PL_1_4_1-133_0385.html)
 
 Z 1408 roku pochodzi jeszcze jeden zapis. W księdze wydatków podskarbiego krzyżackiego w Malborku, przy pobycie w Czarnem, wieś nazwano *Thomasloff*. Znamy go z omówienia w szczecińskim czasopiśmie z 1901 roku. [71](https://archive.org/details/rcin.org.pl.WA303_9537_C14-1901-7_MGPGA_19509/page/n9/mode/1up)
 
@@ -743,11 +745,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1570** — Domiszlaw i należące do parafii Raciniewo. [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
+**VI 1576** — Batory odbiera starostwo Konarskim za nieoddaną kwartę i nadaje je Lanckorońskiemu. Najpewniej bez skutku. [174](http://agadd2.home.net.pl/metrykalia/MK/0114/PL_1_4_1-114_0187.html)
+
 **18 III 1577** — Skarga księcia Kazimierza na wdowę po Feliksie Konarskim o grunt Linow. [172](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0005v.htm)
 
 **8 V 1577** — List Stefana Batorego o sporze granicznym wdowy po Feliksie Konarskim z Pomorzem. [167](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm)
 
-**3 III 1585** — Starostwo dla Michała Konarskiego za walkę pod Pskowem. [168](http://www.agad.gov.pl/pomoce/MK_133.xml)
+**3 III 1585** — Dożywocie na starostwie dla Doroty z Rembowa, żony Michała Konarskiego. [168](http://agadd2.home.net.pl/metrykalia/MK/0133/PL_1_4_1-133_0385.html)
 
 **11 III 1591** — Ordynacja Joachima Fabriciusa. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79)
 
@@ -1671,19 +1675,19 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
    Archiwum Główne Akt Dawnych w Warszawie. Zgoda na wykup Czarnego dla Joachima, starosty drahimskiego, Kraków, 6 marca 1533 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
 
 164. [Metryka Koronna, księga MK 70, s. 108a–109 i 413–415a](http://agadd2.home.net.pl/metrykalia/MK/0070/PL_1_4_1-070_0731.html) · PL  
-   Archiwum Główne Akt Dawnych w Warszawie. Zgoda na wykup Czarnego i Białego Boru dla Zygmunta Augusta, 26 czerwca 1545 r. Zwrot zapisów na dobrach człuchowskich przez Janusza Kościeleckiego, 1 marca 1546 r. Teksty łacińskie. — Odczyt ze skanu · XII 2026
+   Archiwum Główne Akt Dawnych w Warszawie. Zgoda na wykup Czarnego i Białego Boru dla Zygmunta Augusta, 26 czerwca 1545 r. Zwrot zapisów na dobrach człuchowskich przez Janusza Kościeleckiego, 1 marca 1546 r. Lista wsi pochodzi z dokumentów Kazimierza Jagiellończyka. Teksty łacińskie. — Odczyt ze skanu · XII 2026
 
 165. [Metryka Koronna, księga MK 89, k. 386–386v](http://agadd2.home.net.pl/metrykalia/MK/0089/PL_1_4_1-089_0780.html) · PL  
-   Archiwum Główne Akt Dawnych w Warszawie. Zapis posagu Barbary, żony Feliksa Konarskiego, na dobrach hamersztyńskich, Wilno, 9 czerwca 1557 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
+   Archiwum Główne Akt Dawnych w Warszawie. Król zatwierdza zapis posagu Barbary, żony Feliksa Konarskiego, na dobrach hamersztyńskich, Wilno, 9 czerwca 1557 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
 
 166. [Metryka Koronna, księga MK 100, k. 368v–369](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. Starostwa hamersztyńskie i białoborskie w dożywociu Feliksa Konarskiego i jego żony, Knyszyn, 3 lipca 1567 r. (data za streszczeniem). Tekst łaciński. — Odczyt ze skanu · XII 2026
 
 167. [Metryka Koronna, Księgi Poselstw, LL 21, k. 8v](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm) · PL  
-   Archiwum Główne Akt Dawnych w Warszawie. List Stefana Batorego do księcia pomorskiego, Brodnica, 8 maja 1577 r. Katalog archiwum podaje jako adresata Jana Fryderyka. Król pisze o nim jednak w trzeciej osobie, więc list dostał najpewniej książę Kazimierz. Tekst łaciński. — Odczyt ze skanu · XII 2026
+   Archiwum Główne Akt Dawnych w Warszawie. List Stefana Batorego do księcia pomorskiego, Brodnica, 8 maja 1577 r. W nagłówku jest tylko „Ad Ducem Stetinensem”. Katalog archiwum podaje jako adresata Jana Fryderyka, ale król pisze o nim w trzeciej osobie. List dostał więc jeden z jego braci, najpewniej Kazimierz. Tekst łaciński. — Odczyt ze skanu · XII 2026
 
-168. [Sumariusz Metryki Koronnej. Seria Nowa, t. II, MK 133](http://www.agad.gov.pl/pomoce/MK_133.xml) · PL  
-   Archiwum Główne Akt Dawnych. Poz. 345, k. 561v–562, Lublin, 10 maja 1593 r. Dożywocie Michała i Doroty Konarskich. W przypisie wydawcy nadanie z 3 marca 1585 r., k. 190v–191. — Streszczenie wpisu, bez oględzin rękopisu · XII 2026
+168. [Metryka Koronna, księga MK 133, k. 190v–191 i 561v–562](http://agadd2.home.net.pl/metrykalia/MK/0133/PL_1_4_1-133_0385.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Dożywocie dla Doroty z Rembowa, żony Michała Konarskiego, Warszawa, 3 marca 1585 r. Potwierdzenie dożywocia Michała i Doroty, Warszawa, 10 maja lub czerwca 1593 r. Nazwę miesiąca w księdze przerobiono. Drukowany sumariusz (Seria Nowa, t. II, poz. 345) podaje maj i Lublin. Teksty łacińskie. — Odczyt ze skanu · XII 2026
 
 169. [Theophil von Barsewisch, Geschichte des Großherzoglich Badischen Leib-Grenadier-Regiments](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up) · DE  
    Karlsruhe 1893. S. 43–44, marsz spod Szczecina do Starogardu Gdańskiego w lutym 1807 roku. — Odczyt ze skanu · XII 2026
@@ -1699,6 +1703,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 173. [Ludwig Wilhelm Brüggemann, Ausführliche Beschreibung… Vor- und Hinter-Pommern, cz. 2, t. 2](https://archive.org/details/10000743bsb/page/n91) · DE  
    Szczecin 1784. S. 542, hasło „Ulrichsschäferey oder Linow” w urzędzie Bublitz. — Odczyt ze skanu · XII 2026
+
+174. [Metryka Koronna, księga MK 114, k. 92v–93](http://agadd2.home.net.pl/metrykalia/MK/0114/PL_1_4_1-114_0187.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Stefan Batory nadaje Czarne i Biały Bór Krzysztofowi Lanckorońskiemu, Warszawa, czerwiec 1576 r. Miejsce na dzień zostawiono w księdze puste. Tekst łaciński. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
