@@ -40,6 +40,10 @@ W 1545 roku Knutów już tu nie było. Czarne trzymał Jan Kościelecki, wojewo
 
 Następny był Feliks Konarski. Zygmunt August oddał mu Czarne i Biały Bór prawem lennym, za służbę na dworze. W 1557 roku zgodził się, by Konarski zabezpieczył na tych dobrach posag żony, Barbary z Zelisławia. [165](http://agadd2.home.net.pl/metrykalia/MK/0089/PL_1_4_1-089_0780.html) [166](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) Później ustawy unieważniły takie darowizny. 3 lipca 1567 roku król dał więc małżonkom te same starostwa z wsiami na całe życie. Mieli co roku oddawać czwartą część dochodów, czyli kwartę. [166](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) To ten sam Konarski, który w 1570 roku rozliczał podatek z Domisławia. [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
+W maju 1577 roku Feliks już nie żył, a dobra trzymała wdowa po nim. Toczył się wtedy spór z pomorskim sąsiadem. Stefan Batory pisał do księcia szczecińskiego Jana Fryderyka, że wezwał wdowę do wytłumaczenia się ze swego postępku. Zakazał jej też wszelkich zmian. Miała trzymać ziemię tak jak dotąd, aż obie strony przyślą komisarzy do wytyczenia granicy. Co zrobiła i o który kawałek ziemi chodziło, list nie mówi. [167](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm)
+
+3 marca 1585 roku starostwa hamersztyńskie i białoborskie dostał Michał Konarski. Była to nagroda za walkę pod Pskowem, a wstawił się za nim Jan Zamoyski. W 1593 roku Zygmunt III potwierdził dożywocie Michałowi i jego żonie Dorocie z Rembowa. [168](http://www.agad.gov.pl/pomoce/MK_133.xml)
+
 Z 1408 roku pochodzi jeszcze jeden zapis. W księdze wydatków podskarbiego krzyżackiego w Malborku, przy pobycie w Czarnem, wieś nazwano *Thomasloff*. Znamy go z omówienia w szczecińskim czasopiśmie z 1901 roku. [71](https://archive.org/details/rcin.org.pl.WA303_9537_C14-1901-7_MGPGA_19509/page/n9/mode/1up)
 
 Program gminy podaje, że w XIV wieku Zakon nadał wieś rycerzom Thyrmenowi i Grelemu. Obaj wracają w dokumencie z 1425 roku. Lorencz Grelle i Hannos Tyrmann otrzymali wtedy od Zakonu dobra Paglau, czyli Pawłowo pod Chojnicami, w zamian za Domisław. Friedrich Lorentz wnioskował stąd, że wieś przeszła w bezpośrednie władanie Zakonu i mogła zostać na nowo osadzona jako chłopska. Przywileju lokacyjnego na to nie znał. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft66.22823998/page/n56/mode/1up)
@@ -722,6 +726,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **3 VII 1567** — Feliks i Barbara Konarscy dostają starostwo na całe życie. [166](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html)
 
 **1570** — Domiszlaw i należące do parafii Raciniewo. [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+
+**8 V 1577** — List Stefana Batorego o sporze granicznym wdowy po Feliksie Konarskim z Pomorzem. [167](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm)
+
+**3 III 1585** — Starostwo dla Michała Konarskiego za walkę pod Pskowem. [168](http://www.agad.gov.pl/pomoce/MK_133.xml)
 
 **11 III 1591** — Ordynacja Joachima Fabriciusa. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79)
 
@@ -1648,6 +1656,12 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 166. [Metryka Koronna, księga MK 100, k. 368v–369](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. Starostwa hamersztyńskie i białoborskie w dożywociu Feliksa Konarskiego i jego żony, Knyszyn, 3 lipca 1567 r. (data za streszczeniem). Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+167. [Metryka Koronna, Księgi Poselstw, LL 21, k. 8v](http://agadd.home.net.pl/metrykalia/4/2/sygn.%2021/pages/PL_1_4_2-21_0008v.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. List Stefana Batorego do Jana Fryderyka, księcia szczecińskiego, Brodnica, 8 maja 1577 r. Tekst łaciński. — Odczyt ze skanu · XII 2026
+
+168. [Sumariusz Metryki Koronnej. Seria Nowa, t. II, MK 133](http://www.agad.gov.pl/pomoce/MK_133.xml) · PL  
+   Archiwum Główne Akt Dawnych. Poz. 345, k. 561v–562, Lublin, 10 maja 1593 r. Dożywocie Michała i Doroty Konarskich. W przypisie wydawcy nadanie z 3 marca 1585 r., k. 190v–191. — Streszczenie wpisu, bez oględzin rękopisu · XII 2026
 
 ## O opracowaniu
 
