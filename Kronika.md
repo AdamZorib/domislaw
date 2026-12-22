@@ -18,6 +18,14 @@ Sprawozdanie z 1828 r., koniec s. 82 i początek s. 83. Nazwa Domslaw w drugi
 
 Gminna historia wywodzi nazwę od imienia Domasław i sięga z początkami osady XIII stulecia. Datowane formy, jakie przytacza, są późniejsze. Około 1400 roku pojawia się *Domeslaw*, w latach 1414–1438 *Domislov*. Po 1466 roku wieś należała do starostwa hamersztyńskiego z siedzibą w dzisiejszym Czarnem. W Domisławiu Górnym zachował się układ owalnicy. Drogi otaczają wydłużony środek dawnej wsi. [1](https://czarne.pl/solectwo-domislaw.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35)
 
+W pierwszej połowie XV wieku okolicę zniszczyła wojna. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. W 1437 roku komisja zakonna objechała komturię człuchowską. We wsiach zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Ile w Domisławiu, historyk Karl Kasiske nie podaje. [150](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
+
+Kto brał wtedy dochody ze wsi? Mówią o tym krótkie wpisy w Metryce Koronnej, czyli w księgach królewskiej kancelarii. Król zapisywał komuś pieniądze na mieście lub wsi. Kto chciał przejąć takie dobra, musiał spłacić poprzednika. W 1484 roku Kazimierz Jagiellończyk zapisał 200 florenów na Czarnem Jerzemu Tworkowskiemu. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
+
+3 maja 1499 roku Jan Olbracht pozwolił Kasprowi Knutowi wykupić z rąk Tworkowskiego miasto i trzy wsie: Domisław, Nadziejewo i Sokole. 15 czerwca 1502 roku król Aleksander oddał te dobra Kasprowi i jego bratu Piotrowi na całe życie, razem z Białym Borem. Wstawił się za nimi kardynał Fryderyk, brat króla. Nazwę pisano wtedy prawie tak jak dziś, *Domislaw*. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) [149](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+
+Knutowie mogli te dobra stracić. W lutym 1503 roku zgodę na ich wykupienie dostał Piotr Górski, dzierżawca Człuchowa. Najpewniej jej nie wykorzystał, bo 9 grudnia 1504 roku Kasper nadal trzymał miasto i trzy wsie. Król dopisał mu na nich 100 florenów węgierskich za wierną służbę. [149](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+
 Z 1408 roku pochodzi jeszcze jeden zapis. W księdze wydatków podskarbiego krzyżackiego w Malborku, przy pobycie w Czarnem, wieś nazwano *Thomasloff*. Znamy go z omówienia w szczecińskim czasopiśmie z 1901 roku. [71](https://archive.org/details/rcin.org.pl.WA303_9537_C14-1901-7_MGPGA_19509/page/n9/mode/1up)
 
 Program gminy podaje, że w XIV wieku Zakon nadał wieś rycerzom Thyrmenowi i Grelemu. Obaj wracają w dokumencie z 1425 roku. Lorencz Grelle i Hannos Tyrmann otrzymali wtedy od Zakonu dobra Paglau, czyli Pawłowo pod Chojnicami, w zamian za Domisław. Friedrich Lorentz wnioskował stąd, że wieś przeszła w bezpośrednie władanie Zakonu i mogła zostać na nowo osadzona jako chłopska. Przywileju lokacyjnego na to nie znał. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft66.22823998/page/n56/mode/1up)
@@ -669,6 +677,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1425** — Grelle i Tyrmann oddają Domisław Zakonowi w zamian za Paglau. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft66.22823998/page/n56/mode/1up)
 
+**3 V 1499** — Kasper Knut może wykupić wieś od Jerzego Tworkowskiego. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
+
+**15 VI 1502** — Domisław w dożywociu Kaspra i Piotra Knutów. [149](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+
+**9 XII 1504** — Król dopisuje Knutowi 100 florenów na mieście i trzech wsiach. [149](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+
 **1570** — Domiszlaw i należące do parafii Raciniewo. [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
 **11 III 1591** — Ordynacja Joachima Fabriciusa. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79)
@@ -885,6 +899,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Domisław | Monitor Polski z 1947 roku. [36](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=2) |
 
 ### Imiona i nazwiska
+
+**Kasper i Piotr Knutowie** — Dzierżawcy · 1499–1504
+
+**Jerzy Tworkowski** — Zapis na Czarnem · 1484–1499
+
+**Piotr Górski** — Dzierżawca Człuchowa · 1503
 
 **Feliks Konarski** — Starosta · podatek 1570
 
@@ -1519,6 +1539,15 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 147. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1841](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n323/mode/1up) · DE  
    Wykaz nauczycieli zatrudnionych w 1841 roku, nr 24: „August Sommer, Domslaff, Kreis Schlochau”, „definitiv”. — Odczyt ze skanu · XII 2026
+
+148. [Teodor Wierzbowski, Matricularum Regni Poloniae summaria, cz. 2](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) · PL  
+   Warszawa 1907. Poz. 1391 i 1392 (s. 87, 3 i 4 maja 1499 r.), poz. 460 (s. 27, zapis z 1484 r. odnowiony 23 listopada 1494 r.), poz. 1562 (s. 97, 5 czerwca 1501 r.). Streszczenia wpisów Metryki Koronnej po łacinie. Rękopisu nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+149. [Teodor Wierzbowski, Matricularum Regni Poloniae summaria, cz. 3](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up) · PL  
+   Warszawa 1908. Poz. 566 (s. 37, 15 czerwca 1502 r.), poz. 691 (s. 45, 10 lutego 1503 r.), poz. 1897 (s. 121, 9 grudnia 1504 r.). Streszczenia po łacinie. Rękopisu nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+150. [Karl Kasiske, Ordenskomturei Schlochau](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) · DE  
+   Elbing 1937. S. 45–46, wojna i pustki. Autor nie podaje sygnatury protokołu z 1437 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
