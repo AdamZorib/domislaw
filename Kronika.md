@@ -185,6 +185,8 @@ W czerwcu 1874 roku Dörschlag zdobył na wystawie w Człuchowie pierwszą nag
 
 Owce były w Domisławiu ważne od dawna, na dobre i na złe. W kwietniu 1844 roku wybuchł wśród nich świerzb. Władze zamknęły miejscowość dla handlu owcami, wełną, skórami i paszą. W 1862 roku na pokazie w powiecie wyróżniono ogiera Dörschlaga, a we wrześniu 1876 roku C. Dörschlag ogłaszał w poznańskiej gazecie sprzedaż tryków francuskiej i niemiecko-francuskiej krwi. Kupujący mieli dojechać koleją do stacji Linde. [104](https://archive.org/details/pbc.gda.pl.Nr_019_74628/page/n1/mode/1up) [105](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS040439_107207401/page/n2/mode/1up) [106](https://archive.org/details/jbc.bj.uj.edu.pl.0592_NDIGCZAS040439_106772408/page/n2/mode/1up)
 
+Pola też próbowano poprawić. W czerwcu 1869 roku gazety doniosły o spółce drenarskiej Breitenfelde-Domslaw, wspólnej dla okolic Sierpowa i Domisławia. Projekt na zlecenie ministerstwa rolnictwa przygotował Fegebeutel z Gdańska i objął nim 6300 mórg, czyli około 1600 hektarów. Na początek zatwierdzono wspólne rury zbiorcze. Gazeta nazwała to przedsięwzięcie pierwszym w państwie pruskim. Ile z planu wykonano, nie wiemy. [141](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up)
+
 ![Tryki na sprzedaż](assets/tryki76.webp)
 
 „Posener Zeitung”, 17 września 1876 r. Pod ryciną nazwa Domslaff i podpis C. Dörschlag. [106](https://archive.org/details/jbc.bj.uj.edu.pl.0592_NDIGCZAS040439_106772408/page/n2/mode/1up)
@@ -698,6 +700,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1868** — Wydany w Gdańsku podręcznik podaje 250 mieszkańców. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210)
 
 **12 IV 1865** — Helmut Klamroth, syn właściciela z Domisławia, w gimnazjum w Szczecinku. [132](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n43/mode/1up)
+
+**VI 1869** — Zatwierdzona część projektu spółki drenarskiej Breitenfelde-Domslaw. [141](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up)
 
 **VII 1874** — Posiadłość w Domisławiu wśród sześciu majątków na sprzedaż. [92](https://archive.org/details/jbc.bj.uj.edu.pl.0190_NDIGCZAS040439_106756344/page/n4/mode/1up)
 
@@ -1480,6 +1484,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 140. [Der Gesellige, nr 1 z 1894 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_001_246640/page/n4/mode/1up) · DE  
    Wiadomość z Prechlau (Przechlewo) z 30 grudnia 1893 roku: „Unter dem Viehbestande des Vorwerks Domslaff ist die Maul- und Klauenseuche ausgebrochen”. — Odczyt ze skanu · XII 2026
+
+141. [Posener Zeitung, nr 131 z 9 VI 1869 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up) · DE  
+   Korespondencja z Gdańska z 5 czerwca, za „Danziger Zeitung”: „Drainage-Genossenschaft zu Breitenfelde-Domslaw”, 6300 mórg, „das erste im preußischen Staate”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
