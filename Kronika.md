@@ -105,6 +105,24 @@ Według opracowania Łukasza Sikorry drewniana świątynia stała jeszcze w 1766
 
 Max Toeppen wymienił w 1858 roku Domisław wśród dawnych filii katolickiej parafii w Czarnem. Dodał, że w wykazie z 1854 roku z czterech filii pozostało tylko Nadziejewo. [120](https://archive.org/details/bub_gb_rNvgBI0ualUC/page/n381/mode/1up)
 
+### Dwa stare spisy, 1789 i 1821
+
+W 1789 roku Johann Friedrich Goldbeck wydał opis Prus Zachodnich z wykazem miejscowości. *Domslav* to w nim szlachecka wieś i folwark z katolickim kościołem. Są tu 22 dymy, czyli zamieszkane domostwa. Patronem kościoła jest właściciel wsi, hrabia von Unruh. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up)
+
+W części opisowej tej samej książki Domisław stoi obok dóbr hamersztyńskich. Dobra te należały dawniej do królewskiej domeny, a teraz ma je na własność hrabia Unruh. Liczą 17 miejscowości i 123 dymy. Domisław wymieniono osobno, jako szlacheckie dobro tego samego właściciela, z filią katolickiej parafii w Czarnem. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up)
+
+Goldbeck podaje więc kościół jeszcze w 1789 roku, choć według Sikorry zniesiono go po przejściu pod panowanie pruskie. Nie wiemy, czy budynek wtedy stał, czy autor przepisał starsze dane. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
+
+![Dobra hrabiego Unruha](assets/gold77.webp)
+
+Goldbeck, część opisowa, s. 77, punkt 5. Domslaw w dwóch ostatnich wierszach. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up)
+
+W słowniku miejscowości Mützella z 1821 roku przy *Domslaw* zapisano 104 mieszkańców. Wieś była w prywatnych, szlacheckich rękach. Należała do filii parafii w Czarnem i tam miała pocztę. Dymów słownik nie podaje, więc tych dwóch liczb nie da się porównać. [129](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n299/mode/1up)
+
+![Domslaw, 104 mieszkańców](assets/mutzell.webp)
+
+Mützell, t. 1, s. 288. Pozycja 1732. Kolejno: rodzaj, powiat, właściciel, parafia, mieszkańcy, poczta. [129](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n299/mode/1up)
+
 ## 1801–1886 · Dwie rubryki jednej miejscowości
 
 W wykazie z 1868 roku wystarcza jeden wiersz. W spisie z 1885 roku trzeba obejrzeć cztery strony. Nazwa pozostaje ta sama, zmienia się sposób liczenia. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210) [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
@@ -633,6 +651,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1787** — Dzierżawa ziemi plebańskiej. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
 
+**1789** — Domslav u Goldbecka: 22 dymy, właścicielem hrabia Unruh. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up)
+
+**1821** — Domslaw w słowniku Mützella: 104 mieszkańców. [129](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n299/mode/1up)
+
 **1828** — Wiadomość o kamiennych grobach w lesie. [118](https://archive.org/details/jahresberichtvo00kunsgoog/page/n348/mode/1up)
 
 **14 IX 1832** — Ślub nauczyciela Augusta Hinzego i Wilhelmine Kaschke. [127](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up)
@@ -777,6 +799,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Liczba | Podstawa |
 |---|---|---|
+| 1821 | 104 | Wieś, rok wydania słownika. Nie wiadomo, czy z folwarkiem. [129](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n299/mode/1up) |
 | 1858 | 132 | Majątek i wieś, rok wydania książki. Liczba podejrzanie niska, może niepełna. [95](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
 | 1868 | 250 | Wieś i majątek, rok wydania książki. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210) |
 | 1885 | 254 | 80 w gminie i 174 w dobrach. [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
@@ -1375,6 +1398,12 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 127. [Deutsches Geschlechterbuch, t. 145 · Hinze 2](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up) · DE  
    Pommersches Geschlechterbuch, t. 7, Limburg 1967, s. 74–75. Ślub Augusta Gottlieba Hinzego i Wilhelmine Kaschke, Domslaff 14 IX 1832. Opracowanie genealogiczne, metryki nie widzieliśmy. — Odczyt ze skanu · XII 2026
+
+128. [Johann Friedrich Goldbeck, Volständige Topographie des Königreichs Preussen, cz. II](https://archive.org/details/10000859bsb/page/n192/mode/1up) · DE  
+   Marienwerder 1789. Wykaz miejscowości, s. 43, wiersz Domslav. Część opisowa, s. 77, punkt 5, dobra hamersztyńskie: https://archive.org/details/10000859bsb/page/n92/mode/1up — Odczyt ze skanu · XII 2026
+
+129. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 1](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n299/mode/1up) · DE  
+   Halle 1821, s. 288, poz. 1732, Domslaw. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
