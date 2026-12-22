@@ -1487,7 +1487,7 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
    Lipsk 1911, s. 16, poz. 363. Lista właścicieli z powiatu chojnickiego, sporządzona w 1774 roku przez landrata von Weihera. — Odczyt ze skanu · XII 2026
 
 138. [Eugen Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 1](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n1151/mode/1up) · DE  
-   Hildburghausen 1848, s. 1126. „Domslaw”, powiat Schlochau, wieś, 8 domów i 50 mieszkańców. Leksykon korzystał ze starszych wykazów, więc liczby mogą być wcześniejsze. — Odczyt ze skanu · XII 2026
+   Hildburghausen 1848, s. 1126. „Domslaw”, powiat Schlochau, wieś, 8 domów i 50 mieszkańców. Leksykon korzystał ze starszych wykazów, więc liczby mogą być wcześniejsze. Egzemplarz pochodzi z taniego wydania z 1848 roku. Drugi tom ma datę 1845, więc tekst pierwszego jest najpewniej starszy. — Odczyt ze skanu · XII 2026
 
 139. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1845](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up) · DE  
    S. 67, wykaz sędziów patrymonialnych z 14 lutego 1845 r., poz. 17: Zernin, Domslaff i siedem innych miejsc. — Odczyt ze skanu · XII 2026
