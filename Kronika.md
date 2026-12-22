@@ -96,6 +96,8 @@ Domysław wymieniono też w rewizji z 1649 roku. Sprawdzano wtedy prawa do dzi
 
 W 1653 roku dożywotnim posiadaczem wsi był Andrzej Galimski, który gruntownie naprawił kościół. W gminnym zarysie jego nazwisko brzmi Galijski. Opis z 1695 roku pozwala policzyć, co należało się plebanowi. Dzierżawa czterech włók przynosiła 44 złote rocznie, dwie gęsi i cztery kury. Gospodarze dawali po dwa korce żyta, chałupnicy po dwie kury. Bogatsi dokładali przy kolędzie kiełbasę i bochenek białego chleba, a na Wielkanoc każda rodzina dziesięć jaj. Nabożeństwo odprawiał zwykle co trzecią niedzielę dziekan przyjeżdżający z Czarnego. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [1](https://czarne.pl/solectwo-domislaw.html)
 
+18 marca 1672 roku król potwierdził prawo do sołectwa we wsi „Domysław” Dawidowi Schniderowi i jego żonie Ewie. Jej nazwisko brzmiało chyba Sonnenborg. Pisarz zaliczył wieś do starostwa człuchowskiego, a nie do Czarnego. Mimo to chodzi najpewniej o nasz Domisław. [212](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2012/pages/PL_1_4_3-12_0135.htm)
+
 Odrębność wsi widać też w lustracjach, czyli spisach dóbr królewskich. W 1565 roku Domisław należał do starostwa hamersztyńskiego razem z Czarnem, Nadziejewem, Falkenwalde i opustoszałą już Dembienitzą. W latach 1624 i 1765 zapisano go już osobno, jako wieś oddaną w wieczystą dzierżawę. Znamy te wpisy z niemieckiego opracowania z 1938 roku. [119](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up) Dokumenty z królewskiej kancelarii mówią co innego. W 1621 roku wieś dostali na całe życie Zalewscy, a w 1635 roku Zalewski wziął ją w dzierżawę na dwadzieścia lat. W latach 1720–1768 na każdą znaną nam zmianę posiadacza musiał zgodzić się król. Skąd ta różnica, nie wiemy. [1](https://czarne.pl/solectwo-domislaw.html) [5](https://www.agad.gov.pl/inwentarze/4SumariuszMK182.pdf#page=6) [189](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0244.htm) [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm) Osobne karty Domysław ma też w rękopisie lustracji z 1664 roku. Tam trzeba szukać opisu wsi po potopie. [151](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n221/mode/1up) W rejestrze podatkowym z 1682 roku Domslaff stoi obok wsi szlacheckich. Autor opracowania uznał, że wieś była wtedy zapewne nadana komuś z łaski króla. [152](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) Komu, nie podał. W 1695 roku mieszkał tu Henryk Weyher, a od 1720 roku wieś przechodziła między Weyherami. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [189](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0244.htm) [188](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0040.htm)
 
 ## 1700–1800 · Krawcowa, która prowadziła szkołę
@@ -1943,6 +1945,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 211. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1842, s. 393, pkt IV](https://www.digitale-sammlungen.de/de/view/bsb10014914?page=853) · DE  
    Ogłoszenie z 7 listopada 1842 r. o ospie owiec w Domslaw w powiecie człuchowskim. — Odczyt ze skanu · XII 2026
+
+212. [Metryka Koronna, Sigillata 12](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2012/pages/PL_1_4_3-12_0135.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. S. 135, 18 III 1672, prawo do sołectwa we wsi „Domysław”, zapisanej w starostwie człuchowskim. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
