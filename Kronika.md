@@ -981,6 +981,8 @@ Im Namensverzeichnis zum Kontributionskataster 1772/73 findet man den Ort unter 
 
 1885 lebten in der Landgemeinde 80 und im Gutsbezirk 174 Menschen. 1887 unterrichtete August Nitz 54 Kinder in der einklassigen Schule. Die Haltestelle wurde am 1. Dezember 1897 zunächst für Wagenladungen eröffnet, am 1. Januar 1898 auch für Reisende. [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [15](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90) [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528781/page/n4/mode/1up) [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528844/page/n5/mode/1up)
 
+Am 14. September 1832 heirateten in Domslaff der Lehrer und Küster August Gottlieb Hinze aus Groß Herzberg und Wilhelmine Kaschke. In den deutschen Verlustlisten von 1914 bis 1919 gibt es 73 Einträge zu Domslaff. Angegeben ist in der Regel der Geburtsort. Siebzehn Einträge betreffen Gefallene und Verstorbene. [127](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up) [124](https://des.genealogy.net/eingabe-verlustlisten/search)
+
 Während des Zweiten Weltkriegs mussten in Domisław Dolny polnische, französische und jugoslawische Kriegsgefangene arbeiten. Die Angaben der Ortsgeschichte lassen noch viele Fragen zu ihrem persönlichen Schicksal offen. [1](https://czarne.pl/solectwo-domislaw.html)
 
 1990 begannen Einwohner mit dem Bau einer Kapelle, die am 25. November 1991 der heiligen Katharina von Alexandrien geweiht wurde. Die örtliche Presse berichtete über die Menschen, die daran mitwirkten. [42](https://bibliotekacyfrowa.eu/Content/11838/5524-0001.pdf#page=6) [43](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
