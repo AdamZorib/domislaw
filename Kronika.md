@@ -529,7 +529,7 @@ Do odtworzenia pierwszych powojennych lat brakuje zwłaszcza świadectw rodzin, 
 
 ### Nazwa na papierze
 
-W gminnym zarysie nazwa Domisław występuje już w 1946 roku. W urzędowym wykazie z 15 marca 1947 roku można ją znaleźć pod koniec prawej kolumny na drugiej stronie. Obok zapisano końcówkę dopełniacza i przymiotnik *domisławski*. [36](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=2) [1](https://czarne.pl/solectwo-domislaw.html)
+W gminnym zarysie nazwa Domisław występuje już w 1946 roku. W urzędowym wykazie z 15 marca 1947 roku można ją znaleźć pod koniec prawej kolumny na drugiej stronie. Wykaz wojewódzki ogłoszony w Szczecinie 28 kwietnia powtarza ją pod numerem 16. [136](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) W obu drukach obok nazwy stoi końcówka dopełniacza i przymiotnik *domisławski*. [36](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=2) [1](https://czarne.pl/solectwo-domislaw.html)
 
 ![Domisław między Dominkiem a Grzmiącą](assets/nazwa.jpg)
 
@@ -1450,6 +1450,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 135. [Jahresbericht der Städtischen Höheren Mädchenschule, Bromberg 1904/05](https://archive.org/details/kpbc.umk.pl.193_bromberg_programm_1904_1905_207145/page/n19/mode/1up) · DE  
    S. 23, wykaz uczennic kończących szkołę, nr 915, Elisabeth Klamroth. — Odczyt ze skanu · XII 2026
+
+136. [Szczeciński Dziennik Wojewódzki, 1947, nr 7, poz. 41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) · PL  
+   28 IV 1947. Ogłoszenie Urzędu Wojewódzkiego z 6 III o nazwach miejscowości powiatu człuchowskiego. S. 251, l.p. 16: „Domisław, -wia, domisławski, Domslaff”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
