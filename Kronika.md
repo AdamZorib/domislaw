@@ -694,6 +694,12 @@ S. 12 u góry. Osobno wymieniono miejsca przy strumieniu i na działkach 87 i 88
 
 W lipcu 2002 roku gospodarze wygrali turniej sołectw. Dzieci pokonywały tor przeszkód, dorośli zbierali ziemniaki, a sołtysi pili sok z niemowlęcych butelek. W ostatniej konkurencji najszybszy był Marcin Pietrzak zastępujący sołtysa Kijna. O zawodach opowiadała gazecie Grażyna Jastrzębowska, jedna z organizatorek. [49](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8)
 
+### Świetlica i cztery mieszkania
+
+W 2005 roku świetlica w Domisławiu była w trakcie remontu. Naprawiono dach i ogrzewanie, wymieniono okna i drzwi. Do zrobienia zostały instalacja elektryczna, toalety, podłoga i ściany. [180](https://bip.czarne.pl/dokumenty/2096)
+
+W 2018 roku gmina miała pięć mieszkań chronionych, przeznaczonych dla osób potrzebujących wsparcia. Cztery z nich były w Domisławiu, piąte w Krzemieniewie. Przez rok skorzystało z nich sześć rodzin, razem trzynaście osób. [181](https://bip.czarne.pl/pobierz/7072)
+
 ### Do trzech różnych szkół
 
 30 września 2024 roku w tabeli dowozów z Domisławia odnotowano siedmioro dzieci do Krzemieniewa, troje do Wyczech i czworo do Czarnego. Rok później przy Domisławiu jest po troje do Krzemieniewa i Wyczech. Dane obejmują dowóz organizowany przez gminę. [52](https://bip.czarne.pl/pobierz/13669#page=14)
@@ -955,7 +961,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 2002** — Zwycięstwo w turnieju sołectw. [49](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8)
 
+**2005** — Świetlica w trakcie remontu. [180](https://bip.czarne.pl/dokumenty/2096)
+
 **31 III 2011** — Spis powszechny: 373 mieszkańców. [176](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+
+**2018** — Cztery z pięciu gminnych mieszkań chronionych są w Domisławiu. [181](https://bip.czarne.pl/pobierz/7072)
 
 **31 XII 2025** — 288 osób w ewidencji meldunkowej. [52](https://bip.czarne.pl/pobierz/13669#page=14)
 
@@ -1735,6 +1745,12 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 179. [Karl Friedrich Rauer, Hand-Matrikel der in sämmtlichen Kreisen des Preussischen Staats auf Kreis- und Landtagen vertretenen Rittergüter](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) · DE  
    Berlin 1857, s. 53, powiat Schlochau, nr 9: „Domslaff. Hr. Dörschlag. (1855).” Objaśnienie lat przy nazwiskach: przedmowa, s. V. — Odczyt ze skanu · XII 2026
+
+180. [Strategia rozwoju społeczno-gospodarczego miasta i gminy Czarne na lata 2005–2015](https://bip.czarne.pl/dokumenty/2096) · PL  
+   Wrzesień 2005 r. Pkt 9.4, stan świetlic. — Tekst cyfrowy · XII 2026
+
+181. [Raport o stanie Gminy Czarne za 2018 rok](https://bip.czarne.pl/pobierz/7072) · PL  
+   S. 49, obraz 51. Mieszkania chronione. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
