@@ -36,7 +36,7 @@ Określenie *fabri* można tu odczytać jako kowali, choć ma też szersze znacz
 
 ### Jeden duchowny dla dwóch wsi
 
-11 marca 1591 roku Joachim Fabricius ze Słupska otrzymał ordynację jako ewangelicki pastor kościołów w Nadziejewie i Domisławiu. Siedemnastowieczny drewniany kościół św. Katarzyny znamy już jako katolicką filię Czarnego. Miał główny ołtarz i obrazy ukrzyżowanego Chrystusa oraz Matki Bolesnej. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79) [1](https://czarne.pl/solectwo-domislaw.html) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
+11 marca 1591 roku Joachim Fabricius ze Słupska otrzymał ordynację jako ewangelicki pastor kościołów w Nadziejewie i Domisławiu. Siedem lat wcześniej zapisał się na uniwersytet we Frankfurcie nad Odrą. W Nadziejewie zastąpił najpewniej Christopha Crügera, ordynowanego w 1585 roku. Przy Crügerze Domisławia nie wymieniono. [114](https://archive.org/details/archiv-fuer-reformationsgeschichte_1912-1913_10/page/n373/mode/1up) Siedemnastowieczny drewniany kościół św. Katarzyny znamy już jako katolicką filię Czarnego. Miał główny ołtarz i obrazy ukrzyżowanego Chrystusa oraz Matki Bolesnej. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79) [1](https://czarne.pl/solectwo-domislaw.html) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
 
 W 1653 roku dożywotnim posiadaczem wsi był Andrzej Galimski, który gruntownie naprawił kościół. W gminnym zarysie jego nazwisko brzmi Galijski. Opis z 1695 roku pozwala policzyć, co należało się plebanowi. Dzierżawa czterech włók przynosiła 44 złote rocznie, dwie gęsi i cztery kury. Gospodarze dawali po dwa korce żyta, chałupnicy po dwie kury. Bogatsi dokładali przy kolędzie kiełbasę i bochenek białego chleba, a na Wielkanoc każda rodzina dziesięć jaj. Nabożeństwo odprawiał zwykle co trzecią niedzielę dziekan przyjeżdżający z Czarnego. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [1](https://czarne.pl/solectwo-domislaw.html)
 
@@ -317,6 +317,22 @@ Jeszcze w 1903 roku właścicielem był Max Bernsten. Bank nabył więc dobra m
 
 W piątek 13 września 1912 roku o wpół do ósmej rano następca tronu Wilhelm wyjechał samochodem z poligonu pod Czarnem. W Domisławiu przesiadł się na konia i poprowadził swój pułk huzarów na manewry pod Biskupnicę. Wcześniejsze dni spędził w kwaterze, przeziębiony. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1/mode/1up)
 
+### Mleczarz, który pisał z wojska
+
+Latem 1914 roku dobra szukały dzierżawcy mleczarni. Ogłoszenie ukazało się 1 lipca w niemieckim piśmie mleczarskim i powtórzono je w dwóch następnych numerach. Dzierżawę można było objąć od razu albo 1 października. Zachęcano pocztą i stacją kolejową na miejscu. [115](https://archive.org/details/molkereizeitung282unse/page/n16/mode/1up)
+
+![Mleczarnia dóbr do wydzierżawienia](assets/molk14.webp)
+
+Molkerei-Zeitung, 1 lipca 1914 r. Pod ogłoszeniem Rittergut Domslaff, Westpr., Post u. Bahnstation. [115](https://archive.org/details/molkereizeitung282unse/page/n16/mode/1up)
+
+5 sierpnia, kilka dni po wybuchu wojny, mleczarnia w Domisławiu ogłosiła, że kupuje po cenach dnia ładny ser w kostkach. Podpisał to Timm. Najpewniej był nowym dzierżawcą, ale umowy nie znamy. [116](https://archive.org/details/molkereizeitung282unse/page/n207/mode/1up)
+
+Dwa lata później Timm był już w wojsku. W sierpniu 1916 roku szukał przez to samo pismo posady dla dwudziestojednoletniej dziewczyny z lepszej rodziny. Nadawała się do kantoru, sklepu i domu. Oferty miały iść do panny Helene Thielmann w Poznaniu. Pod spodem wydrukowano *Timm, Domslaff, z. Zt. im Felde*, obecnie na froncie. Kim była dla niego ta dziewczyna, nie wiemy. [117](https://archive.org/details/molkereizeitung302unse/page/n119/mode/1up)
+
+![Timm z Domisławia, obecnie na froncie](assets/timm16.webp)
+
+Molkerei-Zeitung, 18 sierpnia 1916 r. Ogłoszenie 6193. [117](https://archive.org/details/molkereizeitung302unse/page/n119/mode/1up)
+
 ### Dwa domy, dwie daty
 
 W Pile zachował się opis sprawy zakupu majątku z lat 1903–1904. Według programu gminnego pałac w Domisławiu Górnym stanął w 1910 roku na miejscu wcześniejszego dworu. W Dolnym po parcelacji z 1918 roku Holzenbach wzniósł dwór w 1920 roku. Ten budynek po wojnie podzielono na mieszkania. Rok 1918 nie zamyka jednak dziejów dóbr. Spis z 1925 roku nadal wykazuje osobny obszar dworski, a około 920 hektarów rozparcelowano dopiero w 1928 roku. Wcześniejszy podział musiał więc objąć tylko część ziemi albo program podaje niedokładną datę. [23](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=36&_Seria_delta=100&_Seria_id_serii=486248&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.50.6860238/page/n6/mode/1up)
@@ -387,7 +403,7 @@ Pod numerem 27 zapisano *Landjahrlager*. [91](https://archive.org/details/rtb-1-
 
 Strona 1295. Numer 37 to urząd parafialny, 30 odprawa towarowa kolei, 27 obóz Landjahr. [91](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
 
-Kolejowa ekspedycja towarowa miała tu numer 30. Wpisano ją także do sieci Loosen, czyli Łoży. Pod hasłem *Reichsbahn* znalazł się kolejowy punkt odprawy towarów. Numer 130 prowadził właśnie tam. Na tej samej stronie pod 124 zapisano rolnika w Raciniewie, a pod 137 lekarza z Biernatki. [34](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+Kolejowa ekspedycja towarowa miała tu numer 30. Wpisano ją także do sieci Loosen, czyli Łoży. Pod hasłem *Reichsbahn* znalazł się kolejowy punkt odprawy towarów. Numer 130 prowadził właśnie tam. Na tej samej stronie pod 124 zapisano rolnika w Raciniewie, a pod 137 doktora Dietza, rolnika z Biernatki. [34](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
 
 Z rozkładu jazdy da się odczytać godzinę przyjazdu podróżnego, z ogłoszenia miejsce nadania przesyłki, z książki telefonicznej sposób skontaktowania się z personelem odprawy. Te trzy dokumenty pochodzą z różnych dziesięcioleci. Żaden nie wymienia z nazwiska człowieka, który w Domisławiu przyjmował towar. [21](https://jbc.bj.uj.edu.pl/Content/520751/NDIGCZAS023658_77463258.pdf#page=8) [22](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_030_260129/page/n6/mode/1up) [34](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
 
@@ -611,6 +627,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **13 IX 1912** — Następca tronu rusza stąd konno na manewry. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1/mode/1up)
 
+**VII–VIII 1914** — Mleczarnia szuka dzierżawcy, potem Timm kupuje sery. [115](https://archive.org/details/molkereizeitung282unse/page/n16/mode/1up) [116](https://archive.org/details/molkereizeitung282unse/page/n207/mode/1up)
+
+**18 VIII 1916** — Ogłoszenie Timma, który jest na froncie. [117](https://archive.org/details/molkereizeitung302unse/page/n119/mode/1up)
+
 **XII 1917** — Prasa wymienia Domisław wśród dóbr, które zmieniły właściciela. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1/mode/1up)
 
 **1920** — Dwór w Domisławiu Dolnym. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35)
@@ -787,6 +807,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Grohe** — Rachmistrz majątku · 1901
 
 **Gustav Schreiber** — Nabywca majątku · 1906
+
+**Timm** — Mleczarnia · 1914–1916
 
 **Tadeusz Kubik** — Relacja o gospodarstwie · 1967
 
@@ -1231,6 +1253,18 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 113. [„Thorner Zeitung”, nr 204, 31 VIII 1901 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520679/page/n1/mode/1up) · DE  
    Obraz 1. Wyrok w Pile na dawnego pracownika biurowego z Domisławia. — Odczyt ze skanu · XII 2026
+
+114. [Hermann Freytag, Ein Stolper Ordiniertenverzeichnis](https://archive.org/details/archiv-fuer-reformationsgeschichte_1912-1913_10/page/n373/mode/1up) · DE  
+   „Archiv für Reformationsgeschichte”, r. 10, 1912/13, s. 370, nr 72. Fabricius, 11 III 1591, z objaśnieniem wydawcy. — Odczyt ze skanu · XII 2026
+
+115. [„Molkerei-Zeitung”, nr 50, 1 VII 1914](https://archive.org/details/molkereizeitung282unse/page/n16/mode/1up) · DE  
+   Ogłoszenie 11399. Mleczarnia dóbr w Domisławiu do wydzierżawienia. Powtórzone w nr 51 (3 VII) i nr 52 (8 VII). — Odczyt ze skanu · XII 2026
+
+116. [„Molkerei-Zeitung”, nr 60, 5 VIII 1914](https://archive.org/details/molkereizeitung282unse/page/n207/mode/1up) · DE  
+   Ogłoszenie 2412. Mleczarnia w Domisławiu kupuje sery, podpisał Timm. — Odczyt ze skanu · XII 2026
+
+117. [„Molkerei-Zeitung”, nr 33, 18 VIII 1916](https://archive.org/details/molkereizeitung302unse/page/n119/mode/1up) · DE  
+   Ogłoszenie 6193 z podpisem Timm, Domslaff, z. Zt. im Felde. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
