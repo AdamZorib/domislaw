@@ -305,7 +305,7 @@ W 1903 roku Bernsten miał 912 hektarów, gorzelnię parową, młyn, mleczarni�
 
 W sierpniu 1906 roku Bernsten otrzymał tytuł radcy ekonomicznego, po niemiecku *Oekonomierat*. Gazeta nadal nazywała go właścicielem dóbr rycerskich w Domisławiu, choć dwa miesiące wcześniej pisano już o odsprzedaży majątku przez bank. [102](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592323/page/n1/mode/1up) [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3)
 
-Książka adresowa z 1906 roku też wymienia go jako właściciela, w druku „Bernstein in Charlottenburg”. Charlottenburg był wtedy osobnym miastem pod Berlinem. Dane mogły być starsze niż rok wydania, dlatego wpis nie przesuwa daty sprzedaży. [121](https://archive.org/details/Posen)
+Książka adresowa z 1906 roku też wymienia go jako właściciela, w druku „Bernstein in Charlottenburg”. Charlottenburg był wtedy osobnym miastem pod Berlinem. Dane mogły być starsze niż rok wydania, dlatego wpis nie przesuwa daty sprzedaży. [121](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
 Po sprzedaży dóbr Bernsten mieszkał w Berlinie. W czasie wojny zgłosił się na ochotnika do służby na zapleczu frontu. Zmarł w Lublinie 18 czerwca 1916 roku, mając 67 lat. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_154_169789/page/n6/mode/1up)
 
@@ -1386,7 +1386,7 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 120. [Max Toeppen, Historisch-comparative Geographie von Preussen](https://archive.org/details/bub_gb_rNvgBI0ualUC/page/n381/mode/1up) · DE  
    Gotha 1858. Kościoły katolickie powiatu człuchowskiego. Domslaw wśród filii Czarnego i porównanie z wykazem z 1854 roku. — Odczyt ze skanu · XII 2026
 
-121. [Deutsches Reichs-Adreßbuch, 1906](https://archive.org/details/Posen) · DE  
+121. [Deutsches Reichs-Adreßbuch, 1906](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) · DE  
    Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich, s. 614, powiat Schlochau. Hasło Domsloff b. Hammerstein. — Odczyt ze skanu · XII 2026
 
 122. [„Der Gesellige”, nr 284, Grudziądz, 4 XII 1895 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_284_257612/page/n4/mode/1up) · DE  
