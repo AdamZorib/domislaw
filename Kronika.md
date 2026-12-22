@@ -145,6 +145,8 @@ W indeksie Reubena Drefsa do pruskiego katastru z lat 1772–1773 wieś kryje si
 
 Oba zestawy mają po 25 wierszy. Powtarzają się osoby o identycznym zapisie, a niektóre podobne nazwiska mogą oznaczać różnych ludzi. Zestawiliśmy wybrane odczyty do porównania. Ich tożsamość można potwierdzić dopiero w rękopisach i metrykach. [7](https://www.odessa3.org/collections/land/wprussia/) [8](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt) [9](https://www.odessa3.org/collections/land/wprussia/link/kk-c.txt) [10](https://www.odessa3.org/collections/land/wprussia/link/kk-s2.txt)
 
+Wszystkich mieszkańców, a nie tylko głowy rodzin, policzył z odpisów katastru Georg Dabinnus. W Domisławiu było ich 136, na 26 włókach. Właściciel, starosta hrabia Unruh, mieszkał w Warszawie. [237](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138)
+
 ### Karczma, kuźnia i pięćdziesiąt owiec
 
 W opisie z czasów ostatniego starosty hamersztyńskiego Aleksandra Unruha mieszkańców Domisławia da się rozdzielić według zajęć. Dwanaście rodzin chłopskich gospodarowało na roli, jedna trzymała pięćdziesiąt owiec, pięć nie miało ziemi. Razem osiemnaście rodzin. Osobno autorzy wspominają pięciu pracowników folwarku. Do tego obrazu wsi należą jeszcze karczma i kuźnia. [1](https://czarne.pl/solectwo-domislaw.html) Tego zestawienia nie można dopasować osoba po osobie do pruskiego katastru. [7](https://www.odessa3.org/collections/land/wprussia/)
@@ -1099,6 +1101,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Liczba | Podstawa |
 |---|---|---|
+| 1772 | 136 | Cała wieś z folwarkiem. Policzone z odpisów katastru. [237](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) |
 | 1821 | 104 | Wieś, rok wydania słownika. Nie wiadomo, czy z folwarkiem. [129](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n299/mode/1up) |
 | 1848 | 50 | Osiem domów, rok wydania leksykonu Huhna. Liczba najpewniej niepełna. [138](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n1151/mode/1up) |
 | 1858 | 132 | Majątek i wieś, rok wydania książki. Liczba podejrzanie niska, może niepełna. [95](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
@@ -2054,6 +2057,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 236. [Deutsch-Soziale Blätter, lato 1903](https://archive.org/details/bub_gb_iDwZAAAAYAAJ/page/n358) · DE  
    Pismo antysemickie. Notatka o wygranej Böcklera i o roli „Bernsten-Domslaff”. — Odczyt ze skanu · XII 2026
+
+237. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) · DE  
+   S. 128, poz. 470: „Domslaff”, właściciel hrabia Unruh, 26 włók, 136 mieszkańców. S. 23: właściciel mieszka w Warszawie. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
