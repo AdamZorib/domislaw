@@ -159,13 +159,13 @@ Max Toeppen wymienił w 1858 roku Domisław wśród dawnych filii katolickiej p
 
 W 1789 roku Johann Friedrich Goldbeck wydał opis Prus Zachodnich z wykazem miejscowości. *Domslav* to w nim szlachecka wieś i folwark z katolickim kościołem. Są tu 22 dymy, czyli zamieszkane domostwa. Patronem kościoła jest właściciel wsi, hrabia von Unruh. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up)
 
+Goldbeck podaje więc kościół jeszcze w 1789 roku, choć według Sikorry zniesiono go po przejściu pod panowanie pruskie. Nie wiemy, czy budynek wtedy stał, czy autor przepisał starsze dane. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
+
 W części opisowej tej samej książki Domisław stoi obok dóbr hamersztyńskich. Dobra te należały dawniej do królewskiej domeny, a teraz ma je na własność hrabia Unruh. Liczą 17 miejscowości i 123 dymy. Domisław wymieniono osobno, jako szlacheckie dobro tego samego właściciela, z filią katolickiej parafii w Czarnem. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up)
 
 Jak królewska domena trafiła do hrabiego? Goldbeck wyjaśnia to kilka stron wcześniej. Po rozbiorze w zamku w Czarnem urządzono urząd królewskich dóbr. W 1787 roku król pruski oddał zamek i kilka miejscowości Unruhowi, bo dawny starosta potrafił dowieść, że kupił je za własne pieniądze. Czy dotyczyło to także Domisławia, książka nie mówi. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up)
 
 Domisław Unruh miał osobno i wcześniej. Już 18 maja 1768 roku król pozwolił Wedelstedtom odstąpić mu wieś. [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm) Pruska lista właścicieli z 1774 roku też zapisuje ją jako jego dobra, trzynaście lat przed zwrotem zamku. Dawny starosta hamersztyński, hrabia von Unruh, miał wtedy 52 lata i mieszkał w Warszawie. Lista podaje przy nim imię Uhland. Opracowanie historyków gminy nazywa ostatniego starostę Aleksandrem. Aleksandrem jest też we wpisie z 1768 roku. Najpewniej chodzi o tego samego człowieka, ale skąd różnica imion, nie wiemy. [137](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27) [1](https://czarne.pl/solectwo-domislaw.html) [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm)
-
-Goldbeck podaje więc kościół jeszcze w 1789 roku, choć według Sikorry zniesiono go po przejściu pod panowanie pruskie. Nie wiemy, czy budynek wtedy stał, czy autor przepisał starsze dane. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
 
 ![Dobra hrabiego Unruha](assets/gold77.webp)
 
@@ -543,7 +543,7 @@ S. 57, nr 98. Dla mieszkańców majątku wymieniono te same parafie i urząd. [2
 
 ### 122 i 269
 
-W leksykonie wydanym w 1930 roku przy wsi jest 122 mieszkańców według spisu z 1925 roku. Michael Rademacher dla tego samego roku przytacza 387. Skąd tak duża różnica? Liczba 122 dotyczy samej gminy wiejskiej. Obszar dworski ma w leksykonie osobny wiersz dwie strony dalej, z 269 osobami. Razem daje to 391 mieszkańców, w tym 351 ewangelików i 40 katolików. To o cztery osoby więcej niż u Rademachera. Dokładnie tyle samo osób dobra miały w 1910 roku, ale to nie pomyłka. Wiersz leksykonu z 1930 roku podaje dla nich także 16 domów i 53 gospodarstwa domowe. Dalej podaje on 487 mieszkańców w 1933 i 512 w 1939 roku. [28](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [29](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+W leksykonie wydanym w 1930 roku przy wsi jest 122 mieszkańców według spisu z 1925 roku. Michael Rademacher dla tego samego roku przytacza 387. Skąd tak duża różnica? Liczba 122 dotyczy samej gminy wiejskiej. Obszar dworski ma w leksykonie osobny wiersz dwie strony dalej, z 269 osobami. Razem daje to 391 mieszkańców, w tym 351 ewangelików i 40 katolików. To o cztery osoby więcej niż u Rademachera. W dobrach było 269 osób, tyle samo co w 1910 roku. To nie pomyłka. Wiersz leksykonu z 1930 roku podaje dla nich także 16 domów i 53 gospodarstwa domowe. Rademacher podaje dalej 487 mieszkańców w 1933 i 512 w 1939 roku. [28](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [29](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
 ![Wiersz 20, wydanie z 1930 roku](assets/lex.jpg)
 
@@ -555,7 +555,7 @@ S. 20. W spisie z 1925 roku 269 osób, z tego 238 ewangelików i 31 katolik�
 
 ### Czterdzieści trzy nowe gospodarstwa
 
-Skok z 387 do 487 mieszkańców w osiem lat ma prawdopodobne wyjaśnienie. W 1928 roku spółka osadnicza Grenzmarksiedlung z Piły podzieliła majątek o powierzchni 923 hektarów na 43 gospodarstwa. Rok później powstała tu samodzielna gmina ewangelicka. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.50.6860238/page/n6/mode/1up) [29](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [31](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=607)
+Skok z 391 do 487 mieszkańców w osiem lat ma prawdopodobne wyjaśnienie. W 1928 roku spółka osadnicza Grenzmarksiedlung z Piły podzieliła majątek o powierzchni 923 hektarów na 43 gospodarstwa. Rok później powstała tu samodzielna gmina ewangelicka. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.50.6860238/page/n6/mode/1up) [29](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [31](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=607)
 
 ![923 hektary, 43 osady](assets/osiedle.webp)
 
@@ -869,17 +869,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1844** — Świerzb owiec. Miejscowość zamknięta dla handlu. [104](https://archive.org/details/pbc.gda.pl.Nr_019_74628/page/n1/mode/1up)
 
+**1848** — Leksykon Huhna: Domslaw, osiem domów i 50 mieszkańców. [138](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n1151/mode/1up)
+
 **6 XII 1848** — Ogłoszenie o odwołaniu licytacji gospodarstwa sołeckiego. [175](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1052/mode/1up)
 
 **21 XII 1848** — Wyznaczony, potem odwołany termin licytacji gospodarstwa sołeckiego Augusta Schmidta. [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ)
 
-**1848** — Leksykon Huhna: Domslaw, osiem domów i 50 mieszkańców. [138](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n1151/mode/1up)
-
 **1855** — Dörschlag właścicielem dóbr, według wykazu z 1857 roku. [179](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
-**1868** — Wydany w Gdańsku podręcznik podaje 250 mieszkańców. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210)
-
 **12 IV 1865** — Helmut Klamroth, syn właściciela z Domisławia, w gimnazjum w Szczecinku. [132](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n43/mode/1up)
+
+**1868** — Wydany w Gdańsku podręcznik podaje 250 mieszkańców. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210)
 
 **VI 1869** — Zatwierdzona część projektu spółki drenarskiej Breitenfelde-Domslaw. [141](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up)
 
@@ -1090,7 +1090,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Imiona i nazwiska
 
-**Kasper i Piotr Knutowie** — Dzierżawcy · 1499–1504
+**Kasper i Piotr Knutowie** — Trzymali starostwo od 1499 roku, Piotr jeszcze w 1526
 
 **Jerzy Tworkowski** — Zapis na Czarnem · 1484–1499
 
