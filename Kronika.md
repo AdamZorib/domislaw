@@ -687,13 +687,13 @@ Był to trzeci wielki pożar w pegeerach województwa w ciągu pięciu dni, po
 
 ### Od gorzelni do świetlicy
 
-W 1970 roku wieś liczyła 472 mieszkańców. W opisie lat siedemdziesiątych pojawiają się sklep GS, podstawówka, Międzykółkowa Baza Maszynowa i PGR z gorzelnią. Gospodarstwo państwowe użytkowało 947 hektarów, indywidualni rolnicy 497. W bazie wypożyczano sprzęt do uprawy i transportu. [1](https://czarne.pl/solectwo-domislaw.html)
+Wiosną 1961 roku w Domisławiu działała gorzelnia. Znalazła się na liście zakładów, do których wolno było wywozić ziemniaki z pól zagrożonych mątwikiem, szkodnikiem korzeni. [153](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153/page/n5/mode/1up)
 
-Gorzelnia pracowała już wiosną 1961 roku. Znalazła się wtedy na liście zakładów, do których wolno było wywozić ziemniaki z pól zagrożonych mątwikiem, szkodnikiem korzeni. [153](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153/page/n5/mode/1up)
+PGR Domisław utrzymywał też drogę do gospodarstwa Sokole III. Tak zapisano w spisie według stanu z końca 1966 roku. Gdzie dokładnie leżało Sokole III, wykaz nie podaje. [158](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up)
 
 W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać usługi dla całej okolicy. Pod Czarnem wskazano dwie, Domisław i Wyczechy. W takiej wsi przewidywano między innymi ośmioklasową szkołę, przedszkole, ośrodek zdrowia, pocztę, wodociąg i bazę maszynową. To był plan. W tym samym wykazie przewidziano dla takich wsi także szkoły niepełne. Szkoła w Domisławiu miała w 1986 roku cztery klasy. [157](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
-PGR Domisław utrzymywał też drogę do gospodarstwa Sokole III. Tak zapisano w spisie według stanu z końca 1966 roku. Gdzie dokładnie leżało Sokole III, wykaz nie podaje. [158](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up)
+W 1970 roku wieś liczyła 472 mieszkańców. W opisie lat siedemdziesiątych pojawiają się sklep GS, podstawówka, Międzykółkowa Baza Maszynowa i PGR z gorzelnią. Gospodarstwo państwowe użytkowało 947 hektarów, indywidualni rolnicy 497. W bazie wypożyczano sprzęt do uprawy i transportu. [1](https://czarne.pl/solectwo-domislaw.html)
 
 W 1988 roku wśród kandydujących do rady wymieniono Grażynę Jastrzębowską, nauczycielkę miejscowej szkoły podstawowej. W wykazie dróg z tego samego roku osobną pozycję zajmuje droga z Domisławia Dolnego do Domisławia. W lipcu 1989 roku drużyna wsi pojechała do Sokola na turniej z udziałem ośmiu wsi. [39](https://bibliotekacyfrowa.eu/Content/4628/Image001.pdf#page=10) [40](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [41](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
 
