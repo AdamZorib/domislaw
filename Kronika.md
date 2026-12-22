@@ -110,7 +110,7 @@ W czasach Aleksandra Unruha, ostatniego starosty hamersztyńskiego, wieś miała
 
 ### Jak wieś trafiła do Unruha
 
-Skąd Unruh miał Domisław, widać w rejestrach królewskiej kancelarii. Pisarz notował w nich w kilku słowach każdy dokument z pieczęcią. 28 grudnia 1738 roku zapisał zgodę dla Mikołaja Weyhera, królewskiego podpułkownika, na odstąpienie Domisławia synowi. Imienia syna nie podał. To najpewniej ten sam Mikołaj, który w 1751 roku uwolnił Zalewskich, choć mógł to być też syn. [186](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2026/pages/PL_1_4_3-26_0081.htm)
+Skąd Unruh miał Domisław, widać w rejestrach królewskiej kancelarii. Pisarz notował w nich w kilku słowach każdy dokument z pieczęcią. 7 stycznia 1723 roku wpisał zgodę na odstąpienie Domisławia Mikołajowi Weyherowi. Oddawał go inny Weyher, najpewniej Jan. Pisarz skrócił imię do kilku liter, więc pewności nie ma. Pokrewieństwa nie podał. [188](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0040.htm) 28 grudnia 1738 roku zapisał zgodę dla Mikołaja Weyhera, królewskiego podpułkownika, na odstąpienie wsi synowi. Imienia syna nie podał. To najpewniej ten sam Mikołaj, który w 1751 roku uwolnił Zalewskich, choć mógł to być też syn. [186](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2026/pages/PL_1_4_3-26_0081.htm)
 
 W 1762 roku wieś miał Ernst Teodor Weyher. 20 lutego król pozwolił mu odstąpić ją małżonkom Wedelstedtom. [187](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0298.htm) Zgodę powtórzono 17 czerwca 1766 roku. Czemu trzeba było dwóch, nie wiemy. Wedelstedt nazywał się Ernst Michał, a jego żona Anna była z domu Kalckreuth. Drugi wpis podaje „Kalckreyter”. Ernst Teodor mógł być owym synem Mikołaja, ale żaden z wpisów tego nie mówi. [183](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0079.htm)
 
@@ -799,6 +799,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1695** — Opis dochodów plebana i nabożeństw w kościele św. Katarzyny. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
 
+**7 I 1723** — Mikołaj Weyher ma przejąć Domisław od innego Weyhera. [188](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0040.htm)
+
 **28 XII 1738** — Mikołaj Weyher może odstąpić Domisław synowi. [186](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2026/pages/PL_1_4_3-26_0081.htm)
 
 **1746** — Johann Gottfried Dittmer z Domisławia obywatelem Gdańska. [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft73.23588689/page/n127/mode/1up)
@@ -1056,7 +1058,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Andrzej Galimski** — Posiadacz wsi · 1653
 
-**Mikołaj Wejher** — Posiadacz wsi · 1738, 1751
+**Mikołaj Wejher** — Posiadacz wsi · 1723, 1738, 1751
 
 **Ernst Teodor Weyher** — Odstępował wieś · 1762, 1766
 
@@ -1803,6 +1805,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 187. [Metryka Koronna, Sigillata 29, lata 1757–1763](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0298.htm) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. S. 298, 20 II 1762, zgoda dla Ernsta Teodora Weyhera na odstąpienie Domisławia Wedelstedtom. — Odczyt ze skanu · XII 2026
+
+188. [Metryka Koronna, Sigillata 20, lata 1721–1724](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0040.htm) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. K. 40, dawna s. 79, wpis pod datą 7 I 1723 (nagłówek dnia na k. 38v), zgoda dla Weyhera na odstąpienie Domisławia Mikołajowi Weyherowi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
