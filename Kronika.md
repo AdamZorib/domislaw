@@ -704,6 +704,10 @@ Gminne sprawozdanie, s. 147. Nazwy miejscowości występują wielokrotnie, przy 
 
 Na początku 2025 roku było ich 310, na koniec 288. To różnica 22 osób w rejestrze pobytu stałego i czasowego. Z tej tabeli nie dowiemy się, ile osób się wyprowadziło. [52](https://bip.czarne.pl/pobierz/13669#page=14)
 
+Spis powszechny z marca 2011 roku wykazał w Domisławiu 373 osoby: 184 mężczyzn i 189 kobiet. Spis liczy mieszkańców, a nie meldunki, więc obu liczb nie można zestawiać wprost. [176](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+
+W Domisławiu Górnym starzeje się wodociąg. Raport za 2025 rok wymienia tę sieć jako przykład miejsca częstych awarii. Do wymiany jest około 1400 metrów rur. Projekt był gotowy, a budowę przewidywano na 2026 rok. [177](https://bip.czarne.pl/pobierz/13669)
+
 ![Domisław, czwarty wiersz](assets/rok.jpg)
 
 Liczby z 1 stycznia i 31 grudnia 2025 roku. Raport gminny, s. 12. [52](https://bip.czarne.pl/pobierz/13669#page=14)
@@ -946,6 +950,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 III 2002** — Dyskusja o lokalizacji cmentarza. [48](https://bibliotekacyfrowa.eu/Content/67392/PDF/74117.pdf#page=1)
 
 **VII 2002** — Zwycięstwo w turnieju sołectw. [49](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8)
+
+**31 III 2011** — Spis powszechny: 373 mieszkańców. [176](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
 **31 XII 2025** — 288 osób w ewidencji meldunkowej. [52](https://bip.czarne.pl/pobierz/13669#page=14)
 
@@ -1713,6 +1719,12 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 175. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1848, dodatek z ogłoszeniami do nr 49](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1052/mode/1up) · DE  
    S. 653, poz. 42: termin 21 grudnia w sprawie „des Schulzengrundstücks Nro. 1. in Domslaff” zostaje odwołany („wird hierdurch aufgehoben”). — Odczyt ze skanu · XII 2026
+
+176. [Ludność w miejscowościach statystycznych, spis powszechny 2011](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) · PL  
+   Arkusz GUS, stan na 31 III 2011 r. Domisław, symbol 0742500: 373 osób, w tym 184 mężczyzn i 189 kobiet. — Odczyt danych · XII 2026
+
+177. [Raport o stanie Gminy Czarne za 2025 rok](https://bip.czarne.pl/pobierz/13669) · PL  
+   S. 163, obraz 165. Domisław Górny: wiek i długość sieci, projekt nowego wodociągu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
