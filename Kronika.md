@@ -111,6 +111,8 @@ W 1789 roku Johann Friedrich Goldbeck wydał opis Prus Zachodnich z wykazem miej
 
 W części opisowej tej samej książki Domisław stoi obok dóbr hamersztyńskich. Dobra te należały dawniej do królewskiej domeny, a teraz ma je na własność hrabia Unruh. Liczą 17 miejscowości i 123 dymy. Domisław wymieniono osobno, jako szlacheckie dobro tego samego właściciela, z filią katolickiej parafii w Czarnem. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up)
 
+Jak królewska domena trafiła do hrabiego? Goldbeck wyjaśnia to kilka stron wcześniej. Po rozbiorze w zamku w Czarnem urządzono urząd królewskich dóbr. W 1787 roku król pruski oddał zamek i kilka miejscowości Unruhowi, bo dawny starosta potrafił dowieść, że kupił je za własne pieniądze. Czy dotyczyło to także Domisławia, książka nie mówi. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up)
+
 Goldbeck podaje więc kościół jeszcze w 1789 roku, choć według Sikorry zniesiono go po przejściu pod panowanie pruskie. Nie wiemy, czy budynek wtedy stał, czy autor przepisał starsze dane. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
 
 ![Dobra hrabiego Unruha](assets/gold77.webp)
@@ -1406,7 +1408,7 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
    Pommersches Geschlechterbuch, t. 7, Limburg 1967, s. 74–75. Ślub Augusta Gottlieba Hinzego i Wilhelmine Kaschke, Domslaff 14 IX 1832. Opracowanie genealogiczne, metryki nie widzieliśmy. — Odczyt ze skanu · XII 2026
 
 128. [Johann Friedrich Goldbeck, Volständige Topographie des Königreichs Preussen, cz. II](https://archive.org/details/10000859bsb/page/n192/mode/1up) · DE  
-   Marienwerder 1789. Wykaz miejscowości, s. 43, wiersz Domslav. [Część opisowa, s. 77](https://archive.org/details/10000859bsb/page/n92/mode/1up), punkt 5, dobra hamersztyńskie. — Odczyt ze skanu · XII 2026
+   Marienwerder 1789. Wykaz miejscowości, s. 43, wiersz Domslav. [Część opisowa, s. 73–74](https://archive.org/details/10000859bsb/page/n88/mode/1up), zwrot dóbr Unruhowi w 1787 roku. [Tamże, s. 77](https://archive.org/details/10000859bsb/page/n92/mode/1up), punkt 5, dobra hamersztyńskie. — Odczyt ze skanu · XII 2026
 
 129. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 1](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n299/mode/1up) · DE  
    Halle 1821, s. 288, poz. 1732, Domslaw. — Odczyt ze skanu · XII 2026
