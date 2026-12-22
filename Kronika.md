@@ -243,11 +243,15 @@ Ogłoszenie z 1848 r. W drugim wierszu Patrimonial-Gericht Domslaff in Rummels
 
 ### Dobra Dörschlagów pod młotkiem
 
+Najwcześniejszy znany ślad Dörschlaga prowadzi do Stralsundu. W styczniu 1840 roku tamtejsza gazeta zapisała wśród przyjezdnych gospodarza rolnego Dörschlaga „aus Domslaff in Hinterpommern”. Zatrzymał się w gospodzie „König von Preußen”. Domisław nie leżał na Pomorzu Tylnym, ale chodzi najpewniej o niego, bo rok później Dörschlag podpisał tu ogłoszenie. Czy był już właścicielem dóbr, gazeta nie mówi. [192](https://www.digitale-sammlungen.de/de/view/bsb10618032?page=60)
+
 W maju 1841 roku G. Dörschlag podpisał w Domisławiu ogłoszenie o sprzedaży innego majątku, Gemel. W listopadzie 1857 roku w gdańskim hotelu zatrzymał się właściciel dóbr Holder-Egger, przy którym zapisano Domslaff. Sześć lat później ojcem syna urodzonego we wsi był C. Dörschlag. To on najpewniej jest także ojcem Maxa. Nie wiemy, jak dzielili się własnością ludzie wymienieni w 1841 i 1857 roku. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67174907/page/n7/mode/1up) [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67603561/page/n2/mode/1up) [73](https://archive.org/details/jbc.bj.uj.edu.pl.0453_NDIGCZAS041932_112228105/page/n7/mode/1up)
 
 Pomaga tu wykaz dóbr rycerskich Prus z 1857 roku. Przy Domslaff stoi „Hr. Dörschlag (1855)”. Autor wyjaśnia, że rok po nazwisku oznacza czas osobistego posiadania. Ten Dörschlag był więc właścicielem najpewniej od 1855 roku. Nazwiska zebrano według stanu z początku 1856 roku, a dla dużej części dóbr późniejsze zmiany właścicieli uzupełniono. Dlaczego pod koniec 1857 roku z Domisławiem łączono Holder-Eggera, wciąż nie wiemy. Kto miał dobra tuż przed 1855 rokiem, wykaz nie podaje. [179](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) Nie wiemy też, kiedy i komu oddali Domisław Unruhowie.
 
 W czerwcu 1874 roku Dörschlag zdobył na wystawie w Człuchowie pierwszą nagrodę za bydło, a jego owca okazała się najlepszą w swojej klasie. W kwietniu 1881 roku z powodu choroby szukał dzierżawcy na osiemnaście lat. Opisał 929 hektarów, nową gorzelnię parową, młyn i stado owiec rambouillet. Do objęcia gospodarstwa potrzeba było 50 000 talarów. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77297514/page/n2/mode/1up) [76](https://archive.org/details/jbc.bj.uj.edu.pl.0155_NDIGCZAS042923_110113695/page/n3/mode/1up)
+
+W 1874 roku wyznaczono też urzędników stanu cywilnego. Gmina i dobra w Domisławiu trafiły do okręgu Krummensee, czyli Krzemieniewa. Urzędnikiem został baron von Ledebur z Breitenfelde, dzisiejszego Sierpowa. Jego zastępcą był Dörschlag, właściciel dóbr w Domisławiu i ich naczelnik. [193](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
 Owce były w Domisławiu ważne od dawna, na dobre i na złe. W kwietniu 1844 roku wybuchł wśród nich świerzb. Władze zamknęły miejscowość dla handlu owcami, wełną, skórami i paszą. W 1862 roku na pokazie w powiecie wyróżniono ogiera Dörschlaga, a we wrześniu 1876 roku C. Dörschlag ogłaszał w poznańskiej gazecie sprzedaż tryków francuskiej i niemiecko-francuskiej krwi. Kupujący mieli dojechać koleją do stacji Linde. [104](https://archive.org/details/pbc.gda.pl.Nr_019_74628/page/n1/mode/1up) [105](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS040439_107207401/page/n2/mode/1up) [106](https://archive.org/details/jbc.bj.uj.edu.pl.0592_NDIGCZAS040439_106772408/page/n2/mode/1up)
 
@@ -515,6 +519,10 @@ W 1996 roku Głos Pomorza opublikował zdjęcie pałacu w Domisławiu i opisał 
 
 ### Dwie parafie i jeden urząd
 
+Do kościoła w Breitenfelde, dzisiejszym Sierpowie, przypisano tutejszych ewangelików w dwóch krokach. W kwietniu 1829 roku rejencja w Kwidzynie wskazała trzy miejsca, które nie należały dotąd do żadnej parafii. Odtąd miały korzystać z tego kościoła jako goście. Były to „adl. Domshoff”, młyn Egbrechts-Mühle i leśnictwo Barkriege. Domshoff to najpewniej Domisław, bo późniejszy dekret wymienia przy tych samych dwóch miejscach Domslaff. [190](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=353)
+
+W 1871 roku ewangelików z Domslaff, Barkriege i Eggebrechtsmühle przypisano do kościoła w Sierpowie na stałe. Dotąd należeli do niego jako goście. Posługę nadal pełnił pastor z Lędyczka. [191](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=638)
+
 Spis z grudnia 1910 roku podaje 97 osób w gminie i 269 w dobrach. Z obu części ewangelicy należeli wtedy do Sierpowa, katolicy do Czarnego. Śluby cywilne i zgony wpisywano w Krzemieniewie. [24](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 ![Gmina w 1910 roku](assets/l62.jpg)
@@ -601,6 +609,8 @@ W niemieckim inwentarzu powojennych zestawień mieszkańców trzeba wybrać pow
 
 Do odtworzenia pierwszych powojennych lat brakuje zwłaszcza świadectw rodzin, które tu przyjechały. Jeden łatwy do pomylenia ślad udało się natomiast wyjaśnić. 10 lipca 1946 roku do Czarnego przybyła nauczycielka Klementyna Dominas. W Człuchowie wybrała wiejską szkołę. Miejscowość, o której pisała jako o Sokolej Dąbrowie, to [dzisiejsze Sokole](https://adamzorib.github.io/sokole/#dominas). Z jej wspomnień można poznać pracę inspektoratu, ale pozostaje otwarte pytanie, kto przyjął pierwszą klasę w samym Domisławiu. [35](https://bibliotekacyfrowa.eu/Content/80/PDF/Gryf%201988%2003%200001.pdf#page=26) [58](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [59](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
 
+W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludność ukraińską z południowo-wschodniej Polski na ziemie zachodnie i północne. Część rodzin trafiła do powiatu człuchowskiego. Starostwo policzyło, ile rodzin polskich i ukraińskich mieszkało w poszczególnych wsiach 14 września 1947 roku. W Domisławiu było 58 rodzin polskich i jedna ukraińska. Liczby osób tabela nie podaje. [194](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
+
 ### Nazwa na papierze
 
 W gminnym zarysie nazwa Domisław występuje już w 1946 roku. W urzędowym wykazie z 15 marca 1947 roku można ją znaleźć pod koniec prawej kolumny na drugiej stronie. Wykaz wojewódzki ogłoszony w Szczecinie 28 kwietnia podaje ją pod numerem 16. [136](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) W obu drukach obok nazwy stoi końcówka dopełniacza i przymiotnik *domisławski*. [36](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=2) [1](https://czarne.pl/solectwo-domislaw.html)
@@ -617,9 +627,17 @@ Szczeciński Dziennik Wojewódzki, 5 sierpnia 1948 r. W prawej kolumnie zachowa
 
 W styczniu 1947 roku ogłoszono w Szczecinie wykaz przedsiębiorstw, które przechodziły na własność państwa. Był w nim parowy tartak w Domisławiu. Właściciela nie wpisano, a zakładem zarządzała Dyrekcja Lasów Państwowych. Miesiąc później ten sam dziennik podał nazwę firmy, „Berliner Holzkantor”, poprawnie Holzkontor, czyli berlińskiej spółki drzewnej. Latem 1949 roku tartak figurował wśród nieczynnych. Kiedy przestał pracować, nie wiemy. [142](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up) [143](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038538_106406082/page/n6/mode/1up) [144](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038538_106406156/page/n2/mode/1up)
 
+Na początku 1949 roku wieś miała własną placówkę pocztowo-telefoniczną z miejscową siecią. Należała do najniższej grupy taryfowej. [195](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS096152_1949_0001/page/n1/mode/1up) W 1994 roku listy przynosili już doręczyciele z Wyczech. [46](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
+
 Leśnicy mieli wtedy jednostkę o nazwie Domisław. Od 1 marca 1950 roku była jednym z ośmiu nadleśnictw podległych nowemu biuru w Człuchowie. Komunikat nie podaje, gdzie stała jego siedziba. [145](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406177/page/n4/mode/1up)
 
+W 1950 roku miesięcznik leśników pisał o wywożeniu drewna z lasu w pierwszym półroczu. Nadleśnictwo Domisław wywiozło 94 procent tego, co zaplanowano, najwięcej w zespole człuchowskim. Wszystkie nadleśnictwa zespołu wykonały razem 43 procent planu. [196](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS095406_1950_007/page/n19/mode/1up)
+
 Przed wyborami do Sejmu w 1952 roku całą gminę Cierznie objęto jednym obwodem. Mieszkańcy Domisławia mieli głosować w Cierzniach, w siedzibie gminnej rady. [146](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
+
+W spisie telefonów na 1954 rok Domisław ma własną sieć. Centrala pracowała od ósmej do piętnastej. Telefon miały gminna spółdzielnia „Samopomoc Chłopska”, nadleśnictwo, miejscowy PGR, sołtys i Rolniczy Zespół Spółdzielczy, czyli spółdzielnia rolnicza. Przy tej ostatniej nie podano miejscowości, więc działała najpewniej w Domisławiu. Kiedy powstała i jak długo istniała, nie wiemy. Do tej samej sieci należeli sołtysi Krzemieniewa i Sierpowa oraz gospodarstwa państwowe w Krzemieniewie i Malinowie. [197](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up)
+
+Latem 1954 roku ogłoszono nowe granice obwodów łowieckich. Obwód nr 120 dostał nazwę Domisław. Miał 6510 hektarów. Granica biegła od Wyczech przez Biernatkę i Bińcze, dalej rzeką Szczyrą i przez Krzemieniewo, Sierpowo, Sokole, Czarne i Nadziejewo z powrotem do Wyczech. [198](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106109757/page/n11/mode/1up)
 
 W 1954 roku po sprawy rady gromadzkiej jeździło się do Sierpowa. Do wspólnego obszaru należały też Sokole i Krzemieniewo. Właśnie pod nazwą Sierpowo w słupskim oddziale archiwum znajduje się zespół 27/769/0 z lat 1955–1972. Tam warto szukać decyzji w sprawach wsi, zwłaszcza remontów dróg i szkoły. Opis zespołu nie podaje, w których protokołach wspomniano Domisław. [61](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=3) [65](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
 
@@ -831,9 +849,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1828** — Wiadomość o kamiennych grobach w lesie. [118](https://archive.org/details/jahresberichtvo00kunsgoog/page/n348/mode/1up)
 
+**6 IV 1829** — Ewangelicy z „adl. Domshoff”, najpewniej Domisławia, jako goście przy kościele w Sierpowie. [190](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=353)
+
 **14 IX 1832** — Ślub nauczyciela Augusta Hinzego i Wilhelmine Kaschke. [127](https://archive.org/details/deutschesgeschle145grli/page/n107/mode/1up)
 
 **1836** — Sąd patrymonialny licytuje gospodarstwo Rehbronnów. [98](https://archive.org/details/bub_gb_vKwDAAAAcAAJ)
+
+**I 1840** — Dörschlag z Domslaff wśród przyjezdnych w Stralsundzie. [192](https://www.digitale-sammlungen.de/de/view/bsb10618032?page=60)
 
 **17 II 1841** — August Sommer zostaje na stałe nauczycielem. [147](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n323/mode/1up)
 
@@ -853,7 +875,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1869** — Zatwierdzona część projektu spółki drenarskiej Breitenfelde-Domslaw. [141](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up)
 
+**VII 1871** — Ewangelicy z Domisławia na stałe przy kościele w Sierpowie. [191](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=638)
+
 **VII 1874** — Posiadłość w Domisławiu wśród sześciu majątków na sprzedaż. [92](https://archive.org/details/jbc.bj.uj.edu.pl.0190_NDIGCZAS040439_106756344/page/n4/mode/1up)
+
+**1874** — Dörschlag zastępcą urzędnika stanu cywilnego w okręgu Krummensee. [193](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
 **1876** — Max Dörschlag z Domisławia trafia do szkoły w Tczewie. [54](https://kpbc.umk.pl/Content/217556/PDF/dirschau_programm_1902_330_002.pdf#page=15)
 
@@ -939,9 +965,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 III 1947** — Nazwa Domisław w Monitorze Polskim. [36](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=2)
 
+**14 IX 1947** — We wsi 58 rodzin polskich i jedna ukraińska. [194](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
+
 **5 VIII 1948** — Wykaz gminy Cierznie wymienia Domisław pod numerem 3. [60](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
+**1 I 1949** — Domisław wśród placówek z miejscową siecią telefoniczną. [195](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS096152_1949_0001/page/n1/mode/1up)
+
 **1 III 1950** — Nadleśnictwo Domisław podlega biuru w Człuchowie. [145](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406177/page/n4/mode/1up)
+
+**1954** — W spisie telefonów sieć Domisław i Rolniczy Zespół Spółdzielczy. [197](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up)
+
+**14 VII 1954** — Ogłoszenie granic obwodu łowieckiego nr 120 „Domisław”. [198](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106109757/page/n11/mode/1up)
 
 **5 X 1954** — Domisław w granicach gromady Sierpowo. [61](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=3)
 
@@ -1815,6 +1849,33 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 189. [Metryka Koronna, Sigillata 19, lata 1716–1720](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0244.htm) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. S. 244, wpis pod datą 5 III 1720, wdowa Maria Renata Weyherowa z domu Barszcz odstępuje Domisław Janowi Weyherowi. S. 180, XI 1718, ta sama Maria Renata z mężem Henrykiem Krzysztofem Weyherem, majorem. — Odczyt ze skanu · XII 2026
+
+190. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1829](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=353) · DE  
+   S. 187–189 (obrazy 353–355). Dekret parafialny nr III z 6 kwietnia 1829 r. dla kościoła filialnego w Breitenfelde: „adl. Domshoff, Königl. Egbrechts-Mühle und Königl. Unterförsterei Barkriege”. — Odczyt ze skanu · XII 2026
+
+191. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1871](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=638) · DE  
+   S. 150 (obraz 638), pkt 10. Dekret parafialny ogłoszony w lipcu 1871 r. — Odczyt ze skanu · XII 2026
+
+192. [„Sundine”, rocznik 14, 1840](https://www.digitale-sammlungen.de/de/view/bsb10618032?page=60) · DE  
+   S. 16 (obraz 60). Przyjezdni w Stralsundzie, 14–20 stycznia: „Hr. Oeconom Dörschlag aus Domslaff in Hinterpommern”. — Odczyt ze skanu · XII 2026
+
+193. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1874, dodatek nadzwyczajny](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) · DE  
+   S. 2 (obraz 402), okręg stanu cywilnego nr 8, Krummensee. — Odczyt ze skanu · XII 2026
+
+194. [Roman Drozd, Osadnictwo ludności ukraińskiej na ziemi człuchowskiej w ramach akcji „Wisła”](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11) · PL  
+   Słupskie Studia Historyczne, nr 5, 1997, tabela 1 na s. 236. Stan na 14 IX 1947 według sprawozdania starostwa w Człuchowie. Domisław: 58 rodzin polskich i 1 ukraińska. — Odczyt ze skanu · XII 2026
+
+195. [Dziennik Zarządzeń Dyrekcji Okręgu Poczt i Telegrafów w Szczecinie, nr 1, 14 II 1949 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS096152_1949_0001/page/n1/mode/1up) · PL  
+   Poz. 4. Wykaz miejscowych sieci telefonicznych według grup taryfowych od 1 stycznia 1949 r. Domisław w grupie I. — Odczyt ze skanu · XII 2026
+
+196. [„Głos Leśnika i Drzewiarza”, nr 7, 1950 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS095406_1950_007/page/n19/mode/1up) · PL  
+   Obraz 19. Zwózka drewna w nadleśnictwach zespołu Człuchów, Domisław na pierwszym miejscu. — Odczyt ze skanu · XII 2026
+
+197. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up) · PL  
+   S. 57, sieć Domisław. Godziny pracy centrali według objaśnień na początku spisu. — Odczyt ze skanu · XII 2026
+
+198. [Dziennik Urzędowy WRN w Koszalinie, nr 7 z 14 VII 1954 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106109757/page/n11/mode/1up) · PL  
+   Poz. 19. Granice obwodów łowieckich, nr 120 „Domisław”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
