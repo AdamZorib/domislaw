@@ -409,6 +409,8 @@ Bernsten miał Domisław najpóźniej we wrześniu 1888 roku. Prosił wtedy o tr
 
 Berlińska gazeta giełdowa zażartowała z tej nagrody. Wiadomość przysłał jej sam majątek, więc redakcja wydrukowała ją pod tytułem „Zasłudze jej korona!” i wzięła w cudzysłów „bydłohodowlane zasługi” oraz „wizerunki bydła” na żelaznym medalionie. [216](https://www.digitale-sammlungen.de/de/view/bsb11461114?page=200) Dwa lata później Bernsten zakończył artykuł w gazecie rolniczej słowami „Dixi et Salami!”, przekręcając łacińskie „powiedziałem i ocaliłem duszę”. „Kladderadatsch” odpisał, że ten pan należy chyba do ludzi, którym „wszystko kiełbasa”, czyli wszystko jedno. [217](https://www.digitale-sammlungen.de/de/view/bsb11464408?page=502)
 
+Max Bernsten sprawdzał też odmiany żyta. We wrześniu 1893 roku obsiał kilka jednakowych poletek, a wyniki wysłał do druku. Pole leżało około 170 metrów nad poziomem morza. Ziemią był gliniasty piasek. Gdy żyto kwitło, dużo padało i kilka razy w nocy był przymrozek. Żniwa zaczęto 25 lipca. Najwięcej ziarna dało żyto z Petkus, 2328 kilogramów z hektara, najmniej odmiana Oberwarthaer, 1897. [240](https://www.digitale-sammlungen.de/de/view/bsb11795085?page=38)
+
 W majątku robiono też próby polowe. Becker z Domslaff porównał czternaście odmian ziemniaków, posadzonych 12 maja na piaszczystej glinie. Najwięcej dała odmiana „Präsident von Juncker”, 504 cetnary z hektara. Pogoda była zła, a niektóre odmiany chorowały. [221](https://www.digitale-sammlungen.de/de/view/bsb11661056?page=191) W 1901 roku stacja Domslaff wysyłała żyto do siewu pod własną nazwą: „Domslaffer Brillant”, 195 marek za tonę. [222](https://www.digitale-sammlungen.de/de/view/bsb12059057?page=415) W tym samym roku „Deutsche landwirtschaftliche Presse” poświęciła dobrom artykuł z ośmioma ilustracjami. Znamy tylko jego opis w bibliografii. Numer 45 z 1901 roku warto odszukać, bo mogą w nim być zdjęcia dworu i obór. [223](https://www.digitale-sammlungen.de/de/view/bsb12079260?page=98)
 
 W 1896 roku Bernsten zaszczepił swoje stado przeciw różycy, groźnej chorobie świń. Zastrzyki robił powiatowy weterynarz Peters z Człuchowa. W trzech turach dostało je 445 zwierząt, dziewięć z nich padło. Właściciel opisał próbę w prasie rolniczej, a pismo weterynaryjne streściło artykuł i wytknęło, że nie wszystkie padłe sztuki zbadano. Do lata 1898 roku zaszczepił inną surowicą, Lorenza, ponad dwa tysiące świń. Według sprawozdania ze zjazdu hodowców tym razem nie stracił żadnej. [110](https://archive.org/details/deutsche-tierarztliche-wochenschrift-5.1897) [111](https://archive.org/details/deutsche-tierarztliche-wochenschrift-6.1898/page/n364/mode/1up)
@@ -2068,6 +2070,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 239. [Walther Maas, Mittelalterliche und spätere Siedlungsräume. Dargestellt am Schlochauer Land, 1956](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383) · DE  
    „Zeitschrift für Ostforschung” 5, s. 369 i 374: „1410 wüst, Neugründung 1564”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+240. [Georg Liebscher, Anbau-Versuche mit verschiedenen Roggensorten, 1896](https://www.digitale-sammlungen.de/de/view/bsb11795085?page=38) · DE  
+   S. 32, próba nr 13: Bernsten, dominium Domslaff. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
