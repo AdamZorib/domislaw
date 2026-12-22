@@ -529,7 +529,7 @@ Do odtworzenia pierwszych powojennych lat brakuje zwłaszcza świadectw rodzin, 
 
 ### Nazwa na papierze
 
-W gminnym zarysie nazwa Domisław występuje już w 1946 roku. W urzędowym wykazie z 15 marca 1947 roku można ją znaleźć pod koniec prawej kolumny na drugiej stronie. Wykaz wojewódzki ogłoszony w Szczecinie 28 kwietnia powtarza ją pod numerem 16. [136](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) W obu drukach obok nazwy stoi końcówka dopełniacza i przymiotnik *domisławski*. [36](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=2) [1](https://czarne.pl/solectwo-domislaw.html)
+W gminnym zarysie nazwa Domisław występuje już w 1946 roku. W urzędowym wykazie z 15 marca 1947 roku można ją znaleźć pod koniec prawej kolumny na drugiej stronie. Wykaz wojewódzki ogłoszony w Szczecinie 28 kwietnia podaje ją pod numerem 16. [136](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) W obu drukach obok nazwy stoi końcówka dopełniacza i przymiotnik *domisławski*. [36](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=2) [1](https://czarne.pl/solectwo-domislaw.html)
 
 ![Domisław między Dominkiem a Grzmiącą](assets/nazwa.jpg)
 
