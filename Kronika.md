@@ -423,7 +423,7 @@ W lutym 1900 roku ten sam majątek ogłaszał sprzedaż świń hodowlanych. Ter
 
 O dostawie na ten przystanek rozstrzygał nawet najwyższy sąd w Lipsku. W lutym 1899 roku handlarz z Halle przysłał koleją do Domisławia czternaście cielnych krów, po 430 marek, dla mieszkańca pobliskiego Gockowa. Jedna przyjechała chora i w maju padła. Kupujący pozwał handlarza w Chojnicach. Handlarz przegrał spór o to, który sąd jest właściwy. [233](https://www.digitale-sammlungen.de/de/view/bsb12080368?page=628)
 
-Domisławskie świnie trafiały do całej okolicy. Około 1900 roku powiatowe towarzystwo rolnicze miało dziewiętnaście stacji z knurami i brało je z tutejszej hodowli. [234](https://www.digitale-sammlungen.de/de/view/bsb12059028?page=477)
+Domisławskie świnie trafiały do całej okolicy. Około 1900 roku powiatowe towarzystwo rolnicze miało dziewiętnaście stacji z knurami i brało je z tutejszej hodowli. [234](https://www.digitale-sammlungen.de/de/view/bsb12059028?page=477) Kupowano je i dalej. W maju 1899 roku szpital psychiatryczny w Kocborowie pod Starogardem zaczął własną hodowlę świń. Knura i pięć młodych loch rasy Yorkshire wziął z Domisławia. [266](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=508)
 
 ### Max Bernsten i jego świnie
 
@@ -2223,6 +2223,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 265. [Codex epistolaris saeculi decimi quinti, t. 1, wyd. A. Sokołowski i J. Szujski](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437) · PL  
    Kraków 1876, s. 199–200, nr 178. Zapis dla Włodka z Danaborza, Poznań, 19 lipca 1460 roku. Na liście wsi „Dobyeslamya”. — Odczyt ze skanu · XII 2026
+
+266. [Verhandlungen des Westpreußischen Provinzial-Landtages, t. 24, 1901](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=508) · DE  
+   Sprawozdanie zakładu w Conradstein (Kocborowo) za rok od 1 IV 1899, pkt 4, obraz 508. „Vom Dominium Domslaff bei Hammerstein”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
