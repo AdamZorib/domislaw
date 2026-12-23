@@ -22,7 +22,7 @@ Z 1408 roku pochodzi jeszcze jeden zapis. W księdze wydatków podskarbiego kr
 
 Sam wpis mówi więcej. W sierpniu 1408 roku wielki mistrz Ulrich von Jungingen przyjechał do dzisiejszego Czarnego na zjazd z księciem słupskim. Thyrman z Domisławia dostał od niego wtedy sześć grzywien. Powodu nie zapisano. Nazwisko pasuje do rycerza, od którego zakon przejął wieś w 1425 roku. Czy to ten sam człowiek, czy jego krewny, nie wiemy. [245](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=515)
 
-W 1410 roku Domisław miał stać pusty. Tak napisał geograf Walther Maas, powołując się na historyka Karla Kasiskego. W tamtym roku Zakon walczył z Polską pod Grunwaldem, ale czy wieś zniszczyła wojna, Maas nie mówi. Uważał, że wieś założono potem drugi raz i że w spisach podatkowych wraca dopiero w 1564 roku. Osiemnastu chłopów, zobowiązanych do pracy na folwarku, uprawiało wtedy 36 włók. [238](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=84) [239](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383)
+W 1410 roku Domisław miał stać pusty. Tak napisał geograf Walther Maas, powołując się na historyka Karla Kasiskego. W tamtym roku Zakon walczył z Polską pod Grunwaldem, ale czy wieś zniszczyła wojna, Maas nie mówi. Uważał, że wieś założono potem drugi raz i że w spisach podatkowych wraca dopiero w 1564 roku. Osiemnastu chłopów, zobowiązanych do pracy na folwarku, uprawiało wtedy 36 włók. Włóka to dawna miara ziemi, w tych stronach około siedemnastu hektarów. [238](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=84) [239](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383)
 
 Program gminy podaje, że w XIV wieku Zakon nadał wieś rycerzom Thyrmenowi i Grelemu. Obaj wracają w dokumencie z 1425 roku. Lorencz Grelle i Hannos Tyrmann otrzymali wtedy od Zakonu dobra Paglau, czyli Pawłowo pod Chojnicami, w zamian za Domisław. Friedrich Lorentz wnioskował stąd, że wieś przeszła w bezpośrednie władanie Zakonu i mogła zostać na nowo osadzona jako chłopska. Przywileju lokacyjnego na to nie znał. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft66.22823998/page/n56/mode/1up)
 
@@ -96,7 +96,7 @@ W 1621 roku dożywotnie prawa do wsi otrzymali miecznik pruski Andrzej Zalewski 
 |---:|---:|---:|
 | 17 | 4 | 5000 zł |
 
-Wpis zobowiązywał dzierżawcę do osadzenia tych ludzi i wsparcia ich w odbudowie gospodarstw. Wadium było zabezpieczeniem umowy. 2 maja 1636 roku Zaleski wpisał do ksiąg grodzkich w Wałczu zobowiązanie, że wypełni wszystkie warunki odbudowy. Król potwierdził to w marcu 1637 roku. Sprawozdania z wykonania robót nie mamy. [5](https://www.agad.gov.pl/inwentarze/4SumariuszMK182.pdf#page=6) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [1](https://czarne.pl/solectwo-domislaw.html)
+Wpis zobowiązywał dzierżawcę do osadzenia tych ludzi i wsparcia ich w odbudowie gospodarstw. Gbur był gospodarzem na roli, zagrodnik miał znacznie mniej ziemi. Wadium było zabezpieczeniem umowy. 2 maja 1636 roku Zaleski wpisał do ksiąg grodzkich w Wałczu zobowiązanie, że wypełni wszystkie warunki odbudowy. Król potwierdził to w marcu 1637 roku. Sprawozdania z wykonania robót nie mamy. [5](https://www.agad.gov.pl/inwentarze/4SumariuszMK182.pdf#page=6) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [1](https://czarne.pl/solectwo-domislaw.html)
 
 Domysław wymieniono też w rewizji z 1649 roku. Sprawdzano wtedy prawa do dzierżaw, które Władysław IV rozdał w Prusach w dobrach „woyną szwedzką spustoszałe”. Chodziło o wojnę sprzed potopu. Po tej rewizji obniżono w pruskich województwach nową kwartę, czyli podatek z dóbr królewskich. Znamy ją z katalogu rękopisów z 1917 roku. [151](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n221/mode/1up)
 
@@ -273,7 +273,7 @@ Dörschlagów było stać na kuracje. W czerwcu 1869 roku do uzdrowiska Bad Kiss
 
 Agnes Dörschlag wyszła za mąż 24 lipca 1877 roku w Domisławiu. Panem młodym był Georg von Hertzberg z Bahrenbusch. [227](https://www.digitale-sammlungen.de/de/view/bsb11352273?page=119)
 
-Owce były w Domisławiu ważne od dawna, na dobre i na złe. W kwietniu 1844 roku wybuchł wśród nich świerzb. Władze zamknęły miejscowość dla handlu owcami, wełną, skórami i paszą. W 1862 roku na pokazie w powiecie wyróżniono ogiera Dörschlaga, a we wrześniu 1876 roku C. Dörschlag ogłaszał w poznańskiej gazecie sprzedaż tryków francuskiej i niemiecko-francuskiej krwi. Kupujący mieli dojechać koleją do stacji Linde. [104](https://archive.org/details/pbc.gda.pl.Nr_019_74628/page/n1/mode/1up) [105](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS040439_107207401/page/n2/mode/1up) [106](https://archive.org/details/jbc.bj.uj.edu.pl.0592_NDIGCZAS040439_106772408/page/n2/mode/1up)
+Owce były w Domisławiu ważne od dawna, na dobre i na złe. W kwietniu 1844 roku wybuchł wśród nich świerzb. Władze zamknęły miejscowość dla handlu owcami, wełną, skórami i paszą. W 1862 roku na pokazie w powiecie wyróżniono ogiera Dörschlaga, a we wrześniu 1876 roku C. Dörschlag ogłaszał w poznańskiej gazecie sprzedaż tryków, czyli baranów, francuskiej i niemiecko-francuskiej krwi. Kupujący mieli dojechać koleją do stacji Linde. [104](https://archive.org/details/pbc.gda.pl.Nr_019_74628/page/n1/mode/1up) [105](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS040439_107207401/page/n2/mode/1up) [106](https://archive.org/details/jbc.bj.uj.edu.pl.0592_NDIGCZAS040439_106772408/page/n2/mode/1up)
 
 Taką sprzedaż Dörschlag ogłaszał już w 1874 roku, w berlińskiej gazecie i z obrazkiem barana nad tekstem. [226](https://www.digitale-sammlungen.de/de/view/bsb11175526?page=854) Jego reklama trafiła też do pisma satyrycznego. W maju 1880 roku „Berliner Wespen” odpisało czytelnikowi z Chojnic, że „niewiarygodnej gwarancji”, jaką daje w okólniku „sprzedaż tryków w Domslaff”, nie da się tu powtórzyć. Co Dörschlag gwarantował, pismo przemilczało. [225](https://www.digitale-sammlungen.de/de/view/bsb11529619?page=161)
 
@@ -307,7 +307,7 @@ Obie rodziny są na liście udziałowców przyszłej kolei z przełomu 1869 i 18
 
 Spis maturzystów gimnazjum w Szczecinku, wydany w 1907 r. Nagłówek tabeli i pozycja 420. [132](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n43/mode/1up)
 
-Rodzina została we wsi na dłużej. W kwietniu 1876 roku poznańska gazeta podała wiadomość o ślubie Amande Klamroth z Domisławia z Erichem Herrmannem. W czerwcu 1895 roku właściciela dóbr Klamrotha z Domisławia ponownie wybrano do synodu powiatowego jako przedstawiciela parafii Landeck, dzisiejszego Lędyczka. W 1901 roku właściciel dóbr Klamroth został zastępcą naczelnika okręgu urzędowego Krummensee. [246](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) [133](https://archive.org/details/jbc.bj.uj.edu.pl.0222_NDIGCZAS040439_106771652/page/n5/mode/1up) [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399/page/n5/mode/1up)
+Rodzina została we wsi na dłużej. W kwietniu 1876 roku poznańska gazeta podała wiadomość o ślubie Amande Klamroth z Domisławia z Erichem Herrmannem. W czerwcu 1895 roku właściciela dóbr Klamrotha z Domisławia ponownie wybrano do synodu powiatowego, czyli rady Kościoła ewangelickiego w powiecie, jako przedstawiciela parafii Landeck, dzisiejszego Lędyczka. W 1901 roku właściciel dóbr Klamroth został zastępcą naczelnika okręgu urzędowego Krummensee. [246](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) [133](https://archive.org/details/jbc.bj.uj.edu.pl.0222_NDIGCZAS040439_106771652/page/n5/mode/1up) [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399/page/n5/mode/1up)
 
 18 lipca 1888 roku urodziła się w Domisławiu Elisabeth Klamroth, także córka właściciela dóbr. Przez osiem lat uczyła się w Domisławiu i Landeck, potem przez trzy lata w miejskiej wyższej szkole żeńskiej w Bydgoszczy. Może mieszkała tam u Helmuta, ale to tylko przypuszczenie. [135](https://archive.org/details/kpbc.umk.pl.193_bromberg_programm_1904_1905_207145/page/n19/mode/1up)
 
@@ -457,7 +457,7 @@ Wiosną 1901 roku Bernsten stracił pieniądze przez człowieka, któremu ufał 
 
 11 kwietnia 1903 roku wieczorem na przystanku w Domisławiu przetaczano pociąg towarowy. Zderzaki przygniotły hamulcowego Schmidta ze Szczecinka. Czy przeżył, gazeta nie wiedziała. [210](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_088_164252/page/n2/mode/1up)
 
-Latem 1901 roku sąd w Pile skazał na miesiąc więzienia Ernsta Hoffmanna, dwudziestodwuletniego pracownika biurowego. Do 15 czerwca 1901 roku miał on posadę w majątku. Potem mieszkał w pilskim hotelu, podawał się za prawnika i kandydata na oficera i nie płacił rachunków. Z innym zakończeniem odszedł ze służby dawny karbowy Panknin. W 1899 roku dostał państwową odznakę honorową. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520679/page/n1/mode/1up) [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_180_160946/page/n4/mode/1up)
+Latem 1901 roku sąd w Pile skazał na miesiąc więzienia Ernsta Hoffmanna, dwudziestodwuletniego pracownika biurowego. Do 15 czerwca 1901 roku miał on posadę w majątku. Potem mieszkał w pilskim hotelu, podawał się za prawnika i kandydata na oficera i nie płacił rachunków. Z innym zakończeniem odszedł ze służby dawny karbowy Panknin. Karbowy pilnował robotników w majątku. W 1899 roku dostał państwową odznakę honorową. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520679/page/n1/mode/1up) [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_180_160946/page/n4/mode/1up)
 
 Praca w oborach bywała niebezpieczna. W listopadzie 1896 roku siedemdziesięciojednoletni Pankow, który karmił bydło, spadł ze strychu z sianem i rozbił czaszkę. Zmarł następnego dnia. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_280_257844/page/n1/mode/1up)
 
@@ -649,7 +649,7 @@ Arkusz Ruthenberg 2368, fragment. U góry Bf. Domslaff, na dole Sch. i Gut. Nume
 
 Od 1 marca 1928 roku z Domisławiem mógł się połączyć telefonicznie nawet Kraków. Krakowska gazeta podała listę niemieckich miejscowości objętych nowym połączeniem. Są na niej Bińcze, Domisław i Łoża. [250](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS001737_1928_058/page/n12/mode/1up)
 
-W książce telefonicznej z 1942 roku Domisław ma własną sieć i piętnastu abonentów. Są wśród nich urząd parafii ewangelickiej, gospoda Alberta Schachta, burmistrz i rolnik Paul Stahlke oraz Löscher, gospodarz na resztówce dawnego majątku. Kilka numerów należało do sąsiednich miejscowości, od Sierpowa po Krzemieniewo. [91](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
+W książce telefonicznej z 1942 roku Domisław ma własną sieć i piętnastu abonentów. Są wśród nich urząd parafii ewangelickiej, gospoda Alberta Schachta, burmistrz i rolnik Paul Stahlke oraz Löscher, gospodarz na resztówce, czyli na tym, co zostało z podzielonego majątku. Kilka numerów należało do sąsiednich miejscowości, od Sierpowa po Krzemieniewo. [91](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
 
 Pod numerem 27 zapisano *Landjahrlager*. [91](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up) Tak nazywano obozy, do których państwo nazistowskie wysyłało młodzież po szkole na kilka miesięcy pracy na wsi i politycznego wychowania. Ilu młodych ludzi przebywało w Domisławiu i w którym budynku, na razie nie wiadomo.
 
@@ -753,7 +753,7 @@ PGR Domisław utrzymywał też drogę do gospodarstwa Sokole III. Tak zapisano w
 
 W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać usługi dla całej okolicy. Pod Czarnem wskazano dwie, Domisław i Wyczechy. W takiej wsi przewidywano między innymi ośmioklasową szkołę, przedszkole, ośrodek zdrowia, pocztę, wodociąg i bazę maszynową. To był plan. W tym samym wykazie przewidziano dla takich wsi także szkoły niepełne. Szkoła w Domisławiu miała w 1986 roku cztery klasy. [157](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
-W 1970 roku wieś liczyła 472 mieszkańców. W opisie lat siedemdziesiątych pojawiają się sklep GS, podstawówka, Międzykółkowa Baza Maszynowa i PGR z gorzelnią. Gospodarstwo państwowe użytkowało 947 hektarów, indywidualni rolnicy 497. W bazie wypożyczano sprzęt do uprawy i transportu. [1](https://czarne.pl/solectwo-domislaw.html)
+W 1970 roku wieś liczyła 472 mieszkańców. W opisie lat siedemdziesiątych pojawiają się sklep Gminnej Spółdzielni, w skrócie GS, podstawówka, Międzykółkowa Baza Maszynowa i PGR z gorzelnią. Gospodarstwo państwowe użytkowało 947 hektarów, indywidualni rolnicy 497. W bazie wypożyczano sprzęt do uprawy i transportu. [1](https://czarne.pl/solectwo-domislaw.html)
 
 W 1988 roku wśród kandydujących do rady wymieniono Grażynę Jastrzębowską, nauczycielkę miejscowej szkoły podstawowej. W wykazie dróg z tego samego roku osobną pozycję zajmuje droga z Domisławia Dolnego do Domisławia. W lipcu 1989 roku drużyna wsi pojechała do Sokola na turniej z udziałem ośmiu wsi. [39](https://bibliotekacyfrowa.eu/Content/4628/Image001.pdf#page=10) [40](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [41](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
 
@@ -1163,7 +1163,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Imiona i nazwiska
 
-**Kasper i Piotr Knutowie** — Trzymali starostwo od 1499 roku, Piotr jeszcze w 1526
+**Kasper i Piotr Knutowie** — Trzymali starostwo najpóźniej od 1501 roku, Piotr jeszcze w 1526
 
 **Jerzy Tworkowski** — Zapis na Czarnem · 1478–1499
 
@@ -1253,7 +1253,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Müller z Berlina** — Nabywca dóbr · 1884
 
-**Max Bernsten** — Właściciel dóbr · 1893, 1903
+**Max Bernsten** — Właściciel dóbr · 1888–1903
 
 **Grohe** — Rachmistrz majątku · 1901
 
