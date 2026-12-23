@@ -325,6 +325,10 @@ Spis maturzystów gimnazjum w Szczecinku, wydany w 1907 r. Nagłówek tabeli i p
 
 Rodzina została we wsi na dłużej. W kwietniu 1876 roku poznańska gazeta podała wiadomość o ślubie Amande Klamroth z Domisławia z Erichem Herrmannem. W czerwcu 1895 roku właściciela dóbr Klamrotha z Domisławia ponownie wybrano do synodu powiatowego, czyli rady Kościoła ewangelickiego w powiecie, jako przedstawiciela parafii Landeck, dzisiejszego Lędyczka. W 1901 roku właściciel dóbr Klamroth został zastępcą naczelnika okręgu urzędowego Krummensee. [246](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) [133](https://archive.org/details/jbc.bj.uj.edu.pl.0222_NDIGCZAS040439_106771652/page/n5/mode/1up) [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399/page/n5/mode/1up)
 
+Imię jednego z Klamrothów znamy z sierpnia 1887 roku. Leopold Klamroth, właściciel dóbr, został wtedy ławnikiem gminy Domisław. [309](https://bibliotekacyfrowa.eu/Content/84175/90143.pdf#page=2) To najpewniej on w 1890 roku miał też sądzić w Czarnem.
+
+Na ławnika sądu w Czarnem wylosowano go w listopadzie 1889 roku, razem z gospodarzem Orthmannem z Sierpowa. Wyznaczono im cztery terminy: 8 marca, 31 maja, 4 października i 20 grudnia. [313](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3)
+
 18 lipca 1888 roku urodziła się w Domisławiu Elisabeth Klamroth, także córka właściciela dóbr. Przez osiem lat uczyła się w Domisławiu i Landeck, potem przez trzy lata w miejskiej wyższej szkole żeńskiej w Bydgoszczy. Może mieszkała tam u Helmuta, ale to tylko przypuszczenie. [135](https://archive.org/details/kpbc.umk.pl.193_bromberg_programm_1904_1905_207145/page/n19/mode/1up)
 
 W tych samych latach majątek należał kolejno do Dörschlagów, Müllera i Bernstena. Klamrothowie mieli więc najpewniej osobne, mniejsze gospodarstwo. Jego wielkości nie znamy. Nie wiemy też, czy ma ono związek z posiadłością, którą w 1874 roku sprzedawał v. Carstenn. [132](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n43/mode/1up) [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399/page/n5/mode/1up)
@@ -375,6 +379,8 @@ Na dawnej mapie wystarczy znaleźć dwie litery „Sch.” i pójść wzrokiem n
 
 Urodzony 28 listopada 1854 roku August Nitz kształcił się w seminarium nauczycielskim w Malborku. Przy nazwie seminarium widnieje rok 1876. W schematyzmie z 1887 roku jest jedynym nauczycielem jednoklasowej szkoły ewangelickiej w Domisławiu. Patronat sprawował miejscowy majątek. W opisie pojawia się również pastor Müller z Lędyczka. [15](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90) [16](https://poewangelicku.pl/przewodnik/de/schulen.html)
 
+W lipcu tego samego roku posada w Domisławiu była wolna. Kandydaci, ewangelicy, mieli zgłaszać się do inspektora Gernera w Debrznie. [314](https://bibliotekacyfrowa.eu/Content/84152/90120.pdf#page=2) Nitz najpewniej właśnie wtedy odchodził ze wsi. Jego syn Hugo urodził się tu niecałe trzy lata wcześniej.
+
 Także w 1911 roku pracował tu jeden nauczyciel. Gdański almanach szkolny podaje tylko liczbę, bez nazwiska. [130](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
 ![Pozycja 10 w wykazie szkół](assets/nitz.jpg)
@@ -403,6 +409,8 @@ Gazeta niemieckich zarządów kolei podała dokładne miejsce: kilometr 110,661 
 
 Zanim we wsi stanął przystanek, pociągi mijały Domisław przez prawie dwadzieścia lat. Raz przestały jeździć na trzy miesiące. 30 marca 1888 roku woda zniszczyła przepust i zmyła nasyp między Czarnem a Bińczem. Ruch przywrócono dopiero 28 czerwca. [257](https://www.digitale-sammlungen.de/de/view/bsb11502399?page=526)
 
+Do pociągu jeździło się więc do Czarnego, a droga dopiero dostawała bruk. Z pieniędzy na rok 1888/89, które prowincja dała powiatowi, gmina i dwór w Domisławiu dostały razem 1600 marek na brukowanie drogi do Czarnego. Tyle samo przyznano miastu Debrzno na jego drogę. [308](https://bibliotekacyfrowa.eu/Content/84979/91924.pdf#page=2)
+
 ### Piętnaście minut z Czarnego
 
 W rozkładzie ważnym od 1 października 1899 roku Domisław stoi między Czarnem i Bińczem. Jedna z kolumn podaje kolejno 6.47, 7.02 i 7.21, a w Chojnicach 8.39. Przy niektórych porach pojawia się krzyżyk oznaczający zatrzymanie w razie potrzeby. [21](https://jbc.bj.uj.edu.pl/Content/520751/NDIGCZAS023658_77463258.pdf#page=8)
@@ -429,6 +437,12 @@ Domisławskie świnie trafiały do całej okolicy. Około 1900 roku powiatowe to
 
 Oba ogłoszenia wydał majątek Maxa Bernstena. Miał on Domisław najpóźniej we wrześniu 1888 roku. Prosił wtedy o trzy miesiące zwłoki w zapłacie podatku od gorzelni. Pismo trafiło aż do Rady Związkowej w Berlinie, gdzie w druku nazwano go Bernsteinem. [215](https://www.digitale-sammlungen.de/de/view/bsb11503152?page=198) W październiku 1890 roku gazeta wymieniła go wśród właścicieli dóbr, którzy zatrzymali się w gdańskim hotelu. [208](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703904/page/n2/mode/1up) Był znanym hodowcą. W październiku 1892 roku, pół roku przed pożarem, minister rolnictwa przyznał mu za bydło nagrodę państwową, żelazny medalion z wizerunkami krów. W tym samym miesiącu założyciele nowego niemieckiego związku hodowców świń powierzyli mu, wraz z innymi, przygotowanie statutu. Projekt napisał z dyrektorem owczarni Behmerem z Berlina. Członkowie mieli prowadzić dokładne księgi zwierząt i wpuszczać do nich kontrolerów. Związek chciał w ten sposób pilnować uczciwości w hodowli i handlu. [249](https://www.digitale-sammlungen.de/de/view/bsb11662020?page=18) [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_237_245993/page/n1/mode/1up) [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_242_245998/page/n2/mode/1up)
 
+Kto kierował dworem tuż przed nim? W sierpniu 1887 roku landrat zatwierdził na przełożonego obszaru dworskiego Thomasa v. Grabowskiego, administratora dóbr. [309](https://bibliotekacyfrowa.eu/Content/84175/90143.pdf#page=2)
+
+Grabowski pełnił tę funkcję krótko. Już w grudniu tego samego roku zastąpił go Arthur Neustädt, rachmistrz majątku. [310](https://bibliotekacyfrowa.eu/Content/84455/90251.pdf#page=2) Może właśnie wtedy dobra zmieniły właściciela, ale to tylko przypuszczenie.
+
+Świnie z Domisławia ceniono już w 1887 roku. W sierpniu towarzystwo rolnicze z Człuchowa potrzebowało jedenastu knurów na swoje stacje. Jako dobre miejsca zakupu polecono dwa majątki: Domisław i jeden na Pomorzu. [311](https://bibliotekacyfrowa.eu/Content/84189/90159.pdf#page=3) Bernsten przejął więc chlewnię, która miała już dobrą opinię, albo zaczął hodowlę wcześniej, niż wiemy.
+
 W marcu 1893 roku spłonęły tu dwie duże stajnie, a w nich 125 cennych świń i krowa. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.068.10132728/page/n2/mode/1up)
 
 Kilka tygodni po pożarze stajni zarząd dóbr poprosił o przesunięcie drogi biegnącej przy podwórzu majątku w stronę Heinrichswalde, dzisiejszego Uniechowa. Miała się odsunąć o około 18 metrów. Wniosek ogłosił 1 maja 1893 roku naczelnik okręgu Retzlaff z sąsiedniego Falkenwalde. Mieszkańcy mieli cztery tygodnie na sprzeciw. Powodu nie podano, nie wiemy też, czy drogę przełożono. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up)
@@ -442,6 +456,8 @@ Max Bernsten sprawdzał też odmiany żyta. We wrześniu 1893 roku obsiał kilka
 W majątku robiono też próby polowe. Becker z Domslaff porównał czternaście odmian ziemniaków, posadzonych 12 maja na piaszczystej glinie. Najwięcej dała odmiana „Präsident von Juncker”, 504 cetnary z hektara. Pogoda była zła, a niektóre odmiany chorowały. [221](https://www.digitale-sammlungen.de/de/view/bsb11661056?page=191) W 1901 roku stacja Domslaff wysyłała żyto do siewu pod własną nazwą: „Domslaffer Brillant”, 195 marek za tonę. [222](https://www.digitale-sammlungen.de/de/view/bsb12059057?page=415) W tym samym roku „Deutsche landwirtschaftliche Presse” poświęciła dobrom artykuł z ośmioma ilustracjami. Znamy tylko jego opis w bibliografii. Numer 45 z 1901 roku warto odszukać, bo mogą w nim być zdjęcia dworu i obór. [223](https://www.digitale-sammlungen.de/de/view/bsb12079260?page=98)
 
 Swoje zwierzęta Bernsten pokazywał na wystawach w Człuchowie. W czerwcu 1895 roku dostał 40 marek za buhaje, duży brązowy medal za krowy i dyplom za świnie. [253](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374/page/n13/mode/2up) Dwa lata później nagrodzono go znowu, tym razem 70 markami, medalami i dyplomami. [254](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507/page/n1/mode/2up)
+
+Najwcześniejsza nagroda, o której wiemy, pochodzi z Chojnic. Na początku czerwca 1889 roku na wystawie na Königsplatz Bernsten dostał za buhaja pierwszą nagrodę, 150 marek. Za jałówki dostał srebrny medal, a za knura i dwie maciory srebrny i brązowy. Gazeta nazwała go Bernsteinem. [312](https://bibliotekacyfrowa.eu/Content/85060/91977.pdf#page=3)
 
 Woził je też dalej. W maju 1891 roku zgłosił na wystawę w Elblągu 27 sztuk bydła i siedem świń. Gdańska gazeta podała liczby dla jedenastu wystawców bydła. Nikt z nich nie zgłosił więcej. [267](https://polona.pl/preview/49920494-a112-456f-8a1d-e6e1c77ea7a6) W maju 1895 roku jego zwierzęta oceniano w Kwidzynie. Za świnie dostał 50 marek i dwa medale, za krowy 50 marek i srebrny medal. Gazeta zapisała jego nazwisko jako Bernstein. [268](https://polona.pl/preview/0a1a9cf0-75d4-4052-bdea-9871a1e75990)
 
@@ -743,6 +759,10 @@ Od sierpnia 1948 roku nie z każdą sprawą trzeba było jechać do Człuchowa. 
 
 Poczta działała we wsi najpóźniej 1 stycznia 1948 roku, od ósmej do piętnastej. [264](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0) Na początku 1949 roku była tu już placówka pocztowo-telefoniczna z miejscową siecią. Należała do najniższej grupy taryfowej. [195](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS096152_1949_0001/page/n1/mode/1up) W 1994 roku listy przynosili już doręczyciele z Wyczech. [46](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
 
+Wiosną 2010 roku ministerstwo policzyło filie poczty w gminie i wśród czterech wymieniło Domisław. Prostowano to od razu. Tutejszą filię poczta zamknęła już kilka lat wcześniej. [289](https://bibliotekacyfrowa.eu/Content/82618/89613.pdf#page=7)
+
+Zamiast filii był pocztowóz. Zatrzymywał się w Domisławiu na dwie godziny dziennie. [290](https://bibliotekacyfrowa.eu/Content/82629/89624.pdf#page=1)
+
 Po wojnie leśnicy mieli jednostkę o nazwie Domisław. Od 1 marca 1950 roku była jednym z ośmiu nadleśnictw podległych nowemu biuru w Człuchowie. Komunikat nie podaje, gdzie stała jego siedziba. [145](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406177/page/n4/mode/1up)
 
 W 1950 roku miesięcznik leśników pisał o wywożeniu drewna z lasu w pierwszym półroczu. Nadleśnictwo Domisław wywiozło 94 procent drewna i było pierwsze w zespole człuchowskim. Wszystkie nadleśnictwa zespołu wykonały razem 43 procent planu. [196](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS095406_1950_007/page/n19/mode/1up)
@@ -764,6 +784,10 @@ Rolniczy Zespół Spółdzielczy „Zwycięstwo” w Domisławiu był spółdzi
 Latem 1962 roku lasom w województwie zagroziły dwa gatunki motyli, strzygonia chojnówka i poproch cetyniak. Ich gąsienice żerują na sosnach. Uchwała z 1 sierpnia zakazała wtedy polowań na dziki, także w obwodzie 115 w nadleśnictwie Domisław. Jesienią pozwolono polować na polach, ale tylko do końca listopada. [154](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038477_106116201/page/n0/mode/1up) [155](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106116205/page/n0/mode/1up)
 
 W 1966 roku do nadleśnictwa Domisław należały dwa grodziska w Krępsku, wpisane wtedy do rejestru zabytków. Przy jednym z nich urzędnik napisał „w Domisławiu”. To jeszcze nie dowód, że biuro stało we wsi. [156](https://archive.org/details/jbc.bj.uj.edu.pl.0019_NDIGCZAS038477_106116375/page/n5/mode/1up)
+
+W marcu 1969 roku w nadleśnictwie pracowało 60 osób. Z okazji dwudziestopięciolecia Polski Ludowej załoga obiecała dodatkowe 200 metrów sześciennych drewna na papier. Miała też zalesić 6 hektarów słabych gruntów, które oddały leśnikom gospodarstwa rolne. [295](https://bibliotekacyfrowa.eu/Content/69615/PDF/74706-0001.pdf#page=2)
+
+Latem 1970 roku w nadleśnictwie pracowało 17 przyszłych studentek szkoły nauczycielskiej w Słupsku. Pielęgnowały młody las. Po pracy urządziły w Domisławiu wieczór poezji miłosnej i wydawały gazetkę, którą chętnie czytali robotnicy leśni. [300](https://bibliotekacyfrowa.eu/Content/70568/PDF/76743.pdf#page=3)
 
 ![Wspólna rada dla sąsiednich wsi](assets/wioski.jpg)
 
@@ -789,13 +813,37 @@ Był to trzeci wielki pożar w pegeerach województwa w ciągu pięciu dni, po
 
 Wiosną 1961 roku w Domisławiu działała gorzelnia. Znalazła się na liście zakładów, do których wolno było wywozić ziemniaki z pól zagrożonych mątwikiem, szkodnikiem korzeni. [153](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153/page/n5/mode/1up)
 
+Jesienią 1965 roku dyrekcja PGR podziękowała w gazecie szkole w Domisławiu. Uczniowie i kierownictwo szkoły pomogli skończyć wykopki na czas. [271](https://bibliotekacyfrowa.eu/Content/66033/PDF/72193.pdf#page=4)
+
+W maju 1966 roku PGR szukał brygadzisty polowego. Miał być samotny. W ogłoszeniu zapewniano, że sklep i szkoła są na miejscu. [294](https://bibliotekacyfrowa.eu/Content/66214/PDF/72325-0001.pdf#page=4)
+
 PGR Domisław utrzymywał też drogę do gospodarstwa Sokole III. Tak zapisano w spisie według stanu z końca 1966 roku. Gdzie dokładnie leżało Sokole III, wykaz nie podaje. [158](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up)
 
 W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać usługi dla całej okolicy. Pod Czarnem wskazano dwie, Domisław i Wyczechy. W takiej wsi przewidywano między innymi ośmioklasową szkołę, przedszkole, ośrodek zdrowia, pocztę, wodociąg i bazę maszynową. To był plan. W tym samym wykazie przewidziano dla takich wsi także szkoły niepełne. Szkoła w Domisławiu miała w 1986 roku cztery klasy. [157](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
+Na 12 listopada 1967 roku zapowiedziano w PGR koncert. Miał przyjechać czterdziestoosobowy zespół uczniów Średniej Szkoły Muzycznej z Koszalina. Okazją była pięćdziesiąta rocznica rewolucji w Rosji. [273](https://bibliotekacyfrowa.eu/Content/66943/PDF/72774.pdf#page=4)
+
 W 1970 roku wieś liczyła 472 mieszkańców. W opisie lat siedemdziesiątych pojawiają się sklep Gminnej Spółdzielni, w skrócie GS, podstawówka, Międzykółkowa Baza Maszynowa i PGR z gorzelnią. Gospodarstwo państwowe użytkowało 947 hektarów, indywidualni rolnicy 497. W bazie wypożyczano sprzęt do uprawy i transportu. [1](https://czarne.pl/solectwo-domislaw.html)
 
+W latach osiemdziesiątych gospodynie z Domisławia śpiewały w Pomorzankach, siedemnastoosobowym chórze z Czarnego. Haftowały spódnice i serdaki, a tekstów uczyły się przy pracy w polu. Na próby chodziły po obrządku. „To dla nas wielki zaszczyt, że ludzie klaszczą”, mówiła w 1985 roku Stefania Kręcigłowa z Domisławia. [306](https://bibliotekacyfrowa.eu/Content/3509/Image001.pdf#page=8)
+
 W 1988 roku wśród kandydujących do rady wymieniono Grażynę Jastrzębowską, nauczycielkę miejscowej szkoły podstawowej. W wykazie dróg z tego samego roku osobną pozycję zajmuje droga z Domisławia Dolnego do Domisławia. W lipcu 1989 roku drużyna wsi pojechała do Sokola na turniej z udziałem ośmiu wsi. [39](https://bibliotekacyfrowa.eu/Content/4628/Image001.pdf#page=10) [40](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [41](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
+
+### „Jestem młodym rolnikiem”
+
+W lipcu 1967 roku szykowano w Domisławiu punkt skupu zboża. Magazyn w Czarnem mieścił 250 ton, a z samych umów z rolnikami spodziewano się około 500. Gminna Spółdzielnia wynajęła więc garaże Kółka Rolniczego. Reporter zauważył, że stoją w szczerym polu, a droga do nich jest trudna nawet dla wozu konnego. [272](https://bibliotekacyfrowa.eu/Content/66687/PDF/72699.pdf#page=3)
+
+Na 1969 rok zaplanowano w Domisławiu sklep z nawozami. Pomieszczenie dawało kółko rolnicze, a sprzedawać miała Gminna Spółdzielnia. [296](https://bibliotekacyfrowa.eu/Content/69672/PDF/74700-0001.pdf#page=9)
+
+W kwietniu 1969 roku gazeta wydrukowała list młodego rolnika z Domisławia. Gospodarzył na 12 hektarach. Krowy i koń mu padły, dach obory był w bardzo złym stanie, a na nawozy i zwierzęta musiał wziąć pożyczkę. Prosił, żeby gromadzka rada w Sierpowie pomogła mu z podatkiem. Powiat odmówił. Przypomniał, że rok wcześniej umorzył mu 2725 złotych i dał ulgę po gradobiciu. Zgodził się tylko przesunąć termin pierwszej raty. Autor artykułu pytał, czy to wystarczy. [297](https://bibliotekacyfrowa.eu/Content/69760/PDF/74742.pdf#page=5)
+
+Na 7 października 1969 roku zapowiedziano w Domisławiu przerwę w prądzie, od siódmej do piętnastej. Podłączano nową stację transformatorową. Ogłoszenie osobno wymienia Domisław Wieś i Domisław Dworzec. [298](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4)
+
+W styczniu 1973 roku gazeta upomniała firmę ELWOD z Koszalina. Przez dwa miesiące nie odpowiadała na prośby mieszkańców Domisławia, żeby naprawić uszkodzony wodociąg. [303](https://bibliotekacyfrowa.eu/Content/71391/PDF/77485-0001.pdf#page=3)
+
+W październiku 1973 roku poczta w Domisławiu zaczęła obsługiwać także Sokole. Mieszkańcom Sokola się to nie spodobało. W liście do gazety pisali, że Domisław leży na uboczu, prowadzi do niego polna droga, a na autobus czeka się pod gołym niebem. [304](https://bibliotekacyfrowa.eu/Content/73455/PDF/78926.pdf#page=7)
+
+W marcu 1989 roku na olimpiadzie młodych rolników w Ustce puchar dla najmłodszego uczestnika dostał Krzysztof Mróz z Domisławia. Miał 23 lata, gospodarzył sam na 13,5 hektara i hodował krowy mleczne. [307](https://bibliotekacyfrowa.eu/Content/3934/Image001.pdf#page=8)
 
 ### Gdzie uczyły się starsze dzieci
 
@@ -805,9 +853,21 @@ Czerwcowa gazeta z 1987 roku tłumaczy, dlaczego na zebraniach dotyczących szk
 
 Jeszcze w czerwcu 1996 roku szkoła w Domisławiu była wymieniana obok Bińcza jako jedna z dwóch czteroklasowych filii szkoły w Wyczechach. Znamy zatem szkołę macierzystą i znamy jeden z kierunków, w których uczniowie jeździli na lekcje. To pomaga odczytać różne pieczęcie na świadectwach rodzeństwa wychowanego pod tym samym adresem. Daty ostatniego rozdania świadectw w budynku w Domisławiu nadal szukamy. [64](https://bibliotekacyfrowa.eu/Content/30510/29972-0001.pdf#page=16) [67](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
 
+Ze szkoły w Domisławiu wyszła między innymi Lidia Gierszewska, później dyrektor Specjalnego Ośrodka Szkolno-Wychowawczego w Człuchowie. Zaczęła się tu uczyć w wieku sześciu lat, a jako osiemnastolatka została tu nauczycielką. Pomagała przygotowywać występy i grała na nich na skrzypcach. Uczyła potem w Krępsku i Sokolu. W 1977 roku przeniosła się do Człuchowa. [274](https://bibliotekacyfrowa.eu/Content/78237/85382.pdf#page=14)
+
+Jesienią 1970 roku szkolne koło Ligi Ochrony Przyrody z Domisławia nagrodzono jako jedno z najlepszych w województwie. Oceniano między innymi sadzenie drzew i opiekę nad ptakami. [301](https://bibliotekacyfrowa.eu/Content/70621/PDF/76804-0001.pdf#page=4)
+
+W 1971 roku kierowca Edward Lończyk z Domisławia wygrał radio tranzystorowe. Rozlosowano je wśród kierowców, którzy po drodze podwozili dzieci. W całym konkursie przewieziono ich 45 tysięcy. [302](https://bibliotekacyfrowa.eu/Content/71385/PDF/77438.pdf#page=2)
+
+W czerwcu 1985 roku szkolna kasa oszczędności z Domisławia wygrała w województwie wśród 39 małych szkół. Drugie było Sierpowo. Obie szkoły miały reprezentować Słupskie w konkursie krajowym. [305](https://bibliotekacyfrowa.eu/Content/3427/Image001.pdf#page=8)
+
 ### Kto budował kaplicę
 
 W maju 1990 roku rozpoczęto budowę. W kwietniu następnego roku układano płytki. Kaplicę św. Katarzyny Aleksandryjskiej poświęcił 25 listopada 1991 roku biskup Ignacy Jeż. W relacji prasowej padły między innymi nazwiska sołtysa Jana Radzikowskiego, Wiktora Radzikowskiego, Romana i Tadeusza Cabajów, Ryszarda Borko oraz Leszka Walkowiaka. Aleksander Gappa z GS pomógł wyposażyć wnętrze. [42](https://bibliotekacyfrowa.eu/Content/11838/5524-0001.pdf#page=6) [43](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+
+W listopadzie 2005 roku liczono w kościołach wiernych. Proboszcz Józef Klażyński co niedzielę odprawiał msze w Krzemieniewie, Domisławiu i Sierpowie. Zapowiedział, że przejdzie między ławkami i policzy sam. W całej parafii przychodziło na msze od 180 do 230 osób, trochę ponad jedna piąta wiernych. [287](https://bibliotekacyfrowa.eu/Content/81966/89201.pdf#page=3)
+
+Do 2010 roku kaplica dostała nowy dach i świeżo pomalowane wnętrze. Proboszcz zapowiadał, że do 2011 roku stanie przy niej wieża, a kaplica zostanie kościołem. Msza w niedzielę była o dziewiątej, odpust 25 listopada. [288](https://bibliotekacyfrowa.eu/Content/82602/89603.pdf#page=11)
 
 > **List z marca 1992 roku**  
 > „Głos Pomorza” wydrukował list Kazimiery Müller o pieniądzach na kaplicę. Według zaświadczenia, które opisała redakcja, rada sołecka nie dała na budowę dotacji. [44](https://bibliotekacyfrowa.eu/Content/4996/Image0001.pdf#page=5)
@@ -819,6 +879,12 @@ W relacjach ze święta w sąsiednim Sokolu w 1992 roku można prześledzić 
 W 1993 roku mieszkańcy wyczekiwali robót melioracyjnych. Informacja o Domisławiu pojawiła się obok wiadomości o sąsiedniej Biernatce, gdzie prace już prowadzono. W kolejnym roku trasy doręczycieli opisała lokalna gazeta. Z perspektywy nadawcy listu ważniejsza od dawnych podziałów między gromadami była poczta w Wyczechach. To stamtąd obsługiwano Domisław. [45](https://bibliotekacyfrowa.eu/Content/26315/28017-0001.pdf#page=6) [46](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
 
 W maju 1999 roku prasa opisała losy pasieki z Debrzna. Mieczysław Kaszuba przywiózł pszczoły na pożytek w pobliżu pól. „Głos Pomorza” pisał o stratach w siedemdziesięciu rodzinach pszczelich. Pszczelarz podejrzewał związek z pracami polowymi. Przedstawiciel gospodarstwa zakwestionował tę wersję. W opublikowanym materiale nie ma wyniku badania rozstrzygającego spór. Został w nim za to obraz wędrownej pasieki i współzależności gospodarujących na tej samej ziemi ludzi. [69](https://bibliotekacyfrowa.eu/Content/13660/8207-0001.pdf#page=1)
+
+### Sadza z gorzelni
+
+Jesienią 2006 roku mieszkańcy skarżyli się na komin gorzelni. W oknach zakładano siatki, a dzieci wracały z piaskownicy czarne od sadzy. Trudno było wysuszyć pranie. Komin nie dymił tylko w maju i czerwcu. Radny Krzysztof Mróz pytał o niego na sesjach rady. Właściciel tłumaczył, że była awaria, dokumenty ma w porządku, a w kotłowni pali słomą. Burmistrz zapowiedział, że zawiadomi inspektorat ochrony środowiska. [282](https://bibliotekacyfrowa.eu/Content/81639/89251.pdf#page=4)
+
+Sprawa wróciła w grudniu. Ten sam właściciel miał też gorzelnię w Bińczu i tam ludzie skarżyli się na to samo. Dyrektor powiatowego centrum gospodarki odpowiedział, że niewiele może. Kotłownia była za mała, żeby potrzebowała pozwolenia. [283](https://bibliotekacyfrowa.eu/Content/81645/89257.pdf#page=6) Jak się to skończyło, nie wiemy.
 
 ### Cmentarz, krypta i studnia
 
@@ -838,11 +904,37 @@ Jeszcze jeden cmentarz znamy z listy pomników przyrody, którą landrat w Człu
 
 ### Puchar został w Domisławiu
 
+W lipcu 2001 roku na turnieju wsi w Krzemieniewie Domisław był czwarty na sześć drużyn. Wygrał rzut piłką lekarską, był drugi w łowieniu ryb i trzeci w przeciąganiu ciągnika. Zwycięzcy z Nadziejewa zaproponowali, żeby następny turniej urządzić gdzie indziej, na przykład na ładnym stadionie w Domisławiu. [299](https://bibliotekacyfrowa.eu/Content/67600/74104.pdf#page=6)
+
 W lipcu 2002 roku gospodarze wygrali turniej sołectw. Dzieci pokonywały tor przeszkód, dorośli zbierali ziemniaki, a sołtysi pili sok z niemowlęcych butelek. W ostatniej konkurencji najszybszy był Marcin Pietrzak zastępujący sołtysa Kijna. O zawodach opowiadała gazecie Grażyna Jastrzębowska, jedna z organizatorek. [49](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8)
+
+W styczniu 2005 roku najstarsza mieszkanka gminy Czarne mieszkała w Domisławiu. Stefania Bona skończyła 95 lat. Reporterowi podała swoją receptę: „Nie paliłam, nie piłam, jednego męża kochałam”. Na urodziny wypiła lampkę szampana. [275](https://bibliotekacyfrowa.eu/Content/81767/89154.pdf#page=2)
+
+### Czarni Domisław przy stole
+
+Domisław grał w tenisa stołowego. W listopadzie 2000 roku na turnieju w Człuchowie zawodnicy stąd wygrali aż trzy grupy wiekowe. Najlepsi byli Krzysztof, Dariusz i Ryszard Radzikowscy, a Piotr Kostera zajął drugie miejsce wśród seniorów. [284](https://bibliotekacyfrowa.eu/Content/59939/66542.pdf#page=10)
+
+Jesienią 2006 roku stół stanął w odnowionej świetlicy. Do turnieju zgłosiło się dwudziestu zawodników, w tym dwie kobiety. Wygrał Mariusz Pogarzeff. [285](https://bibliotekacyfrowa.eu/Content/81637/89249.pdf#page=14)
+
+Drużyna Czarni Domisław grała w czwartej lidze wojewódzkiej. W styczniu 2009 roku miała za sobą jedenaście meczów i 22 punkty, czyli komplet. Mecze u siebie rozgrywała w hali Zespołu Szkół w Czarnem. [286](https://bibliotekacyfrowa.eu/Content/82324/89552.pdf#page=15) Czy awansowała do trzeciej ligi, nie wiemy.
 
 ### Świetlica i cztery mieszkania
 
 W 2005 roku świetlica w Domisławiu była w trakcie remontu. Naprawiono dach i ogrzewanie, wymieniono okna i drzwi. Do zrobienia zostały instalacja elektryczna, toalety, podłoga i ściany. [180](https://bip.czarne.pl/dokumenty/2096)
+
+Rok wcześniej nie było komu tego remontu zrobić. Gmina miała obietnicę 80 tysięcy złotych z unijnego programu Sapard i drugie tyle własnych pieniędzy. Zaprosiła osiem firm. Nie zgłosiła się żadna. Właściciele firm mówili o papierkowej robocie. [276](https://bibliotekacyfrowa.eu/Content/78235/85380.pdf#page=6)
+
+Na odnowienie budynku gmina zdobyła dwie dotacje, 12 tysięcy złotych na modernizację i 117 tysięcy na Klub Sztuki i Rzemiosła, który miał w nim działać. [278](https://bibliotekacyfrowa.eu/Content/81638/89250.pdf#page=27)
+
+Latem 2006 roku świetlicę otwarto. Tego samego dnia rozegrano turniej wsi. Siedem drużyn skakało w workach, toczyło oponę od traktora, wbijało dziesięciocalowe gwoździe i woziło taczką worek zboża z kanką. W konkurencji „śpiew sołtysa” gospodarz zatańczył z sołtyską Krzemieniewa. Wygrało Sokole przed Krzemieniewem i Domisławiem. [277](https://bibliotekacyfrowa.eu/Content/81625/89237.pdf#page=4)
+
+Jesienią 2006 roku radny Krzysztof Mróz zapowiedział na spotkaniu gospodyń w Wyczechach, że chce przywrócić koło w Domisławiu. Koła działały wtedy w Wyczechach, Nadziejewie i Krzemieniewie. [279](https://bibliotekacyfrowa.eu/Content/81639/89251.pdf#page=12)
+
+Wiosną 2008 roku rozstrzygnięto tu konkurs na najładniejszą palmę, pisankę i kartkę wielkanocną. Prace przysłały koła gospodyń, szkoły podstawowe z gminy i przedszkolaki z Czarnego. Goście ledwo zmieścili się w sali. [280](https://bibliotekacyfrowa.eu/Content/82502/89852.pdf#page=8)
+
+W grudniu 2008 roku w Domisławiu spotkały się polskie i ukraińskie zwyczaje świąteczne. Na stole była kutia, czosnek z solą i prosfora, bułka maczana w miodzie, którą dzielono się zamiast opłatka. Śpiewały zespoły Serenada i Pomorzanki oraz ukraiński chór z Koszalina. Wcześniej gotowano i robiono ozdoby na warsztatach w Domisławiu, Sokolu i Czarnem. [281](https://bibliotekacyfrowa.eu/Content/82591/89889.pdf#page=10)
+
+Na dożynki w Wyczechach we wrześniu 2009 roku gospodynie z Domisławia przywiozły wieniec w kształcie ołtarza. Spodobał się jury. [293](https://bibliotekacyfrowa.eu/Content/82456/89586.pdf#page=8)
 
 W 2018 roku gmina miała pięć mieszkań chronionych, przeznaczonych dla osób potrzebujących wsparcia. Cztery z nich były w Domisławiu, piąte w Krzemieniewie. Przez rok skorzystało z nich sześć rodzin, razem trzynaście osób. [181](https://bip.czarne.pl/pobierz/7072)
 
@@ -861,6 +953,10 @@ Na początku 2025 roku było ich 310, na koniec 288. To różnica 22 osób w rej
 Spis powszechny z marca 2011 roku wykazał w Domisławiu 373 osoby: 184 mężczyzn i 189 kobiet. Spis liczy mieszkańców, a nie meldunki, więc obu liczb nie można zestawiać wprost. [176](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
 W Domisławiu Górnym starzeje się wodociąg. Raport za 2025 rok wymienia tę sieć jako przykład miejsca częstych awarii. Do wymiany jest około 1400 metrów rur. Projekt był gotowy, a budowę przewidywano na 2026 rok. [177](https://bip.czarne.pl/pobierz/13669)
+
+Kanalizację zaczęto budować w marcu 2010 roku właśnie w Domisławiu. Potem miały być Bińcze i Krzemieniewo. Zaplanowano 32 kilometry rur dla około 700 rodzin za ponad 6 milionów złotych. Prace miały się skończyć w sierpniu 2011 roku. [291](https://bibliotekacyfrowa.eu/Content/82622/89617.pdf#page=14)
+
+Zimą kłopotem bywa droga. W grudniu 2010 roku dyrektor powiatowych dróg wspominał, że na odcinku z Czarnego przez Krzemieniewo do Domisławia zaspy miewały półtora metra. [292](https://bibliotekacyfrowa.eu/Content/82663/89826.pdf#page=3)
 
 ![Domisław, czwarty wiersz](assets/rok.jpg)
 
@@ -1015,7 +1111,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1887** — 54 uczniów i jeden nauczyciel. [15](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
 
+**VII 1887** — Posada nauczyciela w Domisławiu jest wolna. [314](https://bibliotekacyfrowa.eu/Content/84152/90120.pdf#page=2)
+
 **30 III 1888** — Powódź zrywa nasyp między Czarnem a Bińczem. Pociągi nie kursują do 28 czerwca. [257](https://www.digitale-sammlungen.de/de/view/bsb11502399?page=526)
+
+**1888/89** — Gmina i dwór dostają 1600 marek na bruk na drodze do Czarnego. [308](https://bibliotekacyfrowa.eu/Content/84979/91924.pdf#page=2)
+
+**VI 1889** — Bernsten zdobywa w Chojnicach pierwszą nagrodę za buhaja i trzy medale. [312](https://bibliotekacyfrowa.eu/Content/85060/91977.pdf#page=3)
 
 **1890** — Książka o robotnikach sezonowych: z gminy Domisław cztery osoby wyjeżdżają „na saksy”. [256](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
@@ -1137,11 +1239,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **19 X 1967** — „Głos Słupski” opisuje pożar stodoły PGR i straty 900 tysięcy złotych. [62](https://bibliotekacyfrowa.eu/Content/66946/PDF/72777.pdf#page=3)
 
+**17 IV 1969** — Gazeta drukuje list młodego rolnika z Domisławia, który prosi o ulgę w podatku. [297](https://bibliotekacyfrowa.eu/Content/69760/PDF/74742.pdf#page=5)
+
 **1970** — 472 mieszkańców. [1](https://czarne.pl/solectwo-domislaw.html)
+
+**lato 1970** — Przyszłe studentki słupskiej uczelni pracują w lesie i urządzają we wsi wieczór poezji. [300](https://bibliotekacyfrowa.eu/Content/70568/PDF/76743.pdf#page=3)
 
 **29 IX 1971** — Uchwała o połączeniu gromad Sierpowo i Wyczechy. [37](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
 **9 XII 1972** — Uchwała wymienia sołectwo Domisław. [38](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+**VI 1985** — Szkolna kasa oszczędności najlepsza w województwie wśród małych szkół. [305](https://bibliotekacyfrowa.eu/Content/3427/Image001.pdf#page=8)
+
+**VII 1985** — Gospodynie z Domisławia śpiewają w chórze Pomorzanki. [306](https://bibliotekacyfrowa.eu/Content/3509/Image001.pdf#page=8)
 
 **1986** — Szkoła w Domisławiu prowadzi cztery klasy. [63](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8)
 
@@ -1174,6 +1284,16 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 2002** — Zwycięstwo w turnieju sołectw. [49](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8)
 
 **2005** — Świetlica w trakcie remontu. [180](https://bip.czarne.pl/dokumenty/2096)
+
+**28 I 2005** — Stefania Bona, najstarsza mieszkanka gminy, świętuje w Domisławiu 95. urodziny. [275](https://bibliotekacyfrowa.eu/Content/81767/89154.pdf#page=2)
+
+**VII 2006** — Otwarcie wyremontowanej świetlicy i turniej siedmiu wsi. Domisław zajmuje trzecie miejsce. [277](https://bibliotekacyfrowa.eu/Content/81625/89237.pdf#page=4)
+
+**27 X 2006** — Mieszkańcy skarżą się w gazecie na sadzę z komina gorzelni. [282](https://bibliotekacyfrowa.eu/Content/81639/89251.pdf#page=4)
+
+**23 I 2009** — Tenisiści stołowi Czarnych Domisław wygrywają w czwartej lidze jedenaście meczów z rzędu. [286](https://bibliotekacyfrowa.eu/Content/82324/89552.pdf#page=15)
+
+**III 2010** — W Domisławiu rusza budowa kanalizacji. [291](https://bibliotekacyfrowa.eu/Content/82622/89617.pdf#page=14)
 
 **31 III 2011** — Spis powszechny: 373 mieszkańców. [176](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
@@ -2250,6 +2370,138 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 270. [Pommersches Güter-Adreßbuch, 1939](https://archive.org/details/PommerschesAdressbuecher) · DE  
    S. XXXIV, spółdzielnie powiatu człuchowskiego, nr 6: Spar- und Darlehnskasse, Domslaff. — Odczyt ze skanu · XII 2026
+
+271. [„Głos Słupski”, podziękowanie dyrekcji PGR Domisław](https://bibliotekacyfrowa.eu/Content/66033/PDF/72193.pdf#page=4) · PL  
+   16 XI 1965, nr 274, s. 4. Za pomoc szkoły przy wykopkach. — Odczyt ze skanu · XII 2026
+
+272. [„Głos Słupski”, relacja z powiatu człuchowskiego przed żniwami](https://bibliotekacyfrowa.eu/Content/66687/PDF/72699.pdf#page=3) · PL  
+   20 VII 1967, nr 173, s. 3. Magazyny i punkty skupu zboża w Czarnem i okolicy. — Odczyt ze skanu · XII 2026
+
+273. [„Głos Słupski Tygodnia”, Występy młodych muzyków](https://bibliotekacyfrowa.eu/Content/66943/PDF/72774.pdf#page=4) · PL  
+   14–15 X 1967, nr 247, s. 4. Plan koncertów uczniów szkoły muzycznej z Koszalina. — Odczyt ze skanu · XII 2026
+
+274. [„Dziennik Człuchowski”, Chociaż orłem nie była](https://bibliotekacyfrowa.eu/Content/78237/85382.pdf#page=14) · PL  
+   25 VI 2004, nr 26, s. 14. Dyrektor ośrodka szkolno-wychowawczego w Człuchowie odchodzi na emeryturę. — Odczyt ze skanu · XII 2026
+
+275. [„Dziennik Człuchowski”, Recepta na długowieczność](https://bibliotekacyfrowa.eu/Content/81767/89154.pdf#page=2) · PL  
+   28 I 2005, nr 4, s. 2. Piotr Furtak o najstarszej mieszkance gminy Czarne. — Odczyt ze skanu · XII 2026
+
+276. [„Dziennik Człuchowski”, W biurokratycznej unii](https://bibliotekacyfrowa.eu/Content/78235/85380.pdf#page=6) · PL  
+   11 VI 2004, nr 24, s. 6. Gmina Czarne szuka firmy do remontu świetlicy w Domisławiu. — Odczyt ze skanu · XII 2026
+
+277. [„Dziennik Człuchowski”, Na śpiew sołtysa…](https://bibliotekacyfrowa.eu/Content/81625/89237.pdf#page=4) · PL  
+   21 VII 2006, nr 29, s. 4. Turniej wsi i otwarcie świetlicy w Domisławiu. — Odczyt ze skanu · XII 2026
+
+278. [„Dziennik Człuchowski”, Kolejny krok do przodu](https://bibliotekacyfrowa.eu/Content/81638/89250.pdf#page=27) · PL  
+   20 X 2006, nr 42, s. 27. Płatny tekst gminy Czarne o kadencji 2002–2006, z tabelą dotacji. — Odczyt ze skanu · XII 2026
+
+279. [„Dziennik Człuchowski”, Integrują się Koła Gospodyń Wiejskich](https://bibliotekacyfrowa.eu/Content/81639/89251.pdf#page=12) · PL  
+   27 X 2006, nr 43, s. 12. Spotkanie kół z gminy w Wyczechach. — Odczyt ze skanu · XII 2026
+
+280. [„Dziennik Człuchowski”, Czar świątecznych wspomnień z…](https://bibliotekacyfrowa.eu/Content/82502/89852.pdf#page=8) · PL  
+   11 IV 2008, nr 15, s. 8. Konkurs na palmy, pisanki i kartki w Domisławiu. — Odczyt ze skanu · XII 2026
+
+281. [„Dziennik Człuchowski”, „Lulajże, Jezuniu…”](https://bibliotekacyfrowa.eu/Content/82591/89889.pdf#page=10) · PL  
+   24 XII 2008, nr 52, s. 10. Rozalia Zając o polsko-ukraińskim spotkaniu przedświątecznym. — Odczyt ze skanu · XII 2026
+
+282. [„Dziennik Człuchowski”, Fabryka gorzały… i paskudnej sadzy](https://bibliotekacyfrowa.eu/Content/81639/89251.pdf#page=4) · PL  
+   27 X 2006, nr 43, s. 4. Piotr Furtak o dymie z komina gorzelni w Domisławiu. — Odczyt ze skanu · XII 2026
+
+283. [„Dziennik Człuchowski”, Mieszkańcy czarno widzą](https://bibliotekacyfrowa.eu/Content/81645/89257.pdf#page=6) · PL  
+   8 XII 2006, nr 49, s. 6. Ciąg dalszy sprawy gorzelni w Domisławiu i Bińczu. — Odczyt ze skanu · XII 2026
+
+284. [„Dziennik Człuchowski”, wyniki turnieju tenisa stołowego](https://bibliotekacyfrowa.eu/Content/59939/66542.pdf#page=10) · PL  
+   17 XI 2000, nr 46, s. 10. Turniej w Człuchowie. — Odczyt ze skanu · XII 2026
+
+285. [„Dziennik Człuchowski”, Przy zielonym stole](https://bibliotekacyfrowa.eu/Content/81637/89249.pdf#page=14) · PL  
+   13 X 2006, nr 41, s. 14. Turniej tenisa stołowego w świetlicy w Domisławiu. — Odczyt ze skanu · XII 2026
+
+286. [„Dziennik Człuchowski”, Czarni na plus](https://bibliotekacyfrowa.eu/Content/82324/89552.pdf#page=15) · PL  
+   23 I 2009, nr 4, s. 15. Tenisiści stołowi z Domisławia w czwartej lidze. — Odczyt ze skanu · XII 2026
+
+287. [„Dziennik Człuchowski”, Wielkie liczenie wiernych](https://bibliotekacyfrowa.eu/Content/81966/89201.pdf#page=3) · PL  
+   18 XI 2005, nr 46, s. 3. Proboszczowie o tym, ile osób chodzi na msze. — Odczyt ze skanu · XII 2026
+
+288. [„Dziennik Człuchowski”, Nasze parafie: Krzemieniewo](https://bibliotekacyfrowa.eu/Content/82602/89603.pdf#page=11) · PL  
+   8 I 2010, nr 1, s. 11. Rozmowa z ks. Józefem Klażyńskim o kościołach parafii. — Odczyt ze skanu · XII 2026
+
+289. [„Dziennik Człuchowski”, Nie chcą zmian na poczcie](https://bibliotekacyfrowa.eu/Content/82618/89613.pdf#page=7) · PL  
+   19 III 2010, nr 11, s. 7. Ministerstwo wymienia filie, których już nie ma. — Odczyt ze skanu · XII 2026
+
+290. [„Dziennik Człuchowski”, Oflagują, a potem zablokują](https://bibliotekacyfrowa.eu/Content/82629/89624.pdf#page=1) · PL  
+   4 VI 2010, nr 22, s. 1. Beata Gliwka o filiach i pocztowozie. — Odczyt ze skanu · XII 2026
+
+291. [„Dziennik Człuchowski”, Przyłączą do sieci kanalizacyjnej 700 rodzin](https://bibliotekacyfrowa.eu/Content/82622/89617.pdf#page=14) · PL  
+   16 IV 2010, nr 15, s. 14. Budowa kanalizacji w gminie Czarne. — Odczyt ze skanu · XII 2026
+
+292. [„Dziennik Człuchowski”, Znowu nas zawieje i zasypie?](https://bibliotekacyfrowa.eu/Content/82663/89826.pdf#page=3) · PL  
+   3 XII 2010, nr 48, s. 3. Drogowcy o najtrudniejszych odcinkach zimą. — Odczyt ze skanu · XII 2026
+
+293. [„Dziennik Człuchowski”, Dożynki z pierogiem w tle](https://bibliotekacyfrowa.eu/Content/82456/89586.pdf#page=8) · PL  
+   18 IX 2009, nr 38, s. 8. Dożynki gminy Czarne w Wyczechach. — Odczyt ze skanu · XII 2026
+
+294. [„Głos Słupski”, ogłoszenie PGR Domisław](https://bibliotekacyfrowa.eu/Content/66214/PDF/72325-0001.pdf#page=4) · PL  
+   9 V 1966, nr 110, s. 4. Praca dla brygadzisty polowego. — Odczyt ze skanu · XII 2026
+
+295. [„Głos Słupski”, zobowiązania załóg na dwudziestopięciolecie Polski Ludowej](https://bibliotekacyfrowa.eu/Content/69615/PDF/74706-0001.pdf#page=2) · PL  
+   6 III 1969, nr 56, s. 2. Między innymi Nadleśnictwo Domisław. — Odczyt ze skanu · XII 2026
+
+296. [„Głos Słupski”, Z życia kółek rolniczych](https://bibliotekacyfrowa.eu/Content/69672/PDF/74700-0001.pdf#page=9) · PL  
+   27 II 1969, nr 50, s. 9. Nowe punkty sprzedaży nawozów w powiecie. — Odczyt ze skanu · XII 2026
+
+297. [„Głos Słupski”, „Zarządzenia nie było”](https://bibliotekacyfrowa.eu/Content/69760/PDF/74742.pdf#page=5) · PL  
+   17 IV 1969, nr 93, s. 5. Józef Kiełb o listach młodych rolników, między innymi z Domisławia. — Odczyt ze skanu · XII 2026
+
+298. [„Głos Słupski”, ogłoszenie Zakładu Energetycznego](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4) · PL  
+   6 X 1969, nr 265, s. 4. Przerwa w dostawie prądu z powodu nowej stacji transformatorowej. — Odczyt ze skanu · XII 2026
+
+299. [„Dziennik Człuchowski”, turniej wsi w Krzemieniewie](https://bibliotekacyfrowa.eu/Content/67600/74104.pdf#page=6) · PL  
+   20 VII 2001, nr 29, s. 6. Wyniki dwunastu konkurencji. — Odczyt ze skanu · XII 2026
+
+300. [„Głos Słupski”, Słupscy studenci na praktykach](https://bibliotekacyfrowa.eu/Content/70568/PDF/76743.pdf#page=3) · PL  
+   19 VIII 1970, nr 230, s. 3. Wakacyjna praca przyszłych nauczycieli w lasach. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+301. [„Głos Słupski”, o konkursie szkolnych kół ochrony przyrody](https://bibliotekacyfrowa.eu/Content/70621/PDF/76804-0001.pdf#page=4) · PL  
+   12 X 1970, nr 284, s. 4. Najlepsze koła w województwie. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+302. [„Głos Słupski”, o kierowcach pomagających dzieciom](https://bibliotekacyfrowa.eu/Content/71385/PDF/77438.pdf#page=2) · PL  
+   17 XI 1971, nr 321, s. 2. Podsumowanie konkursu na przewożenie dzieci do szkół. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+303. [„Głos Słupski”, Józef Kiełb o skargach rolników](https://bibliotekacyfrowa.eu/Content/71391/PDF/77485-0001.pdf#page=3) · PL  
+   3 I 1973, nr 3, s. 3. Między innymi o wodociągu w Domisławiu. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+304. [„Głos Słupski”, O rejonizacji źle…](https://bibliotekacyfrowa.eu/Content/73455/PDF/78926.pdf#page=7) · PL  
+   8 XI 1973, nr 312, s. 7. List z Sokola o przyłączeniu wsi do poczty w Domisławiu. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+305. [„Głos Pomorza”, o konkursie szkolnych kas oszczędności](https://bibliotekacyfrowa.eu/Content/3427/Image001.pdf#page=8) · PL  
+   21 VI 1985, nr 143, s. 8. Wyniki wojewódzkie. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+306. [„Głos Pomorza”, reportaż o zespole Pomorzanki z Czarnego](https://bibliotekacyfrowa.eu/Content/3509/Image001.pdf#page=8) · PL  
+   30 VII 1985, nr 175, s. 8. Chór gospodyń z pięciu miejscowości. — Odczyt ze skanu · XII 2026
+
+307. [„Głos Pomorza”, o olimpiadzie młodych rolników](https://bibliotekacyfrowa.eu/Content/3934/Image001.pdf#page=8) · PL  
+   7 III 1989, nr 56, s. 8. Finał w Ustce. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+308. [„Konitzer Tageblatt”, Pieniądze na bruk](https://bibliotekacyfrowa.eu/Content/84979/91924.pdf#page=2) · DE  
+   4 IV 1889, nr 80, s. 2. Sprawozdanie powiatu człuchowskiego za 1888 rok i podział pieniędzy na drogi. — Odczyt ze skanu · XII 2026
+
+309. [„Konitzer Tageblatt”, Grabowski i Klamroth](https://bibliotekacyfrowa.eu/Content/84175/90143.pdf#page=2) · DE  
+   6 VIII 1887, nr 181, s. 2. Zatwierdzenie przełożonego dworu i ławnika gminy. — Odczyt ze skanu · XII 2026
+
+310. [„Konitzer Tageblatt”, Nowy przełożony dworu](https://bibliotekacyfrowa.eu/Content/84455/90251.pdf#page=2) · DE  
+   10 XII 1887, nr 289, s. 2. Zatwierdzenie Arthura Neustädta. — Odczyt ze skanu · XII 2026
+
+311. [„Konitzer Tageblatt”, Knury z Domisławia](https://bibliotekacyfrowa.eu/Content/84189/90159.pdf#page=3) · DE  
+   25 VIII 1887, nr 197, s. 3. Zebranie towarzystwa rolniczego w Człuchowie 21 sierpnia. — Odczyt ze skanu · XII 2026
+
+312. [„Konitzer Tageblatt”, Nagrody na wystawie w Chojnicach](https://bibliotekacyfrowa.eu/Content/85060/91977.pdf#page=3) · DE  
+   9 VI 1889, nr 133, s. 3. Lista nagrodzonych na wystawie zwierząt. — Odczyt ze skanu · XII 2026
+
+313. [„Konitzer Tageblatt”, Ławnicy sądu w Czarnem na 1890 rok](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) · DE  
+   13 XI 1889, nr 266, s. 3. Wyniki losowania ławników. — Odczyt ze skanu · XII 2026
+
+314. [„Konitzer Tageblatt”, Wolna posada w Domisławiu](https://bibliotekacyfrowa.eu/Content/84152/90120.pdf#page=2) · DE  
+   10 VII 1887, nr 158, s. 2. Lista wolnych posad nauczycielskich. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
