@@ -447,6 +447,10 @@ W 1896 roku Bernsten zaszczepił swoje stado przeciw różycy, groźnej chorobi
 
 W 1897 roku w długiej serii artykułów zaatakował wielkie towarzystwo ubezpieczające od gradu, choć sam był jego członkiem. Zarzucał mu, że sprzyja małym rolnikom kosztem dużych i za dużo wydaje na zarząd. Pismo ubezpieczycieli odpowiedziało, że wymyśla „wszystko, co możliwe i niemożliwe”. Zarzuty zbadała jednak komisja. Bernsten pisał, że agenci i dyrektor generalny zarabiają za dużo, a biura mają za drogie. Na początku 1899 roku ogłoszono wynik: wszystkie zarzuty uznano za bezzasadne. [247](https://www.digitale-sammlungen.de/de/view/bsb12024429?page=32) [232](https://www.digitale-sammlungen.de/de/view/bsb11850630?page=101)
 
+W tej sprawie Bernsten miał polskiego sojusznika. Adam Janta-Połczyński z Bagienicy pod Tucholą opisał ją w „Dzienniku Poznańskim” i zbierał podpisy za zwołaniem nadzwyczajnego zebrania członków. Towarzystwo odpisało, że zrobił to „na życzenie” pana z Domisławia. Janta-Połczyński odpowiedział liczbami. Skarżył się też, że na zebraniach głosują tylko delegaci. „Wątpię, czy my Polacy mamy jakiego delegata” – napisał 6 lipca 1897 roku. Redakcja dodała, że podpisali się już rolnicy ubezpieczeni razem na pięć milionów marek. [262](https://polona.pl/preview/630463fd-5a8b-4167-a8bc-e77783027378)
+
+Miesiąc wcześniej ta sama gazeta polecała polskim rolnikom sprawozdanie Bernstena o szczepieniu świń. Nazwisko za każdym razem przekręcano na „Bernsdorf”. [263](https://polona.pl/preview/d797a2d2-358c-469d-8838-48aaa7c36966) [262](https://polona.pl/preview/630463fd-5a8b-4167-a8bc-e77783027378)
+
 Pokłócił się też z aptekarzem. Siegfried Riess z Hammersteinu dawał majątkowi 25 procent rabatu na leki. W 1896 roku chciał tę umowę zmienić. Potem wyrwał z książeczki z rachunkami kilka kartek, przepisał je na nowo i pozwał Bernstena o 9,05 marki. Sam trafił przed sąd w Chojnicach za niszczenie dokumentów. Prokurator żądał dwóch miesięcy więzienia, ale sąd go uniewinnił, bo chodziło o drobną sumę. [231](https://www.digitale-sammlungen.de/de/view/bsb11853818?page=469)
 
 W wyborach 1893 roku dwór i wieś głosowały w dwóch różnych miejscach: dwór w okręgu Krzemieniewo, a wieś w okręgu Peterswalde. Złożono na to skargę. Komisja parlamentu ją odrzuciła, bo wieś i dwór były osobnymi gminami. [209](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=774)
@@ -729,7 +733,7 @@ W styczniu 1947 roku ogłoszono w Szczecinie wykaz przedsiębiorstw, które prze
 
 Od sierpnia 1948 roku nie z każdą sprawą trzeba było jechać do Człuchowa. W drugi czwartek miesiąca o godzinie dziesiątej starosta miał przyjmować mieszkańców w urzędzie gminy w Cierzniach. Zalecono, żeby byli przy tym także urzędnicy od podatków, szkół i mienia poniemieckiego. Ogłoszenia miały wisieć przed urzędem gminy i przy kancelariach sołtysów. Czy starosta rzeczywiście co miesiąc przyjeżdżał, nie wiemy. [206](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038538_106406119/page/n2/mode/1up)
 
-Na początku 1949 roku wieś miała własną placówkę pocztowo-telefoniczną z miejscową siecią. Należała do najniższej grupy taryfowej. [195](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS096152_1949_0001/page/n1/mode/1up) W 1994 roku listy przynosili już doręczyciele z Wyczech. [46](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
+Poczta działała we wsi najpóźniej 1 stycznia 1948 roku, od ósmej do piętnastej. [264](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0) Na początku 1949 roku była tu już placówka pocztowo-telefoniczna z miejscową siecią. Należała do najniższej grupy taryfowej. [195](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS096152_1949_0001/page/n1/mode/1up) W 1994 roku listy przynosili już doręczyciele z Wyczech. [46](https://bibliotekacyfrowa.eu/Content/27227/29238-0001.pdf#page=6)
 
 Po wojnie leśnicy mieli jednostkę o nazwie Domisław. Od 1 marca 1950 roku była jednym z ośmiu nadleśnictw podległych nowemu biuru w Człuchowie. Komunikat nie podaje, gdzie stała jego siedziba. [145](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406177/page/n4/mode/1up)
 
@@ -1024,6 +1028,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2 IX 1897** — Majątek ogłasza sprzedaż zboża z wysyłką z Czarnego. [19](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_205_264719/page/n7/mode/1up)
 
 **1 XII 1897** — Otwarcie przystanku dla ładunków wagonowych. [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528781/page/n4/mode/1up)
+
+**6 VII 1897** — Adam Janta-Połczyński broni w „Dzienniku Poznańskim” zarzutów Bernstena wobec ubezpieczycieli. [262](https://polona.pl/preview/630463fd-5a8b-4167-a8bc-e77783027378)
 
 **1 I 1898** — Początek ruchu podróżnych i bagażu. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528844/page/n5/mode/1up)
 
@@ -2203,6 +2209,15 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 261. [Danziger Courier](https://polona.pl/preview/07d2ad4c-b3e9-4dc2-95b5-ebc02e8d6ea8) · DE  
    Nr 122 z 27 maja 1898, s. 3, wiadomość z Chojnic z 25 maja. Skan w Polonie. — Odczyt ze skanu · XII 2026
+
+262. [„Dziennik Poznański”, nr 155 z 11 lipca 1897 roku](https://polona.pl/preview/630463fd-5a8b-4167-a8bc-e77783027378) · PL  
+   S. 3. Odpowiedź von Zastrowa z rady nadzorczej towarzystwa i replika Adama Janty-Połczyńskiego z Bagienicy z 6 lipca. Bernsten jako „Bernsdorf z Domslaff”. — Odczyt ze skanu · XII 2026
+
+263. [„Dziennik Poznański”, nr 127 z 5 czerwca 1897 roku](https://polona.pl/preview/d797a2d2-358c-469d-8838-48aaa7c36966) · PL  
+   S. 2. Artykuł o szczepieniu świń przeciw różycy. — Odczyt ze skanu · XII 2026
+
+264. [Spis placówek pocztowo-telekomunikacyjnych, Dyrekcja Okręgu Poczt i Telegrafów w Szczecinie, stan z 1 stycznia 1948 roku](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0) · PL  
+   S. 7 i 32. Domisław, agencja trzeciego stopnia. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
