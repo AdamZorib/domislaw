@@ -367,6 +367,8 @@ Strona 233, punkty 14, 16 i 18. Powtarza się słowo nach, czyli „do”. [12](
 
 Program gminy przyjmuje rok 1890, Atlas Kolejowy 1 grudnia 1897. Rację ma atlas. Pod koniec listopada 1897 roku gazety w Gdańsku i Grudziądzu zapowiedziały na 1 grudnia otwarcie nowo urządzonego przystanku Domslaff, na początek tylko dla ładunków wagonowych. Od 15 grudnia przyjmowano także mniejsze przesyłki i zwierzęta. Podróżni mogli wsiadać od 1 stycznia 1898 roku. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [20](https://www.atlaskolejowy.net/pl/pomorskie/?id=baza&poz=6125) [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528781/page/n4/mode/1up) [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528844/page/n5/mode/1up)
 
+Gazeta niemieckich zarządów kolei podała dokładne miejsce: kilometr 110,661 linii z Runowa do Chojnic, siedem kilometrów od Czarnego i 9,8 od Bińcza. Materiałów wybuchowych przystanek nie przyjmował. Od pierwszego dnia obowiązywały za to stawki za przewóz węgla z Górnego Śląska. Przy innych towarach opłatę liczono na razie od Czarnego albo Bińcza, z dopłatą za siedem kilometrów. [251](https://archive.org/details/zeitungdesverei1897vere_3/page/n614/mode/1up)
+
 ![Od Nowego Roku także podróżni](assets/halt.webp)
 
 „Danziger Zeitung”, 14 grudnia 1897 r. Kolejne etapy otwierania przystanku między Czarnem a Bińczem. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528844/page/n5/mode/1up)
@@ -644,6 +646,8 @@ Strona 71, nr 81. Przy słowie Domslaff odszukaj kolumny 9, 10 i 11. [30](https:
 Arkusz Ruthenberg 2368, fragment. U góry Bf. Domslaff, na dole Sch. i Gut. Numerowane punkty znajdziesz na mapie poniżej. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
 
 ### Piętnaście telefonów i numer 130
+
+Od 1 marca 1928 roku z Domisławiem mógł się połączyć telefonicznie nawet Kraków. Krakowska gazeta podała listę niemieckich miejscowości objętych nowym połączeniem. Są na niej Bińcze, Domisław i Łoża. [250](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS001737_1928_058/page/n12/mode/1up)
 
 W książce telefonicznej z 1942 roku Domisław ma własną sieć i piętnastu abonentów. Są wśród nich urząd parafii ewangelickiej, gospoda Alberta Schachta, burmistrz i rolnik Paul Stahlke oraz Löscher, gospodarz na resztówce dawnego majątku. Kilka numerów należało do sąsiednich miejscowości, od Sierpowa po Krzemieniewo. [91](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
 
@@ -1022,6 +1026,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1927** — 41 uczniów według spisu szkolnego. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
 **1928** — Podział dóbr na 43 gospodarstwa osadnicze. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.50.6860238/page/n6/mode/1up)
+
+**1 III 1928** — Do Domisławia można zadzwonić z Krakowa. [250](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS001737_1928_058/page/n12/mode/1up)
 
 **1929** — Samodzielna gmina ewangelicka. [31](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=607)
 
@@ -2116,6 +2122,12 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 249. [„Sächsische landwirtschaftliche Zeitschrift”, 1893](https://www.digitale-sammlungen.de/de/view/bsb11662020?page=18) · DE  
    S. 4: projekt statutu związku hodowców świń. — Odczyt ze skanu · XII 2026
+
+250. [„Ruch telefoniczny z Niemcami”, „Nowy Dziennik” (Kraków) z 27 II 1928 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS001737_1928_058/page/n12/mode/1up) · PL  
+   S. 13. Lista miejscowości, z którymi Kraków dostaje połączenie od 1 marca, między innymi Bärenwalde, Domslaff i Loosen. — Odczyt ze skanu · XII 2026
+
+251. [„Zeitung des Vereins Deutscher Eisenbahn-Verwaltungen”, 1897](https://archive.org/details/zeitungdesverei1897vere_3/page/n614/mode/1up) · DE  
+   S. 938, położenie przystanku. S. 931, ogłoszenie nr 2596 dyrekcji kolei w Gdańsku z 18 XI. Węgiel w ogłoszeniu nr 2673 dyrekcji w Katowicach z 26 XI, dalsze etapy otwierania na s. 1010. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
