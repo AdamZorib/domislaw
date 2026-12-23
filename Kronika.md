@@ -22,9 +22,9 @@ Z 1408 roku pochodzi jeszcze jeden zapis. W księdze wydatków podskarbiego kr
 
 Sam wpis mówi więcej. W sierpniu 1408 roku wielki mistrz Ulrich von Jungingen przyjechał do dzisiejszego Czarnego na zjazd z księciem słupskim. Thyrman z Domisławia dostał od niego wtedy sześć grzywien. Powodu nie zapisano. Nazwisko pasuje do rycerza, od którego zakon przejął wieś w 1425 roku. Czy to ten sam człowiek, czy jego krewny, nie wiemy. [245](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=515)
 
-Program gminy podaje, że w XIV wieku Zakon nadał wieś rycerzom Thyrmenowi i Grelemu. Obaj wracają w dokumencie z 1425 roku. Lorencz Grelle i Hannos Tyrmann otrzymali wtedy od Zakonu dobra Paglau, czyli Pawłowo pod Chojnicami, w zamian za Domisław. Friedrich Lorentz wnioskował stąd, że wieś przeszła w bezpośrednie władanie Zakonu i mogła zostać na nowo osadzona jako chłopska. Przywileju lokacyjnego na to nie znał. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft66.22823998/page/n56/mode/1up)
+W 1410 roku Domisław miał stać pusty. Tak napisał geograf Walther Maas, powołując się na historyka Karla Kasiskego. W tamtym roku Zakon walczył z Polską pod Grunwaldem, ale czy wieś zniszczyła wojna, Maas nie mówi. Uważał, że wieś założono potem drugi raz i że w spisach podatkowych wraca dopiero w 1564 roku. Osiemnastu chłopów, zobowiązanych do pracy na folwarku, uprawiało wtedy 36 włók. [238](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=84) [239](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383)
 
-Jeszcze przed husytami, w 1410 roku, Domisław miał stać pusty. Napisał o tym geograf Walther Maas, powołując się na Kasiskego. W tamtym roku Zakon walczył z Polską pod Grunwaldem, ale czy wieś zniszczyła wojna, Maas nie mówi. Uważał, że wieś założono potem drugi raz i że w spisach podatkowych wraca dopiero w 1564 roku. Osiemnastu chłopów, zobowiązanych do pracy na folwarku, uprawiało wtedy 36 włók. [238](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=84) [239](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383)
+Program gminy podaje, że w XIV wieku Zakon nadał wieś rycerzom Thyrmenowi i Grelemu. Obaj wracają w dokumencie z 1425 roku. Lorencz Grelle i Hannos Tyrmann otrzymali wtedy od Zakonu dobra Paglau, czyli Pawłowo pod Chojnicami, w zamian za Domisław. Friedrich Lorentz wnioskował stąd, że wieś przeszła w bezpośrednie władanie Zakonu i mogła zostać na nowo osadzona jako chłopska. Przywileju lokacyjnego na to nie znał. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft66.22823998/page/n56/mode/1up)
 
 W pierwszej połowie XV wieku okolicę zniszczyła wojna. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. W 1437 roku komisja zakonna objechała komturię człuchowską. We wsiach zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Ile w Domisławiu, historyk Karl Kasiske nie podaje. [150](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
 
@@ -58,7 +58,9 @@ Książę twierdził, że ten grunt od dawna trzymają od biskupów w lenno Knu
 
 Następnym starostą był Michał Konarski. Starostwa zrzekła się na jego rzecz matka, najpewniej owa wdowa po Feliksie. Król dał mu je na całe życie za walkę przy oblężeniu Pskowa, a wstawił się za nim Jan Zamoyski. Daty tego nadania nie znamy. Mówi o nim dokument z 3 marca 1585 roku, w którym Batory rozszerzył dożywocie na żonę Michała, Dorotę z Rembowa. W 1593 roku Zygmunt III potwierdził prawa obojga. [168](http://agadd2.home.net.pl/metrykalia/MK/0133/PL_1_4_1-133_0385.html)
 
-W 1565 roku odnotowano 55 włók. Pięć należało do sołtysa, cztery do plebana, 36 było osiadłych, a dziesięć pustych przeznaczono na folwark. Pięć lat później poborca liczył ziemię inaczej. [1](https://czarne.pl/solectwo-domislaw.html) [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+### Rachunek z 1570 roku
+
+Wróćmy o kilkanaście lat. W 1565 roku wieś miała 55 włók. Pięć należało do sołtysa, cztery do plebana, 36 było osiadłych, a dziesięć pustych przeznaczono na folwark. Pięć lat później poborca liczył ziemię inaczej. [1](https://czarne.pl/solectwo-domislaw.html) [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
 ![Domiszlaw i Rautenberg w 1570 roku](assets/pobor.jpg)
 
@@ -201,7 +203,7 @@ Wielu ludzi nie chciało iść do wojska. Źródło pisze tak przede wszystkim o
 
 W wykazie z 1868 roku wystarcza jeden wiersz. W spisie z 1885 roku trzeba obejrzeć cztery strony. Nazwa pozostaje ta sama, zmienia się sposób liczenia. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210) [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
-Według gminnego programu ochrony zabytków po reformach rozpoczętych w 1807 roku chłopi wykupujący ziemię stworzyli folwark w Domisławiu Dolnym. W Górnym starsze zagrody i zabudowania dworskie zajmowały różne części wsi. Podział na Górny i Dolny opisuje położenie. Pruskie rozróżnienie między *Landgemeinde* i *Gutsbezirk* dotyczyło granic administracyjnych. Nie ma podstaw, aby utożsamiać te pary. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+Według gminnego programu ochrony zabytków po reformach rozpoczętych w 1807 roku chłopi wykupujący ziemię stworzyli folwark w Domisławiu Dolnym. W Górnym starsze zagrody i zabudowania dworskie zajmowały różne części wsi. Podział na Górny i Dolny opisuje położenie. Prusacy dzielili wieś inaczej. Liczyli osobno gminę wiejską (*Landgemeinde*) i obszar dworski (*Gutsbezirk*), czyli majątek. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 ![Domslaw, pozycja 55](assets/j210.jpg)
 
@@ -357,7 +359,7 @@ August Nitz, seminarium Marienburg i 54 dzieci. S. 82, powiatowa inspekcja szkol
 
 ### Którego roku ruszyła stacja?
 
-W październiku 1877 roku na jednej stronie pruskiego dziennika urzędowego aż trzy drogi prowadzą do Domisławia. Linia kolejowa przecinała drogę z Wyczech w kilometrze 110,53, z Raciniewa w kilometrze 111,99, a od strony Bärenwalder Glashütte w kilometrze 114,14. Odcinek z Człuchowa do Czarnego otwarto 16 stycznia 1878 roku i od tego dnia pociągi przejeżdżały przez Domisław. Całą linię z Chojnic do Runowa uruchomiono 15 maja. Zatrzymywać się we wsi zaczęły dopiero po blisko dwudziestu latach. [12](https://pbc.gda.pl/Content/75184/Nr_41.pdf#page=5) [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665419/page/n2/mode/1up) [13](https://zrr.ug.edu.pl/wp-content/uploads/regiony27.pdf#page=19)
+W październiku 1877 roku na jednej stronie pruskiego dziennika urzędowego aż trzy drogi prowadzą do Domisławia. Linia kolejowa przecinała drogę z Wyczech w kilometrze 110,53, z Raciniewa w kilometrze 111,99, a od strony Bärenwalder Glashütte w kilometrze 114,14. Odcinek z Człuchowa do Czarnego otwarto 16 stycznia 1878 roku i od tego dnia pociągi przejeżdżały przez Domisław. Całą linię z Chojnic do Runowa uruchomiono 15 maja. Pociągi zaczęły się jednak zatrzymywać we wsi dopiero po blisko dwudziestu latach. [12](https://pbc.gda.pl/Content/75184/Nr_41.pdf#page=5) [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81665419/page/n2/mode/1up) [13](https://zrr.ug.edu.pl/wp-content/uploads/regiony27.pdf#page=19)
 
 ![Ruthenberg – Domslaw](assets/amt.jpg)
 
@@ -395,21 +397,15 @@ O dostawie na ten przystanek rozstrzygał nawet najwyższy sąd w Lipsku. W luty
 
 Domisławskie świnie trafiały do całej okolicy. Około 1900 roku powiatowe towarzystwo rolnicze miało dziewiętnaście stacji z knurami i brało je z tutejszej hodowli. [234](https://www.digitale-sammlungen.de/de/view/bsb12059028?page=477)
 
-### Max Bernsten, świnie i poczta
+### Max Bernsten i jego świnie
 
-Oba ogłoszenia wydał majątek Maxa Bernstena. W marcu 1893 roku spłonęły tu dwie duże stajnie, a w nich 125 cennych świń i krowa. Rok później, 7 maja 1894 roku, we wsi zaczęła działać agencja pocztowa. Listy docierały do niej wozem i posłańcem z Czarnego. Obsługiwała też Sierpowo i kilka mniejszych miejscowości. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.068.10132728/page/n2/mode/1up) [78](https://archive.org/details/pbc.gda.pl.Nr_19_75110/page/n14/mode/1up)
+Oba ogłoszenia wydał majątek Maxa Bernstena. Miał on Domisław najpóźniej we wrześniu 1888 roku. Prosił wtedy o trzy miesiące zwłoki w zapłacie podatku od gorzelni. Pismo trafiło aż do Rady Związkowej w Berlinie, gdzie w druku nazwano go Bernsteinem. [215](https://www.digitale-sammlungen.de/de/view/bsb11503152?page=198) W październiku 1890 roku gazeta wymieniła go wśród właścicieli dóbr, którzy zatrzymali się w gdańskim hotelu. [208](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703904/page/n2/mode/1up) Był znanym hodowcą. W październiku 1892 roku, pół roku przed pożarem, minister rolnictwa przyznał mu za bydło nagrodę państwową, żelazny medalion z wizerunkami krów. W tym samym miesiącu założyciele nowego niemieckiego związku hodowców świń powierzyli mu, wraz z innymi, przygotowanie statutu. Projekt napisał z dyrektorem owczarni Behmerem z Berlina. Członkowie mieli prowadzić dokładne księgi zwierząt i wpuszczać do nich kontrolerów. Związek chciał w ten sposób pilnować uczciwości w hodowli i handlu. [249](https://www.digitale-sammlungen.de/de/view/bsb11662020?page=18) [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_237_245993/page/n1/mode/1up) [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_242_245998/page/n2/mode/1up)
 
-W grudniu 1895 roku gazeta z Grudziądza ogłosiła, że agentem pocztowym został sam Bernsten. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_284_257612/page/n4/mode/1up)
+W marcu 1893 roku spłonęły tu dwie duże stajnie, a w nich 125 cennych świń i krowa. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.068.10132728/page/n2/mode/1up)
 
-Telegraf działał we wsi wcześniej niż agencja. Uruchomiono go 1 września 1888 roku przy istniejącym już punkcie pomocniczym poczty. O pożarze, powodzi albo innym nieszczęściu można było zawiadomić także w nocy. [228](https://www.digitale-sammlungen.de/de/view/bsb11575914?page=596)
-
-Ze wsi wysłano także wynalazek. W lutym 1902 roku branżowe pismo wymieniło wśród zgłoszeń patentowych zamek zatrzaskowy Friedricha Bergera z Domisławia. Czym Berger zajmował się na co dzień, nie wiemy. [235](https://archive.org/details/metallarbeiter2819unse/page/n133)
-
-Kilka tygodni po pożarze zarząd dóbr poprosił o przesunięcie drogi biegnącej przy podwórzu majątku w stronę Heinrichswalde, dzisiejszego Uniechowa. Miała się odsunąć o około 18 metrów. Wniosek ogłosił 1 maja 1893 roku naczelnik okręgu Retzlaff z sąsiedniego Falkenwalde. Mieszkańcy mieli cztery tygodnie na sprzeciw. Powodu nie podano, nie wiemy też, czy drogę przełożono. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up)
+Kilka tygodni po pożarze stajni zarząd dóbr poprosił o przesunięcie drogi biegnącej przy podwórzu majątku w stronę Heinrichswalde, dzisiejszego Uniechowa. Miała się odsunąć o około 18 metrów. Wniosek ogłosił 1 maja 1893 roku naczelnik okręgu Retzlaff z sąsiedniego Falkenwalde. Mieszkańcy mieli cztery tygodnie na sprzeciw. Powodu nie podano, nie wiemy też, czy drogę przełożono. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up)
 
 Pod koniec grudnia 1893 roku wśród inwentarza na folwarku Domslaff wybuchła pryszczyca. Na targi w Czarnem nie wolno było przyprowadzać bydła ani świń. Stacja w Czarnem nie mogła też przyjmować do transportu bydła, świń i owiec. [140](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_001_246640/page/n4/mode/1up)
-
-Bernsten miał Domisław najpóźniej we wrześniu 1888 roku. Prosił wtedy o trzy miesiące zwłoki w zapłacie podatku od gorzelni. Pismo trafiło aż do Rady Związkowej w Berlinie, gdzie w druku nazwano go Bernsteinem. [215](https://www.digitale-sammlungen.de/de/view/bsb11503152?page=198) W październiku 1890 roku gazeta wymieniła go wśród właścicieli dóbr, którzy zatrzymali się w gdańskim hotelu. [208](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703904/page/n2/mode/1up) Był znanym hodowcą. W październiku 1892 roku, pół roku przed pożarem, minister rolnictwa przyznał mu za bydło nagrodę państwową, żelazny medalion z wizerunkami krów. W tym samym miesiącu założyciele nowego niemieckiego związku hodowców świń powierzyli mu, wraz z innymi, przygotowanie statutu. Projekt napisał z dyrektorem owczarni Behmerem z Berlina. Członkowie mieli prowadzić dokładne księgi zwierząt i wpuszczać do nich kontrolerów. Związek chciał w ten sposób pilnować uczciwości w hodowli i handlu. [249](https://www.digitale-sammlungen.de/de/view/bsb11662020?page=18) [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_237_245993/page/n1/mode/1up) [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_242_245998/page/n2/mode/1up)
 
 Berlińska gazeta giełdowa zażartowała z tej nagrody. Wiadomość przysłał jej sam majątek, więc redakcja wydrukowała ją pod tytułem „Zasłudze jej korona!” i wzięła w cudzysłów „bydłohodowlane zasługi” oraz „wizerunki bydła” na żelaznym medalionie. [216](https://www.digitale-sammlungen.de/de/view/bsb11461114?page=200) Dwa lata później Bernsten zakończył artykuł w gazecie rolniczej słowami „Dixi et Salami!”, przekręcając łacińskie „powiedziałem i ocaliłem duszę”. „Kladderadatsch” odpisał, że ten pan należy chyba do ludzi, którym „wszystko kiełbasa”, czyli wszystko jedno. [217](https://www.digitale-sammlungen.de/de/view/bsb11464408?page=502)
 
@@ -417,11 +413,11 @@ Max Bernsten sprawdzał też odmiany żyta. We wrześniu 1893 roku obsiał kilka
 
 W majątku robiono też próby polowe. Becker z Domslaff porównał czternaście odmian ziemniaków, posadzonych 12 maja na piaszczystej glinie. Najwięcej dała odmiana „Präsident von Juncker”, 504 cetnary z hektara. Pogoda była zła, a niektóre odmiany chorowały. [221](https://www.digitale-sammlungen.de/de/view/bsb11661056?page=191) W 1901 roku stacja Domslaff wysyłała żyto do siewu pod własną nazwą: „Domslaffer Brillant”, 195 marek za tonę. [222](https://www.digitale-sammlungen.de/de/view/bsb12059057?page=415) W tym samym roku „Deutsche landwirtschaftliche Presse” poświęciła dobrom artykuł z ośmioma ilustracjami. Znamy tylko jego opis w bibliografii. Numer 45 z 1901 roku warto odszukać, bo mogą w nim być zdjęcia dworu i obór. [223](https://www.digitale-sammlungen.de/de/view/bsb12079260?page=98)
 
-We wsi mieszkał też wynalazca. 13 września 1911 roku złożono we Włoszech wniosek o patent Ferdinanda Zillmera z Domisławia. Chodziło o dodatek do siewnika rzędowego, który od razu przykrywał ziarno ziemią. W 1912 roku włoska gazeta urzędowa ogłosiła, że patent przyznano, na jeden rok. Kim był Zillmer i czy urządzenie ktoś produkował, nie wiemy. [241](https://archive.org/details/19120910_214/page/n9)
-
 W 1896 roku Bernsten zaszczepił swoje stado przeciw różycy, groźnej chorobie świń. Zastrzyki robił powiatowy weterynarz Peters z Człuchowa. W trzech turach dostało je 445 zwierząt, dziewięć z nich padło. Właściciel opisał próbę w prasie rolniczej, a pismo weterynaryjne streściło artykuł i wytknęło, że nie wszystkie padłe sztuki zbadano. Do lata 1898 roku zaszczepił inną surowicą, Lorenza, ponad dwa tysiące świń. Według sprawozdania ze zjazdu hodowców tym razem nie stracił żadnej. [110](https://archive.org/details/deutsche-tierarztliche-wochenschrift-5.1897) [111](https://archive.org/details/deutsche-tierarztliche-wochenschrift-6.1898/page/n364/mode/1up)
 
-Bernsten lubił spory. W 1897 roku w długiej serii artykułów zaatakował wielkie towarzystwo ubezpieczające od gradu, choć sam był jego członkiem. Zarzucał mu, że sprzyja małym rolnikom kosztem dużych i za dużo wydaje na zarząd. Pismo ubezpieczycieli odpowiedziało, że wymyśla „wszystko, co możliwe i niemożliwe”. Zarzuty zbadała jednak komisja. Bernsten pisał, że agenci i dyrektor generalny zarabiają za dużo, a biura mają za drogie. Na początku 1899 roku ogłoszono wynik: wszystkie zarzuty uznano za bezzasadne. [247](https://www.digitale-sammlungen.de/de/view/bsb12024429?page=32) [232](https://www.digitale-sammlungen.de/de/view/bsb11850630?page=101)
+### Bernsten lubił spory
+
+W 1897 roku w długiej serii artykułów zaatakował wielkie towarzystwo ubezpieczające od gradu, choć sam był jego członkiem. Zarzucał mu, że sprzyja małym rolnikom kosztem dużych i za dużo wydaje na zarząd. Pismo ubezpieczycieli odpowiedziało, że wymyśla „wszystko, co możliwe i niemożliwe”. Zarzuty zbadała jednak komisja. Bernsten pisał, że agenci i dyrektor generalny zarabiają za dużo, a biura mają za drogie. Na początku 1899 roku ogłoszono wynik: wszystkie zarzuty uznano za bezzasadne. [247](https://www.digitale-sammlungen.de/de/view/bsb12024429?page=32) [232](https://www.digitale-sammlungen.de/de/view/bsb11850630?page=101)
 
 Pokłócił się też z aptekarzem. Siegfried Riess z Hammersteinu dawał majątkowi 25 procent rabatu na leki. W 1896 roku chciał tę umowę zmienić. Potem wyrwał z książeczki z rachunkami kilka kartek, przepisał je na nowo i pozwał Bernstena o 9,05 marki. Sam trafił przed sąd w Chojnicach za niszczenie dokumentów. Prokurator żądał dwóch miesięcy więzienia, ale sąd go uniewinnił, bo chodziło o drobną sumę. [231](https://www.digitale-sammlungen.de/de/view/bsb11853818?page=469)
 
@@ -438,6 +434,20 @@ Wiosną 1898 roku Bernsten zażądał, żeby piekarnie, cukiernie i gospody wyw
 Sam sprzedawał masło daleko poza okolicę. Jesienią 1900 roku pismo dla gospodyń podało czytelniczkom adresy, pod którymi można je zamówić. Za funt z Domisławia trzeba było zapłacić 1,40 marki z dostawą. Mleczarnia z Gubina brała 1,30, a pewien majątek w Prusach Wschodnich od 1 do 1,20. [248](https://www.digitale-sammlungen.de/de/view/bsb12059011?page=350)
 
 Latem 1899 roku przedsiębiorca budowlany P. Tschierschke szukał od piętnastu do dwudziestu ludzi do obróbki kamienia brukowego. Pracowali w składzie Neuberge koło Domisławia. Rok wcześniej, we wrześniu 1898 roku, wolna była posada nauczyciela w miejscowej szkole ewangelickiej. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_182_259427/page/n10/mode/1up) [100](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376643/page/n2/mode/1up)
+
+### Poczta i telegraf
+
+1 września 1888 roku przy punkcie pomocniczym poczty uruchomiono we wsi telegraf. O pożarze, powodzi albo innym nieszczęściu można było zawiadomić także w nocy. [228](https://www.digitale-sammlungen.de/de/view/bsb11575914?page=596)
+
+7 maja 1894 roku otwarto agencję pocztową. Listy docierały do niej wozem i posłańcem z Czarnego. Obsługiwała też Sierpowo i kilka mniejszych miejscowości. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.068.10132728/page/n2/mode/1up) [78](https://archive.org/details/pbc.gda.pl.Nr_19_75110/page/n14/mode/1up)
+
+W grudniu 1895 roku gazeta z Grudziądza ogłosiła, że agentem pocztowym został sam Bernsten. [122](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_284_257612/page/n4/mode/1up)
+
+### Dwaj wynalazcy
+
+W lutym 1902 roku branżowe pismo wymieniło wśród zgłoszeń patentowych zamek zatrzaskowy Friedricha Bergera z Domisławia. Czym Berger zajmował się na co dzień, nie wiemy. [235](https://archive.org/details/metallarbeiter2819unse/page/n133)
+
+Dziewięć lat później, 13 września 1911 roku złożono we Włoszech wniosek o patent Ferdinanda Zillmera z Domisławia. Chodziło o dodatek do siewnika rzędowego, który od razu przykrywał ziarno ziemią. W 1912 roku włoska gazeta urzędowa ogłosiła, że patent przyznano, na jeden rok. Kim był Zillmer i czy urządzenie ktoś produkował, nie wiemy. [241](https://archive.org/details/19120910_214/page/n9)
 
 ### Rachmistrz, oszust i karbowy
 
@@ -505,7 +515,7 @@ Koniec drugiej szpalty. Pod nagłówkiem Besitzwechsel widnieją nazwy Landbank 
 
 Początek trzeciej szpalty. Dwa wiersze kończą zdanie o sprzedaży dóbr Gustavowi Schreiberowi. [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3)
 
-Jeszcze w 1903 roku właścicielem był Max Bernsten. Bank nabył więc dobra między 1903 a 1906 rokiem, a dokładną datę mogą przynieść akta z Piły. Schreiber lub jego następcy nie utrzymali majątku długo. W grudniu 1917 roku Domisław wymieniono wśród dóbr powiatu, które w ostatnim czasie zmieniły właściciela. Z kolei przy dacie budowy pałacu w Górnym brak dokumentu wskazującego inwestora. Cztery lata dzielą wiadomość o transakcji od podanego przez gminę roku budowy. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [23](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=36&_Seria_delta=100&_Seria_id_serii=486248&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3) [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1/mode/1up) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35)
+Jeszcze w 1903 roku właścicielem był Max Bernsten. Bank nabył więc dobra między 1903 a 1906 rokiem, a dokładną datę mogą przynieść akta z Piły. Schreiber lub jego następcy nie utrzymali majątku długo. W grudniu 1917 roku Domisław wymieniono wśród dóbr powiatu, które w ostatnim czasie zmieniły właściciela. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [23](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=36&_Seria_delta=100&_Seria_id_serii=486248&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3) [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1/mode/1up) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35)
 
 Plan sieci elektrowni Lottin nad Gwdą, według stanu z 1 lipca 1906 roku, nie pokazuje w Domisławiu transformatora. Miały je między innymi Nadziejewo i Bińcze. To nie dowodzi, że prądu nie było we wsi później. [126](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
 
@@ -569,7 +579,7 @@ Hugo Nitz, urodzony w Domisławiu 15 października 1884 roku, był synem nauczy
 
 ### Dwa domy, dwie daty
 
-W Pile zachował się opis sprawy zakupu majątku z lat 1903–1904. Według programu gminnego pałac w Domisławiu Górnym stanął w 1910 roku na miejscu wcześniejszego dworu. W Dolnym po parcelacji z 1918 roku Holzenbach wzniósł dwór w 1920 roku. Ten budynek po wojnie podzielono na mieszkania. Rok 1918 nie zamyka jednak dziejów dóbr. Spis z 1925 roku nadal wykazuje osobny obszar dworski, a około 920 hektarów rozparcelowano dopiero w 1928 roku. Wcześniejszy podział musiał więc objąć tylko część ziemi albo program podaje niedokładną datę. [23](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=36&_Seria_delta=100&_Seria_id_serii=486248&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.50.6860238/page/n6/mode/1up)
+W Pile zachował się opis sprawy zakupu majątku z lat 1903–1904. Według programu gminnego pałac w Domisławiu Górnym stanął w 1910 roku na miejscu wcześniejszego dworu, cztery lata po sprzedaży dóbr Schreiberowi. Kto go zbudował, nie wiemy. W Dolnym, po podziale ziemi majątku w 1918 roku, niejaki Holzenbach postawił w 1920 roku dwór. Ten budynek po wojnie podzielono na mieszkania. Rok 1918 nie zamyka jednak dziejów dóbr. Spis z 1925 roku nadal wykazuje osobny obszar dworski, a około 920 hektarów rozparcelowano dopiero w 1928 roku. Wcześniejszy podział musiał więc objąć tylko część ziemi albo program podaje niedokładną datę. [23](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=36&_Seria_delta=100&_Seria_id_serii=486248&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.50.6860238/page/n6/mode/1up)
 
 W 1996 roku Głos Pomorza opublikował zdjęcie pałacu w Domisławiu i opisał dojazd zadrzewioną aleją. Podał drugą połowę XIX wieku, bez adresu w tekście. Program gminny tak datuje całe założenie w Górnym. Konkretnego budynku ze zdjęcia nie datujemy na podstawie samego podpisu. [47](https://bibliotekacyfrowa.eu/Content/5397/Image001.pdf#page=10) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35)
 
@@ -599,7 +609,7 @@ S. 57, nr 98. Dla mieszkańców majątku wymieniono te same parafie i urząd. [2
 
 ### 122 i 269
 
-W leksykonie wydanym w 1930 roku przy wsi jest 122 mieszkańców według spisu z 1925 roku. Michael Rademacher dla tego samego roku przytacza 387. Skąd tak duża różnica? Liczba 122 dotyczy samej gminy wiejskiej. Obszar dworski ma w leksykonie osobny wiersz dwie strony dalej, z 269 osobami. Razem daje to 391 mieszkańców, w tym 351 ewangelików i 40 katolików. To o cztery osoby więcej niż u Rademachera. W dobrach było 269 osób, tyle samo co w 1910 roku. To nie pomyłka. Wiersz leksykonu z 1930 roku podaje dla nich także 16 domów i 53 gospodarstwa domowe. Rademacher podaje dalej 487 mieszkańców w 1933 i 512 w 1939 roku. [28](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [29](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+W 1925 roku w Domisławiu mieszkało 391 osób: 122 w gminie wiejskiej i 269 w majątku. Majątek miał 16 domów i 53 gospodarstwa domowe. Było wśród nich 351 ewangelików i 40 katolików. Zestawienie Michaela Rademachera podaje dla tego roku 387 osób. W 1933 roku miało tu być już 487 mieszkańców, a w 1939 roku 512. [28](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [29](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
 ![Wiersz 20, wydanie z 1930 roku](assets/lex.jpg)
 
@@ -643,9 +653,7 @@ Pod numerem 27 zapisano *Landjahrlager*. [91](https://archive.org/details/rtb-1-
 
 Strona 1295. Numer 37 to urząd parafialny, 30 odprawa towarowa kolei, 27 obóz Landjahr. [91](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
 
-Kolejowa ekspedycja towarowa miała tu numer 30. Wpisano ją także do sieci Loosen, czyli Łoży. Pod hasłem *Reichsbahn* znalazł się kolejowy punkt odprawy towarów. Numer 130 prowadził właśnie tam. Na tej samej stronie pod 124 zapisano rolnika w Raciniewie, a pod 137 doktora Dietza, rolnika z Biernatki. [34](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
-
-Z rozkładu jazdy da się odczytać godzinę przyjazdu podróżnego, z ogłoszenia miejsce nadania przesyłki, z książki telefonicznej sposób skontaktowania się z personelem odprawy. Te trzy dokumenty pochodzą z różnych dziesięcioleci. Żaden nie wymienia z nazwiska człowieka, który w Domisławiu przyjmował towar. [21](https://jbc.bj.uj.edu.pl/Content/520751/NDIGCZAS023658_77463258.pdf#page=8) [22](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_030_260129/page/n6/mode/1up) [34](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
+Odprawa towarów na stacji miała dwa numery: 30 w sieci Domisławia i 130 w sieci Loosen, czyli Łoży. [34](https://archive.org/details/rtb-1-aach-berlichingen/RTB_4_Karbow-Quittainen/page/n585/mode/1up)
 
 ### Komanda pracy w Domisławiu Dolnym
 
@@ -665,9 +673,9 @@ W urzędowym wykazie z 1948 roku wystarczał jeden wiersz na całą wieś. Pó
 
 W niemieckim inwentarzu powojennych zestawień mieszkańców trzeba wybrać powiat Schlochau i pozycję 17. Przy nazwie Domslaff są dwie listy. Rubryka planów pozostaje pusta. Z samej liczby list nie wynika, że jedna dotyczyła Górnego, a druga Dolnego. Dopiero nazwiska, numery domów lub nagłówki zachowanych arkuszy pozwolą powiedzieć, jak ułożono materiał. [57](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
 
-Do odtworzenia pierwszych powojennych lat brakuje zwłaszcza świadectw rodzin, które tu przyjechały. Jeden łatwy do pomylenia ślad udało się natomiast wyjaśnić. 10 lipca 1946 roku do Czarnego przybyła nauczycielka Klementyna Dominas. W Człuchowie wybrała wiejską szkołę. Miejscowość, o której pisała jako o Sokolej Dąbrowie, to [dzisiejsze Sokole](https://adamzorib.github.io/sokole/#dominas). Z jej wspomnień można poznać pracę inspektoratu, ale pozostaje otwarte pytanie, kto przyjął pierwszą klasę w samym Domisławiu. [35](https://bibliotekacyfrowa.eu/Content/80/PDF/Gryf%201988%2003%200001.pdf#page=26) [58](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [59](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
+Do odtworzenia pierwszych powojennych lat brakuje zwłaszcza świadectw rodzin, które tu przyjechały. Nie wiemy też, kto uczył pierwszą powojenną klasę. Nauczycielka Klementyna Dominas, która latem 1946 roku trafiła w te strony, uczyła w [Sokolu](https://adamzorib.github.io/sokole/#dominas), nie w Domisławiu. [35](https://bibliotekacyfrowa.eu/Content/80/PDF/Gryf%201988%2003%200001.pdf#page=26) [58](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [59](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
 
-Dla samej wsi nie znamy liczb, ale znamy je dla powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [242](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [243](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
+Ile gospodarstw zajęli osadnicy w samej wsi i ilu Niemców stąd wysiedlono, nie wiemy. Znamy liczby dla całego powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [242](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [243](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
 
 W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludność ukraińską z południowo-wschodniej Polski na ziemie zachodnie i północne. Część rodzin trafiła do powiatu człuchowskiego. Starostwo policzyło, ile rodzin polskich i ukraińskich mieszkało w poszczególnych wsiach 14 września 1947 roku. W Domisławiu było 58 rodzin polskich i jedna ukraińska. Liczby osób tabela nie podaje. [194](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
 
@@ -733,7 +741,7 @@ We wrześniu 1967 roku, w słoneczne południe, dwoje małych dzieci bawiło si
 
 Był to trzeci wielki pożar w pegeerach województwa w ciągu pięciu dni, po Strachominie i Motarzewie. Tadeusz Kubik, który opisał je w „Głosie Słupskim”, zwrócił uwagę na jeden szczegół. W Domisławiu niedługo wcześniej zamknięto przedszkole zakładowe. Powodem miał być brak frekwencji. [62](https://bibliotekacyfrowa.eu/Content/66946/PDF/72777.pdf#page=3)
 
-### Od gorzelni do świetlicy
+### Gorzelnia, szkoła i baza maszynowa
 
 Wiosną 1961 roku w Domisławiu działała gorzelnia. Znalazła się na liście zakładów, do których wolno było wywozić ziemniaki z pól zagrożonych mątwikiem, szkodnikiem korzeni. [153](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153/page/n5/mode/1up)
 
@@ -744,14 +752,6 @@ W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powst
 W 1970 roku wieś liczyła 472 mieszkańców. W opisie lat siedemdziesiątych pojawiają się sklep GS, podstawówka, Międzykółkowa Baza Maszynowa i PGR z gorzelnią. Gospodarstwo państwowe użytkowało 947 hektarów, indywidualni rolnicy 497. W bazie wypożyczano sprzęt do uprawy i transportu. [1](https://czarne.pl/solectwo-domislaw.html)
 
 W 1988 roku wśród kandydujących do rady wymieniono Grażynę Jastrzębowską, nauczycielkę miejscowej szkoły podstawowej. W wykazie dróg z tego samego roku osobną pozycję zajmuje droga z Domisławia Dolnego do Domisławia. W lipcu 1989 roku drużyna wsi pojechała do Sokola na turniej z udziałem ośmiu wsi. [39](https://bibliotekacyfrowa.eu/Content/4628/Image001.pdf#page=10) [40](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [41](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
-
-### Kto korzystał z maszyn
-
-Zestawienie gruntów z lat siedemdziesiątych daje w sumie 1444 hektary. Mniej więcej dwie trzecie użytkowało gospodarstwo państwowe. Pozostała część była w rękach rolników indywidualnych. Obok tych dwóch grup we wsi działała baza maszynowa. Pozwalała korzystać ze sprzętu także wtedy, gdy własne gospodarstwo nie dysponowało maszyną potrzebną w określonym momencie sezonu. [1](https://czarne.pl/solectwo-domislaw.html)
-
-Śladu po tym, którędy przejeżdżał sprzęt, można szukać w wykazie dróg z 1988 roku. Trzy kolejne numery są w nim rozrzucone po całej stronie. Końcówka 131 oznacza połączenie Dolnego z Domisławiem, 132 drogę w stronę Skowarnek, 133 drogę do Uniechowa. W wykazie trzeba kolejno odnaleźć wiersze 37, 13 i 40. To dobre punkty odniesienia przy porównywaniu dawnych zdjęć z dzisiejszym układem dróg. [40](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
-
-Z samej wzmianki o gorzelni wiadomo, przy którym gospodarstwie działała. W opisach pracy wciąż brakuje nazwiska gorzelnika, dat poszczególnych kampanii i informacji o tym, gdzie trafiała produkcja. Najwięcej mogłaby wnieść książka zakładowa albo relacja pracownika, który potrafiłby wskazać na planie miejsce przyjęcia surowca i miejsce załadunku. [1](https://czarne.pl/solectwo-domislaw.html)
 
 ### Gdzie uczyły się starsze dzieci
 
@@ -765,8 +765,8 @@ Jeszcze w czerwcu 1996 roku szkoła w Domisławiu była wymieniana obok Bińcz
 
 W maju 1990 roku rozpoczęto budowę. W kwietniu następnego roku układano płytki. Kaplicę św. Katarzyny Aleksandryjskiej poświęcił 25 listopada 1991 roku biskup Ignacy Jeż. W relacji prasowej padły między innymi nazwiska sołtysa Jana Radzikowskiego, Wiktora Radzikowskiego, Romana i Tadeusza Cabajów, Ryszarda Borko oraz Leszka Walkowiaka. Aleksander Gappa z GS pomógł wyposażyć wnętrze. [42](https://bibliotekacyfrowa.eu/Content/11838/5524-0001.pdf#page=6) [43](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
-> **Co sprostowano w 1992 roku**  
-> W marcu „Głos Pomorza” opublikował list Kazimiery Müller. Redakcja opisała kopię urzędowego zaświadczenia, według którego z funduszu rady sołeckiej nie przekazano dotacji na budowę. Osobno wymieniono zakupy przedmiotów liturgicznych. Z listy wpłat i deklaracji nie wynika jedna składka dla każdej rodziny. [44](https://bibliotekacyfrowa.eu/Content/4996/Image0001.pdf#page=5)
+> **List z marca 1992 roku**  
+> „Głos Pomorza” wydrukował list Kazimiery Müller o pieniądzach na kaplicę. Według zaświadczenia, które opisała redakcja, rada sołecka nie dała na budowę dotacji. [44](https://bibliotekacyfrowa.eu/Content/4996/Image0001.pdf#page=5)
 
 ### Na zawody, do poczty, z pasieką
 
