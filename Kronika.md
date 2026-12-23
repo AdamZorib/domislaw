@@ -20,6 +20,8 @@ Gminna historia wywodzi nazwę od imienia Domasław i sięga z początkami osady
 
 Z 1408 roku pochodzi jeszcze jeden zapis. W księdze wydatków podskarbiego krzyżackiego w Malborku, przy pobycie w Czarnem, wieś nazwano *Thomasloff*. Omówiło go szczecińskie czasopismo z 1901 roku. [71](https://archive.org/details/rcin.org.pl.WA303_9537_C14-1901-7_MGPGA_19509/page/n9/mode/1up)
 
+Sto lat później ktoś w Gnieźnie usłyszał nazwę całkiem po polsku. W spisie dziesięcin arcybiskupa z lat 1510–1511 stoi „Domysław, 8 łanów”. Na Pomorzu płacono po sześć groszy od łanu, więc cała wieś oddawała 48 groszy. [316](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) W 1565 roku uprawianych włók było już 36.
+
 Sam wpis mówi więcej. W sierpniu 1408 roku wielki mistrz Ulrich von Jungingen przyjechał do dzisiejszego Czarnego na zjazd z księciem słupskim. Thyrman z Domisławia dostał od niego wtedy sześć grzywien. Powodu nie zapisano. Nazwisko pasuje do rycerza, od którego zakon przejął wieś w 1425 roku. Czy to ten sam człowiek, czy jego krewny, nie wiemy. [245](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=515)
 
 W 1410 roku Domisław miał stać pusty. Tak napisał geograf Walther Maas, powołując się na historyka Karla Kasiskego. W tamtym roku Zakon walczył z Polską pod Grunwaldem, ale czy wieś zniszczyła wojna, Maas nie mówi. Uważał, że wieś założono potem drugi raz i że w spisach podatkowych wraca dopiero w 1564 roku. Osiemnastu chłopów, zobowiązanych do pracy na folwarku, uprawiało wtedy 36 włók. Włóka to dawna miara ziemi, w tych stronach około siedemnastu hektarów. [238](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=84) [239](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383)
@@ -348,6 +350,8 @@ Osobny właściciel był tu także później. W lipcu 1897 roku, gdy majątek na
 W każdej części zamieszkanych było dziewięć budynków. W obrębie majątku na jeden dom przypadały średnio trzy gospodarstwa domowe. Spis podaje łącznie 243 ewangelików i 11 katolików. Dla obu części urząd stanu cywilnego mieścił się w Krzemieniewie, po niemiecku Krummensee. [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 Pięć lat później gmina miała 81 mieszkańców, a dwór już 279. W dobrach przybyło więc 105 osób, w gminie jedna. Skąd ten wzrost, spis nie mówi. Majątek miał wtedy nowego właściciela, Maxa Bernstena. W gminie spisano też pięcioro Żydów. Liczby przedrukował w 1899 roku polski badacz Stefan Ramułt. W okolicznych parafiach urzędnicy naliczyli tylko dwudziestu ewangelików mówiących po polsku. Sześcioro z nich mieszkało przy dworze w Domisławiu. Ramułt wpisał ich do rubryki Kaszubów, a urzędowym liczbom nie wierzył. [260](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
+W grudniu 1895 roku w gminie mieszkało 87 osób, a przy dworze 293. Z tych drugich 68 żyło w trzech domach na folwarku. Dwór miał dwanaście domów i czterdzieści gospodarstw domowych, a osobno stał budynek gorzelni. Żydów, siedmioro, zapisano tym razem nie w gminie, tylko przy dworze. [315](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 ![Gmina wiejska, 352 ha](assets/s167.jpg)
 
@@ -995,6 +999,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 II 1507** — Zygmunt Stary potwierdza prawa Knutów do Czarnego i trzech wsi. [159](http://agadd2.home.net.pl/metrykalia/MK/0023/PL_1_4_1-023_0030.html)
 
+**1510–1511** — „Domysław” płaci arcybiskupowi dziesięcinę od ośmiu łanów. [316](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109)
+
 **1526–1533** — Tuczyński i Joachim z Drahimia dostają zgody na wykup, Knutowie się utrzymują. [160](http://agadd2.home.net.pl/metrykalia/MK/0040/PL_1_4_1-040_0152.html) [161](http://agadd2.home.net.pl/metrykalia/MK/0043/PL_1_4_1-043_0112.html) [162](http://agadd2.home.net.pl/metrykalia/MK/0047/PL_1_4_1-047_0130.html) [163](http://agadd2.home.net.pl/metrykalia/MK/0048/PL_1_4_1-048_0657.html)
 
 **1545** — Czarne trzyma już Jan Kościelecki. [164](http://agadd2.home.net.pl/metrykalia/MK/0070/PL_1_4_1-070_0731.html)
@@ -1136,6 +1142,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1895** — Klamroth z Domisławia ponownie w synodzie powiatowym. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399/page/n5/mode/1up)
 
 **VI 1895** — Nagrody dla Bernstena na wystawie zwierząt w Człuchowie. [253](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374/page/n13/mode/2up)
+
+**2 XII 1895** — Spis: 87 osób w gminie i 293 w dobrach, z tego 68 na folwarku. [315](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 **2 IX 1897** — Majątek ogłasza sprzedaż zboża z wysyłką z Czarnego. [19](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_205_264719/page/n7/mode/1up)
 
@@ -1318,6 +1326,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1868 | 250 | Wieś i majątek, rok wydania książki. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210) |
 | 1885 | 254 | 80 w gminie i 174 w dobrach. [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1890 | 360 | 81 w gminie i 279 w dobrach. [260](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
+| 1895 | 380 | 87 w gminie i 293 w dobrach. [315](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 373 | 77 w gminie i 296 w dobrach. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) |
 | 1910 | 366 | 97 w gminie i 269 w dobrach. [24](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 391 | 122 w gminie i 269 w dobrach. Rademacher podaje łącznie 387. [28](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [29](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
@@ -2502,6 +2511,12 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 314. [„Konitzer Tageblatt”, Wolna posada w Domisławiu](https://bibliotekacyfrowa.eu/Content/84152/90120.pdf#page=2) · DE  
    10 VII 1887, nr 158, s. 2. Lista wolnych posad nauczycielskich. — Odczyt ze skanu · XII 2026
+
+315. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
+   Berlin 1898, powiat Schlochau. Gmina nr 21 na s. 156–157, obszar dworski nr 92 na s. 160–161 i przypis. — Odczyt ze skanu · XII 2026
+
+316. [Jan Korytkowski, Arcybiskupi gnieźnieńscy, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) · PL  
+   Poznań 1888, s. 94–95. Dziesięciny arcybiskupa z lat 1510–1511. Domysław, 8 łanów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
