@@ -17,7 +17,7 @@ Rozpakuj cały folder i otwórz `index.html`. Strona nie potrzebuje instalowania
 - `index.html` zawiera sześć części, 80 dat, indeks osób i nazw, wskazówki genealogiczne, siedem sygnatur archiwalnych oraz skrót w języku niemieckim. Wyszukiwanie otworzysz lupą lub skrótem Ctrl+K albo ⌘K.
 - `opowiesc.html` ma prolog, 28 rozdziałów i epilog. Około 6200 słów tekstu głównego daje 31 min cichej lektury w tempie 200 słów na minutę. Wydanie tekstowe bez nagrania. Przypisy prowadzą do odpowiednich źródeł na stronie głównej.
 - `style.css`, `script.js` i katalog `assets` zawierają wygląd i funkcje strony, miejscowe kopie 52 reprodukcji oraz wycinek na okładkę, fonty i pliki licencyjne. W wielu miejscach ten sam plik obrazu służy do zbliżenia i do wyświetlenia całej strony druku.
-- `Kronika.md` oraz `Zrodla.csv` są kopiami redakcyjnymi utworzonymi z głównej strony. Liczba pozycji w zestawieniu wynosi 251. Liczba obejmuje także różne części tej samej publikacji. CSV jest zapisany w UTF-8 z separatorem średnikowym.
+- `Kronika.md` oraz `Zrodla.csv` są kopiami redakcyjnymi utworzonymi z głównej strony. Liczba pozycji w zestawieniu wynosi 252. Liczba obejmuje także różne części tej samej publikacji. CSV jest zapisany w UTF-8 z separatorem średnikowym.
 - `narzedzia/eksport.py` odtwarza obie kopie po zmianach w `index.html`. `narzedzia/sprawdz.py` kontroluje m.in. pliki, kotwice, przypisy, kolejność ilustracji, spis rozdziałów i zgodność kopii. Oba skrypty korzystają ze standardowej biblioteki Pythona 3. Testy lokalne nie sprawdzają odpowiedzi zewnętrznych serwisów.
 
 ## Po zmianach redakcyjnych

@@ -82,7 +82,7 @@ Określenie *fabri* można tu odczytać jako kowali, choć ma też szersze znacz
 
 11 marca 1591 roku Joachim Fabricius ze Słupska otrzymał ordynację jako ewangelicki pastor kościołów w Nadziejewie i Domisławiu. Siedem lat wcześniej zapisał się na uniwersytet we Frankfurcie nad Odrą. W Nadziejewie zastąpił najpewniej Christopha Crügera, ordynowanego w 1585 roku. Przy Crügerze Domisławia nie wymieniono. [114](https://archive.org/details/archiv-fuer-reformationsgeschichte_1912-1913_10/page/n373/mode/1up) Siedemnastowieczny drewniany kościół św. Katarzyny znamy już jako katolicką filię Czarnego. Miał główny ołtarz i obrazy ukrzyżowanego Chrystusa oraz Matki Bolesnej. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79) [1](https://czarne.pl/solectwo-domislaw.html) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
 
-W 1617 roku arcybiskup Wawrzyniec Gembicki zaliczył kościół w Domisławiu do dekanatu w Czarnem, razem z osiemnastoma innymi. [152](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
+W 1578 roku Domisław wymieniano jeszcze wśród parafii katolickiego dekanatu w Chojnicach. W XVI i XVII wieku protestanci przejęli w nim 27 kościołów. [252](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) W 1617 roku arcybiskup Wawrzyniec Gembicki zaliczył kościół w Domisławiu do dekanatu w Czarnem, razem z osiemnastoma innymi. [152](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
 ![Hansfelde i Domslaff](assets/pastor.jpg)
 
@@ -2128,6 +2128,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 251. [„Zeitung des Vereins Deutscher Eisenbahn-Verwaltungen”, 1897](https://archive.org/details/zeitungdesverei1897vere_3/page/n614/mode/1up) · DE  
    S. 938, położenie przystanku. S. 931, ogłoszenie nr 2596 dyrekcji kolei w Gdańsku z 18 XI. Węgiel w ogłoszeniu nr 2673 dyrekcji w Katowicach z 26 XI, dalsze etapy otwierania na s. 1010. — Odczyt ze skanu · XII 2026
+
+252. [Tomasz Fiałkowski, Struktura parafialna dekanatu chojnickiego do 1945 roku, „Zeszyty Chojnickie” 40, 2024](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) · PL  
+   S. 24. Parafie dekanatu według danych z 1578 roku, za tabelą w książce A. Mietza, której nie oglądaliśmy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
