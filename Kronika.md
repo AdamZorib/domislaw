@@ -443,6 +443,8 @@ W majątku robiono też próby polowe. Becker z Domslaff porównał czternaście
 
 Swoje zwierzęta Bernsten pokazywał na wystawach w Człuchowie. W czerwcu 1895 roku dostał 40 marek za buhaje, duży brązowy medal za krowy i dyplom za świnie. [253](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374/page/n13/mode/2up) Dwa lata później nagrodzono go znowu, tym razem 70 markami, medalami i dyplomami. [254](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507/page/n1/mode/2up)
 
+Woził je też dalej. W maju 1891 roku zgłosił na wystawę w Elblągu 27 sztuk bydła i siedem świń. Gdańska gazeta podała liczby dla jedenastu wystawców bydła. Nikt z nich nie zgłosił więcej. [267](https://polona.pl/preview/49920494-a112-456f-8a1d-e6e1c77ea7a6) W maju 1895 roku jego zwierzęta oceniano w Kwidzynie. Za świnie dostał 50 marek i dwa medale, za krowy 50 marek i srebrny medal. Gazeta zapisała jego nazwisko jako Bernstein. [268](https://polona.pl/preview/0a1a9cf0-75d4-4052-bdea-9871a1e75990)
+
 W 1896 roku Bernsten zaszczepił swoje stado przeciw różycy, groźnej chorobie świń. Zastrzyki robił powiatowy weterynarz Peters z Człuchowa. W trzech turach dostało je 445 zwierząt, dziewięć z nich padło. Właściciel opisał próbę w prasie rolniczej, a pismo weterynaryjne streściło artykuł i wytknęło, że nie wszystkie padłe sztuki zbadano. Do lata 1898 roku zaszczepił inną surowicą, Lorenza, ponad dwa tysiące świń. Według sprawozdania ze zjazdu hodowców tym razem nie stracił żadnej. [110](https://archive.org/details/deutsche-tierarztliche-wochenschrift-5.1897) [111](https://archive.org/details/deutsche-tierarztliche-wochenschrift-6.1898/page/n364/mode/1up)
 
 ### Bernsten lubił spory
@@ -1014,6 +1016,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1890** — Książka o robotnikach sezonowych: z gminy Domisław cztery osoby wyjeżdżają „na saksy”. [256](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 **1 XII 1890** — Spis: 81 osób w gminie i 279 w dobrach. Dwór ma o 105 mieszkańców więcej niż pięć lat wcześniej. [260](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
+**V 1891** — Bernsten zgłasza 27 sztuk bydła i siedem świń na wystawę w Elblągu. [267](https://polona.pl/preview/49920494-a112-456f-8a1d-e6e1c77ea7a6)
 
 **16 III 1893** — Pożar dwóch stajni w majątku Bernstena. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.068.10132728/page/n2/mode/1up)
 
@@ -2226,6 +2230,12 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 266. [Verhandlungen des Westpreußischen Provinzial-Landtages, t. 24, 1901](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=508) · DE  
    Sprawozdanie zakładu w Conradstein (Kocborowo) za rok od 1 IV 1899, pkt 4, obraz 508. „Vom Dominium Domslaff bei Hammerstein”. — Odczyt ze skanu · XII 2026
+
+267. [Danziger Zeitung, nr 18906, wydanie poranne z 21 V 1891](https://polona.pl/preview/49920494-a112-456f-8a1d-e6e1c77ea7a6) · DE  
+   S. 3, korespondencja z Elbląga z 20 V. „Max Bernstein-Domslaff bei Hammerstein”. — Odczyt ze skanu · XII 2026
+
+268. [Danziger Zeitung, nr 21369, wydanie poranne z 29 V 1895](https://polona.pl/preview/0a1a9cf0-75d4-4052-bdea-9871a1e75990) · DE  
+   S. 3, wystawa okręgowa w Kwidzynie, lista nagród. „Bernstein-Domslaff”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
