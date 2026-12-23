@@ -796,6 +796,8 @@ Plan z 2025 roku, § 7. Wykaz wymienia też stajnię, warsztat i magazyn. [51](h
 
 S. 12 u góry. Osobno wymieniono miejsca przy strumieniu i na działkach 87 i 88. [51](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf#page=11)
 
+Jeszcze jeden cmentarz znamy z listy pomników przyrody, którą landrat w Człuchowie ogłosił 25 kwietnia 1939 roku. Pod numerem 23 są drzewa „na starym miejscu pochówku” w Domisławiu, przy bocznej drodze wsi, nad stawem. Ziemia należała do Kościoła katolickiego. To najpewniej miejsce dawnego katolickiego kościoła, o którym piszemy w rozdziale Co się stało z czterema włókami, ale lista tego nie mówi. Numer 24 to lipa na południowym skraju drogi, sześć metrów od wjazdu do majątku Schumanna. [255](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=169)
+
 ### Puchar został w Domisławiu
 
 W lipcu 2002 roku gospodarze wygrali turniej sołectw. Dzieci pokonywały tor przeszkód, dorośli zbierali ziemniaki, a sołtysi pili sok z niemowlęcych butelek. W ostatniej konkurencji najszybszy był Marcin Pietrzak zastępujący sołtysa Kijna. O zawodach opowiadała gazecie Grażyna Jastrzębowska, jedna z organizatorek. [49](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8)
@@ -1040,6 +1042,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1934–1935** — Mapa z oznaczeniem stacji i szkoły. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
 
 **1939–1945** — Jeńcy i praca przymusowa w Domisławiu Dolnym. [1](https://czarne.pl/solectwo-domislaw.html)
+
+**25 IV 1939** — Drzewa na starym cmentarzu nad stawem i lipa przy drodze trafiają na listę pomników przyrody. [255](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=169)
 
 **1942** — Piętnastu abonentów w miejscowej sieci telefonicznej. [91](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
 
@@ -2141,6 +2145,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 254. [„Der Gesellige” nr 135, 12 VI 1897 · wystawa zwierząt w Człuchowie](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507/page/n1/mode/2up) · DE  
    „Baron v. d. Goltz-Bärenwalde und Bernsten-Domslaff Ehrendiplome”. Wystawa kilku towarzystw rolniczych z okolicy. — Odczyt ze skanu · XII 2026
+
+255. [Amtsblatt der Regierung zu Schneidemühl, 1939, nr 22](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=169) · DE  
+   3 VI 1939, s. 112–117, poz. 221: rozporządzenie landrata w Człuchowie z 25 IV 1939 o pomnikach przyrody. Domslaff to numery 23 i 24 na liście. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
