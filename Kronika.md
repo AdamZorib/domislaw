@@ -44,6 +44,8 @@ Chętnych mimo to nie brakowało. 30 czerwca 1526 roku król pozwolił wykupić 
 
 W 1545 roku Knutów już tu nie było. Czarne trzymał Jan Kościelecki, wojewoda łęczycki i starosta człuchowski. Zygmunt Stary pozwolił wykupić je od niego własnemu synowi, Zygmuntowi Augustowi. W marcu 1546 roku Janusz Kościelecki oddał królowi stare zapisy długów na dobrach człuchowskich. Pochodziły jeszcze z czasów Kazimierza Jagiellończyka. Wpis powtarza z nich listę ponad trzydziestu wsi. Domisławia nie rozpoznajemy na niej na pewno. Może kryje się pod zapisem *Dobieslawie*. Taka lista nie dowodzi, kto trzymał te wsie w 1546 roku. [164](http://agadd2.home.net.pl/metrykalia/MK/0070/PL_1_4_1-070_0731.html)
 
+Jeden zapis z czasów Kazimierza Jagiellończyka znamy w całości. 19 lipca 1460 roku, w czasie wojny trzynastoletniej, król był winien 12 000 węgierskich florenów Włodkowi z Danaborza, który trzymał dla niego Człuchów. Zapisał mu za to Człuchów, Chojnice, Debrzno, Czarne, Biały Bór i prawie czterdzieści wsi. Jest wśród nich *Dobyeslamya*. To bardzo podobne do *Dobieslawie* z 1546 roku i może oznaczać Domisław. Pewności nie mamy. Sokole i Nadziejewo, które później zwykle wymieniano razem z Domisławiem, stoją na tej liście obok siebie, ale kilka nazw dalej. [265](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437)
+
 ### Konarscy na starostwie
 
 Następny był Feliks Konarski. Zygmunt August oddał mu Czarne i Biały Bór prawem lennym, za służbę na dworze. Konarski zapisał na nich posag żonie Barbarze, córce zmarłego Michała z Zelisławia. Zrobił to bez zgody króla. W 1557 roku Zygmunt August zatwierdził ten zapis. [165](http://agadd2.home.net.pl/metrykalia/MK/0089/PL_1_4_1-089_0780.html) [166](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) Później ustawy unieważniły takie darowizny. 3 lipca 1567 roku król dał więc małżonkom te same starostwa z wsiami na całe życie. Mieli co roku oddawać czwartą część dochodów, czyli kwartę. [166](http://agadd2.home.net.pl/metrykalia/MK/0100/PL_1_4_1-100_0751.html) To ten sam Konarski, który w 1570 roku rozliczał podatek z Domisławia. [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
@@ -2218,6 +2220,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 264. [Spis placówek pocztowo-telekomunikacyjnych, Dyrekcja Okręgu Poczt i Telegrafów w Szczecinie, stan z 1 stycznia 1948 roku](https://polona.pl/preview/0cff07c3-a387-443b-a4b5-32fe16f303d0) · PL  
    S. 7 i 32. Domisław, agencja trzeciego stopnia. — Odczyt ze skanu · XII 2026
+
+265. [Codex epistolaris saeculi decimi quinti, t. 1, wyd. A. Sokołowski i J. Szujski](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=437) · PL  
+   Kraków 1876, s. 199–200, nr 178. Zapis dla Włodka z Danaborza, Poznań, 19 lipca 1460 roku. Na liście wsi „Dobyeslamya”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
