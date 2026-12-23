@@ -407,7 +407,7 @@ Kilka tygodni po pożarze stajni zarząd dóbr poprosił o przesunięcie drogi 
 
 Pod koniec grudnia 1893 roku wśród inwentarza na folwarku Domslaff wybuchła pryszczyca. Na targi w Czarnem nie wolno było przyprowadzać bydła ani świń. Stacja w Czarnem nie mogła też przyjmować do transportu bydła, świń i owiec. [140](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_001_246640/page/n4/mode/1up)
 
-Berlińska gazeta giełdowa zażartowała z tej nagrody. Wiadomość przysłał jej sam majątek, więc redakcja wydrukowała ją pod tytułem „Zasłudze jej korona!” i wzięła w cudzysłów „bydłohodowlane zasługi” oraz „wizerunki bydła” na żelaznym medalionie. [216](https://www.digitale-sammlungen.de/de/view/bsb11461114?page=200) Dwa lata później Bernsten zakończył artykuł w gazecie rolniczej słowami „Dixi et Salami!”, przekręcając łacińskie „powiedziałem i ocaliłem duszę”. „Kladderadatsch” odpisał, że ten pan należy chyba do ludzi, którym „wszystko kiełbasa”, czyli wszystko jedno. [217](https://www.digitale-sammlungen.de/de/view/bsb11464408?page=502)
+Berlińska gazeta giełdowa zażartowała z medalionu, który Bernsten dostał w październiku 1892 roku. Wiadomość przysłał jej sam majątek, więc redakcja wydrukowała ją pod tytułem „Zasłudze jej korona!” i wzięła w cudzysłów „bydłohodowlane zasługi” oraz „wizerunki bydła” na żelaznym medalionie. [216](https://www.digitale-sammlungen.de/de/view/bsb11461114?page=200) Dwa lata później Bernsten zakończył artykuł w gazecie rolniczej słowami „Dixi et Salami!”, przekręcając łacińskie „powiedziałem i ocaliłem duszę”. „Kladderadatsch” odpisał, że ten pan należy chyba do ludzi, którym „wszystko kiełbasa”, czyli wszystko jedno. [217](https://www.digitale-sammlungen.de/de/view/bsb11464408?page=502)
 
 Max Bernsten sprawdzał też odmiany żyta. We wrześniu 1893 roku obsiał kilka jednakowych poletek, a wyniki wysłał do druku. Pole leżało około 170 metrów nad poziomem morza. Ziemią był gliniasty piasek. Gdy żyto kwitło, dużo padało i kilka razy w nocy był przymrozek. Żniwa zaczęto 25 lipca. Najwięcej ziarna dało żyto z Petkus, 2328 kilogramów z hektara, najmniej odmiana Oberwarthaer, 1897. [240](https://www.digitale-sammlungen.de/de/view/bsb11795085?page=38)
 
@@ -455,7 +455,7 @@ Wiosną 1901 roku Bernsten stracił pieniądze przez człowieka, któremu ufał 
 
 11 kwietnia 1903 roku wieczorem na przystanku w Domisławiu przetaczano pociąg towarowy. Zderzaki przygniotły hamulcowego Schmidta ze Szczecinka. Czy przeżył, gazeta nie wiedziała. [210](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_088_164252/page/n2/mode/1up)
 
-Latem tego samego roku sąd w Pile skazał na miesiąc więzienia Ernsta Hoffmanna, dwudziestodwuletniego pracownika biurowego. Do 15 czerwca 1901 roku miał on posadę w majątku. Potem mieszkał w pilskim hotelu, podawał się za prawnika i kandydata na oficera i nie płacił rachunków. Z innym zakończeniem odszedł ze służby dawny karbowy Panknin. W 1899 roku dostał państwową odznakę honorową. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520679/page/n1/mode/1up) [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_180_160946/page/n4/mode/1up)
+Latem 1901 roku sąd w Pile skazał na miesiąc więzienia Ernsta Hoffmanna, dwudziestodwuletniego pracownika biurowego. Do 15 czerwca 1901 roku miał on posadę w majątku. Potem mieszkał w pilskim hotelu, podawał się za prawnika i kandydata na oficera i nie płacił rachunków. Z innym zakończeniem odszedł ze służby dawny karbowy Panknin. W 1899 roku dostał państwową odznakę honorową. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520679/page/n1/mode/1up) [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_180_160946/page/n4/mode/1up)
 
 Praca w oborach bywała niebezpieczna. W listopadzie 1896 roku siedemdziesięciojednoletni Pankow, który karmił bydło, spadł ze strychu z sianem i rozbił czaszkę. Zmarł następnego dnia. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_280_257844/page/n1/mode/1up)
 
@@ -1159,7 +1159,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Kasper i Piotr Knutowie** — Trzymali starostwo od 1499 roku, Piotr jeszcze w 1526
 
-**Jerzy Tworkowski** — Zapis na Czarnem · 1484–1499
+**Jerzy Tworkowski** — Zapis na Czarnem · 1478–1499
 
 **Piotr Górski** — Dzierżawca Człuchowa · 1503
 
