@@ -661,6 +661,8 @@ S. 20. W spisie z 1925 roku 269 osób, z tego 238 ewangelików i 31 katolik�
 
 Skok z 391 do 487 mieszkańców w osiem lat ma prawdopodobne wyjaśnienie. W 1928 roku spółka osadnicza Grenzmarksiedlung z Piły podzieliła majątek o powierzchni 923 hektarów na 43 gospodarstwa. Rok później powstała tu samodzielna gmina ewangelicka. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.50.6860238/page/n6/mode/1up) [29](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [31](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=607)
 
+Ewangelicy mieli też we wsi kaplicę. W 1930 roku firma Schilling z Apoldy odlała dla niej dwa dzwony z brązu. Większy ważył około 150 kilogramów, mniejszy 85. Wisiały na osobnym rusztowaniu obok kaplicy. Dzwoniono na nabożeństwa, śluby i pogrzeby. Spis dzwonów, który o tym mówi, wydrukowano w 1942 roku. [269](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108) Gdzie stała kaplica i kiedy zniknęła, jeszcze nie wiemy. Dzisiejszą kaplicę świętej Katarzyny zbudowano dopiero w latach 1990–1991.
+
 ![923 hektary, 43 osady](assets/osiedle.webp)
 
 Zestawienie z grudnia 1931 r. Domslaff otwiera listę majątków podzielonych w 1928 roku. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.50.6860238/page/n6/mode/1up)
@@ -1084,6 +1086,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 III 1928** — Do Domisławia można zadzwonić z Krakowa. [250](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS001737_1928_058/page/n12/mode/1up)
 
 **1929** — Samodzielna gmina ewangelicka. [31](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=607)
+
+**1930** — Dwa dzwony z Apoldy dla kaplicy ewangelickiej. [269](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108)
 
 **X 1931** — Prasa donosi o wyroku w sprawie zaległych rent osadników. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.43.17177580/page/n7/mode/1up)
 
@@ -2236,6 +2240,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 268. [Danziger Zeitung, nr 21369, wydanie poranne z 29 V 1895](https://polona.pl/preview/0a1a9cf0-75d4-4052-bdea-9871a1e75990) · DE  
    S. 3, wystawa okręgowa w Kwidzynie, lista nagród. „Bernstein-Domslaff”. — Odczyt ze skanu · XII 2026
+
+269. [F. Mertinat, Die Glocken der evangelischen Kirchen in der Grenzmark](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108) · DE  
+   „Grenzmärkische Heimatblätter” 18 (1942), s. 122, hasło Domslaff. Dwa dzwony z 1930 roku przy kaplicy. Elbląska Biblioteka Cyfrowa. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
