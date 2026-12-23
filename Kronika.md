@@ -415,6 +415,8 @@ Max Bernsten sprawdzał też odmiany żyta. We wrześniu 1893 roku obsiał kilka
 
 W majątku robiono też próby polowe. Becker z Domslaff porównał czternaście odmian ziemniaków, posadzonych 12 maja na piaszczystej glinie. Najwięcej dała odmiana „Präsident von Juncker”, 504 cetnary z hektara. Pogoda była zła, a niektóre odmiany chorowały. [221](https://www.digitale-sammlungen.de/de/view/bsb11661056?page=191) W 1901 roku stacja Domslaff wysyłała żyto do siewu pod własną nazwą: „Domslaffer Brillant”, 195 marek za tonę. [222](https://www.digitale-sammlungen.de/de/view/bsb12059057?page=415) W tym samym roku „Deutsche landwirtschaftliche Presse” poświęciła dobrom artykuł z ośmioma ilustracjami. Znamy tylko jego opis w bibliografii. Numer 45 z 1901 roku warto odszukać, bo mogą w nim być zdjęcia dworu i obór. [223](https://www.digitale-sammlungen.de/de/view/bsb12079260?page=98)
 
+Swoje zwierzęta Bernsten pokazywał na wystawach w Człuchowie. W czerwcu 1895 roku dostał 40 marek za buhaje, duży brązowy medal za krowy i dyplom za świnie. [253](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374/page/n13/mode/2up) Dwa lata później nagrodzono go znowu, tym razem 70 markami, medalami i dyplomami. [254](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507/page/n1/mode/2up)
+
 W 1896 roku Bernsten zaszczepił swoje stado przeciw różycy, groźnej chorobie świń. Zastrzyki robił powiatowy weterynarz Peters z Człuchowa. W trzech turach dostało je 445 zwierząt, dziewięć z nich padło. Właściciel opisał próbę w prasie rolniczej, a pismo weterynaryjne streściło artykuł i wytknęło, że nie wszystkie padłe sztuki zbadano. Do lata 1898 roku zaszczepił inną surowicą, Lorenza, ponad dwa tysiące świń. Według sprawozdania ze zjazdu hodowców tym razem nie stracił żadnej. [110](https://archive.org/details/deutsche-tierarztliche-wochenschrift-5.1897) [111](https://archive.org/details/deutsche-tierarztliche-wochenschrift-6.1898/page/n364/mode/1up)
 
 ### Bernsten lubił spory
@@ -980,6 +982,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **7 V 1894** — Początek agencji pocztowej. [78](https://archive.org/details/pbc.gda.pl.Nr_19_75110/page/n14/mode/1up)
 
 **VI 1895** — Klamroth z Domisławia ponownie w synodzie powiatowym. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399/page/n5/mode/1up)
+
+**VI 1895** — Nagrody dla Bernstena na wystawie zwierząt w Człuchowie. [253](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374/page/n13/mode/2up)
 
 **2 IX 1897** — Majątek ogłasza sprzedaż zboża z wysyłką z Czarnego. [19](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_205_264719/page/n7/mode/1up)
 
@@ -2131,6 +2135,12 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 252. [Tomasz Fiałkowski, Struktura parafialna dekanatu chojnickiego do 1945 roku, „Zeszyty Chojnickie” 40, 2024](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) · PL  
    S. 24. Parafie dekanatu według danych z 1578 roku, za tabelą w książce A. Mietza, której nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+253. [„Der Gesellige” nr 133, 9 VI 1895 · wystawa zwierząt w Człuchowie](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374/page/n13/mode/2up) · DE  
+   Lista nagród: „Böttcher-Falkenwalde”, „Bernsten-Domslaff 40 Mk.”. — Odczyt ze skanu · XII 2026
+
+254. [„Der Gesellige” nr 135, 12 VI 1897 · wystawa zwierząt w Człuchowie](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_135_264507/page/n1/mode/2up) · DE  
+   „Baron v. d. Goltz-Bärenwalde und Bernsten-Domslaff Ehrendiplome”. Wystawa kilku towarzystw rolniczych z okolicy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
