@@ -661,6 +661,8 @@ W niemieckim inwentarzu powojennych zestawień mieszkańców trzeba wybrać pow
 
 Do odtworzenia pierwszych powojennych lat brakuje zwłaszcza świadectw rodzin, które tu przyjechały. Jeden łatwy do pomylenia ślad udało się natomiast wyjaśnić. 10 lipca 1946 roku do Czarnego przybyła nauczycielka Klementyna Dominas. W Człuchowie wybrała wiejską szkołę. Miejscowość, o której pisała jako o Sokolej Dąbrowie, to [dzisiejsze Sokole](https://adamzorib.github.io/sokole/#dominas). Z jej wspomnień można poznać pracę inspektoratu, ale pozostaje otwarte pytanie, kto przyjął pierwszą klasę w samym Domisławiu. [35](https://bibliotekacyfrowa.eu/Content/80/PDF/Gryf%201988%2003%200001.pdf#page=26) [58](https://rcin.org.pl/ijp/Content/236243/Nazwy_15.pdf#page=37) [59](https://bibliotekacyfrowa.eu/Content/84/PDF/gryf8807_001.pdf#page=27)
 
+Dla samej wsi nie znamy liczb, ale znamy je dla powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [242](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [243](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
+
 W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludność ukraińską z południowo-wschodniej Polski na ziemie zachodnie i północne. Część rodzin trafiła do powiatu człuchowskiego. Starostwo policzyło, ile rodzin polskich i ukraińskich mieszkało w poszczególnych wsiach 14 września 1947 roku. W Domisławiu było 58 rodzin polskich i jedna ukraińska. Liczby osób tabela nie podaje. [194](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
 
 ### Nazwa na papierze
@@ -2080,6 +2082,12 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 241. [Gazzetta Ufficiale del Regno d’Italia, nr 214, 10 IX 1912](https://archive.org/details/19120910_214/page/n9) · IT  
    S. 5294, wykaz patentów rolniczych: „Zillmer Ferdinando, a Domslaff (Germania)”, wniosek z 13 IX 1911 r., nr rejestru 119841. — Odczyt ze skanu · XII 2026
+
+242. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 4, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) · DE  
+   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+243. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
+   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
