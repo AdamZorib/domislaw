@@ -341,6 +341,8 @@ Osobny właściciel był tu także później. W lipcu 1897 roku, gdy majątek na
 
 W każdej części zamieszkanych było dziewięć budynków. W obrębie majątku na jeden dom przypadały średnio trzy gospodarstwa domowe. Spis podaje łącznie 243 ewangelików i 11 katolików. Dla obu części urząd stanu cywilnego mieścił się w Krzemieniewie, po niemiecku Krummensee. [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
+Pięć lat później gmina miała 81 mieszkańców, a dwór już 279. W dobrach przybyło więc 105 osób, w gminie jedna. Skąd ten wzrost, spis nie mówi. Majątek miał wtedy nowego właściciela, Maxa Bernstena. W gminie spisano też pięcioro Żydów. Liczby przedrukował w 1899 roku polski badacz Stefan Ramułt. W okolicznych parafiach urzędnicy naliczyli tylko dwudziestu ewangelików mówiących po polsku. Sześcioro z nich mieszkało przy dworze w Domisławiu. Ramułt wpisał ich do rubryki Kaszubów, a urzędowym liczbom nie wierzył. [260](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
 ![Gmina wiejska, 352 ha](assets/s167.jpg)
 
 Strona 158, wiersz 21. Dalej na prawo dwa razy Krummensee. [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
@@ -482,6 +484,8 @@ Wiosną 1901 roku Bernsten stracił pieniądze przez człowieka, któremu ufał 
 11 kwietnia 1903 roku wieczorem na przystanku w Domisławiu przetaczano pociąg towarowy. Zderzaki przygniotły hamulcowego Schmidta ze Szczecinka. Czy przeżył, gazeta nie wiedziała. [210](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_088_164252/page/n2/mode/1up)
 
 Latem 1901 roku sąd w Pile skazał na miesiąc więzienia Ernsta Hoffmanna, dwudziestodwuletniego pracownika biurowego. Do 15 czerwca 1901 roku miał on posadę w majątku. Potem mieszkał w pilskim hotelu, podawał się za prawnika i kandydata na oficera i nie płacił rachunków. Z innym zakończeniem odszedł ze służby dawny karbowy Panknin. Karbowy pilnował robotników w majątku. W 1899 roku dostał państwową odznakę honorową. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520679/page/n1/mode/1up) [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_180_160946/page/n4/mode/1up)
+
+Zdarzali się też oszuści z zewnątrz. Do Domisławia przyjeżdżał z towarem grzebieniarz August Behr z Trzcianki. Jego konkurent, handlarz Gottlob Tietz z tego samego miasta, opowiadał tu kupującym, że jest teściem Behra i że zięć już do wsi nie przyjedzie. W maju 1898 roku sąd w Chojnicach skazał go za nieuczciwą konkurencję na 20 marek grzywny albo cztery dni aresztu. [261](https://polona.pl/preview/07d2ad4c-b3e9-4dc2-95b5-ebc02e8d6ea8)
 
 Praca w oborach bywała niebezpieczna. W listopadzie 1896 roku siedemdziesięciojednoletni Pankow, który karmił bydło, spadł ze strychu z sianem i rozbił czaszkę. Zmarł następnego dnia. [123](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_280_257844/page/n1/mode/1up)
 
@@ -1003,6 +1007,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1890** — Książka o robotnikach sezonowych: z gminy Domisław cztery osoby wyjeżdżają „na saksy”. [256](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
+**1 XII 1890** — Spis: 81 osób w gminie i 279 w dobrach. Dwór ma o 105 mieszkańców więcej niż pięć lat wcześniej. [260](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
+
 **16 III 1893** — Pożar dwóch stajni w majątku Bernstena. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.068.10132728/page/n2/mode/1up)
 
 **V 1893** — Wniosek o odsunięcie drogi od podwórza majątku. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up)
@@ -1022,6 +1028,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 I 1898** — Początek ruchu podróżnych i bagażu. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528844/page/n5/mode/1up)
 
 **III 1898** — Spór Bernstena z piekarzem o margarynę. [93](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85529166/page/n2/mode/1up)
+
+**V 1898** — Handlarz grzebieni skazany za to, co opowiadał kupującym w Domisławiu. [261](https://polona.pl/preview/07d2ad4c-b3e9-4dc2-95b5-ebc02e8d6ea8)
 
 **1 X 1899** — Pociągi przez Domslaff w rozkładzie jazdy. [21](https://jbc.bj.uj.edu.pl/Content/520751/NDIGCZAS023658_77463258.pdf#page=8)
 
@@ -1169,6 +1177,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1858 | 132 | Majątek i wieś, rok wydania książki. Liczba podejrzanie niska, może niepełna. [95](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
 | 1868 | 250 | Wieś i majątek, rok wydania książki. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210) |
 | 1885 | 254 | 80 w gminie i 174 w dobrach. [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
+| 1890 | 360 | 81 w gminie i 279 w dobrach. [260](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
 | 1905 | 373 | 77 w gminie i 296 w dobrach. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) |
 | 1910 | 366 | 97 w gminie i 269 w dobrach. [24](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 391 | 122 w gminie i 269 w dobrach. Rademacher podaje łącznie 387. [28](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [29](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
@@ -2188,6 +2197,12 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 259. [Ks. Jakub Fankidejski, Utracone kościoły i kaplice w dzisiejszej dyecezyi chełmińskiej](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) · PL  
    Pelplin 1880, s. 334–335, „Kościół w Domysławie”. Wyposażenie, dochody plebana w 1695 roku, Andrzej Galimski w 1653 roku. Autor powołuje się na wizytacje Trebnica i Jezierskiego. — Odczyt ze skanu · XII 2026
+
+260. [Stefan Ramułt, Statystyka ludności kaszubskiej](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) · PL  
+   Kraków 1899, s. 173 i 177, pozycje 33 i 34. Liczby ze spisu z 1 grudnia 1890 roku. — Odczyt ze skanu · XII 2026
+
+261. [Danziger Courier](https://polona.pl/preview/07d2ad4c-b3e9-4dc2-95b5-ebc02e8d6ea8) · DE  
+   Nr 122 z 27 maja 1898, s. 3, wiadomość z Chojnic z 25 maja. Skan w Polonie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
