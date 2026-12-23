@@ -233,6 +233,8 @@ Później Hinze uczył w Pinnow. Zmarł tam 16 lutego 1862 roku na serce, w ko
 
 W samym Domisławiu 17 lutego 1841 roku na stałe zatrudniono nauczyciela Augusta Sommera. Urzędowa lista podaje, że był katolikiem. [147](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n323/mode/1up)
 
+W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Domslaff”. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [244](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
+
 ### Sąd, który nosił nazwę wsi
 
 Domisław miał własny sąd patrymonialny, czyli sąd właściciela dóbr nad mieszkańcami. Statystyka z 1839 roku wymienia w powiecie człuchowskim 46 takich sądów, także w Sierpowie, Krzemieniewie, Łoży i Uniechowie. [103](https://archive.org/details/bub_gb_rdVDAAAAcAAJ/page/n127/mode/1up) Sędzia nie urzędował jednak na miejscu. W 1836 roku ogłoszenia podpisywano w Czarnem, w 1848 w Rummelsburgu, dzisiejszym Miastku. [98](https://archive.org/details/bub_gb_vKwDAAAAcAAJ) [99](https://archive.org/details/bub_gb_i8sDAAAAcAAJ) Tam mieszkał Zernin, referendarz sądowy. W 1845 roku był sędzią nie tylko w Domisławiu, ale też w siedmiu innych majątkach, między innymi w Demmin i Gotzkau. [139](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n140/mode/1up)
@@ -908,6 +910,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **24 V 1813** — W Hammersteinie zbiera się pięć kompanii Landwehry powiatu chojnickiego. [170](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
 **1821** — Domslaw w słowniku Mützella: 104 mieszkańców. [129](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n299/mode/1up)
+
+**1823** — Wiejska szkoła zamawia drukowaną kronikę Prus. [244](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
 
 **1828** — Wiadomość o kamiennych grobach w lesie. [118](https://archive.org/details/jahresberichtvo00kunsgoog/page/n348/mode/1up)
 
@@ -2088,6 +2092,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 243. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
    S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+244. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
+   S. XXIX, lista zamawiających: „Die Dorfschule zu Domslaff”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
