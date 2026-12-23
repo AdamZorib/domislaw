@@ -343,6 +343,12 @@ Strona 162, nr 92. Także tu wpisano Krummensee. [14](https://pbc.gda.pl/dlibra/
 
 Strona 163, nr 92. W rubrykach wyznaniowych 164 i 10. [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
+### Cztery osoby „na saksy”
+
+W książce z 1890 roku jest tabela, która podaje, ile osób z każdej gminy i każdego majątku w powiecie wyjeżdżało na sezon do pracy w Saksonii. Po niemiecku mówiono na to Sachsengängerei, a po polsku „na saksy”. Z gminy Domisław, liczącej osiemdziesięciu mieszkańców, wyjeżdżały cztery osoby. Z majątku, w którym mieszkały 174 osoby, tylko jedna. [256](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+
+Autor książki, Karl Kaerger, porównał te liczby z dochodem z ziemi. Wyszło mu, że wyjeżdżano głównie z gmin biednych. Domisław do tej reguły nie pasował. Dochód z ziemi w przeliczeniu na mieszkańca był tu najwyższy w całym powiecie, 35,6 marki, a mimo to wyjeżdżał co dwudziesty człowiek. Dlaczego, książka nie wyjaśnia. W tak małej gminie wystarczała do tego jedna rodzina. Jak wyglądała sama praca, opisujemy w [Kronice Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy). [256](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+
 ## 1887–1900 · Dzieci przy rozstaju, podróżni przy torach
 
 Na dawnej mapie wystarczy znaleźć dwie litery „Sch.” i pójść wzrokiem na północ. Po drodze mija się folwark. Kreskę drogi przecina pod skosem kolej. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
@@ -376,6 +382,8 @@ Gazeta niemieckich zarządów kolei podała dokładne miejsce: kilometr 110,661 
 ![Jeszcze z Czarnego](assets/a97.jpg)
 
 2 września 1897 r. Cztery pozycje żyta, dwie pszenicy. W cenie worek. Po prawej ab Hammerstein. [19](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_205_264719/page/n7/mode/1up)
+
+Zanim we wsi stanął przystanek, pociągi mijały Domisław przez prawie dwadzieścia lat. Raz przestały jeździć na trzy miesiące. 30 marca 1888 roku woda zniszczyła przepust i zmyła nasyp między Czarnem a Bińczem. Ruch przywrócono dopiero 28 czerwca. [257](https://www.digitale-sammlungen.de/de/view/bsb11502399?page=526)
 
 ### Piętnaście minut z Czarnego
 
@@ -974,6 +982,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1885** — Po dziewięć budynków mieszkalnych w gminie i w dobrach. [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 **1887** — 54 uczniów i jeden nauczyciel. [15](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
+
+**30 III 1888** — Powódź zrywa nasyp między Czarnem a Bińczem. Pociągi nie kursują do 28 czerwca. [257](https://www.digitale-sammlungen.de/de/view/bsb11502399?page=526)
+
+**1890** — Książka o robotnikach sezonowych: z gminy Domisław cztery osoby wyjeżdżają „na saksy”. [256](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 **16 III 1893** — Pożar dwóch stajni w majątku Bernstena. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.068.10132728/page/n2/mode/1up)
 
@@ -2148,6 +2160,12 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 255. [Amtsblatt der Regierung zu Schneidemühl, 1939, nr 22](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=169) · DE  
    3 VI 1939, s. 112–117, poz. 221: rozporządzenie landrata w Człuchowie z 25 IV 1939 o pomnikach przyrody. Domslaff to numery 23 i 24 na liście. — Odczyt ze skanu · XII 2026
+
+256. [Karl Kaerger, Die Sachsengängerei](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   Berlin (Parey) 1890, tabela XVI, s. 263–264. Gmina Domslaff: 80 mieszkańców, 4 wyjeżdżających. Dobra: 174 mieszkańców, 1 wyjeżdżający. Dochód gruntowy w gminie 35,6 marki na osobę. O zamożnej gminie jako wyjątku s. 130. Roku tabela nie podaje. Najnowsze liczby dla powiatu w tekście są z 1888 r. — Odczyt ze skanu · XII 2026
+
+257. [Sprawozdanie o pruskich kolejach państwowych, druk Izby Poselskiej](https://www.digitale-sammlungen.de/de/view/bsb11502399?page=526) · DE  
+   1890, s. 518. „Die am 30. März 1888 durch Zerstörung eines Durchlasses und Fortspülung des Bahndammes zwischen Hammerstein und Bärenwalde gesperrte Strecke”. Ruch przywrócono 28 czerwca. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
