@@ -689,6 +689,8 @@ Od 1 marca 1928 roku z Domisławiem mógł się połączyć telefonicznie nawet 
 
 W książce telefonicznej z 1942 roku Domisław ma własną sieć i piętnastu abonentów. Są wśród nich urząd parafii ewangelickiej, gospoda Alberta Schachta, burmistrz i rolnik Paul Stahlke oraz Löscher, gospodarz na resztówce, czyli na tym, co zostało z podzielonego majątku. Kilka numerów należało do sąsiednich miejscowości, od Sierpowa po Krzemieniewo. [91](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
 
+W 1939 roku wieś miała własną kasę oszczędności i pożyczek. Była spółdzielnią, więc należała do swoich członków. Z sześciu takich kas i banków w naszej okolicy pozostałe działały w Czarnem, Olszanowie, Gwieździnie, Rzeczenicy i Krępsku. [270](https://archive.org/details/PommerschesAdressbuecher)
+
 Pod numerem 27 zapisano *Landjahrlager*. [91](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up) Tak nazywano obozy, do których państwo nazistowskie wysyłało młodzież po szkole na kilka miesięcy pracy na wsi i politycznego wychowania. Ilu młodych ludzi przebywało w Domisławiu i w którym budynku, na razie nie wiadomo.
 
 ![Sieć Domslaff w 1942 roku](assets/centrala.webp)
@@ -1096,6 +1098,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1939–1945** — Jeńcy i praca przymusowa w Domisławiu Dolnym. [1](https://czarne.pl/solectwo-domislaw.html)
 
 **25 IV 1939** — Drzewa na starym cmentarzu nad stawem i lipa przy drodze trafiają na listę pomników przyrody. [255](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=169)
+
+**1939** — We wsi działa spółdzielcza kasa oszczędności i pożyczek. [270](https://archive.org/details/PommerschesAdressbuecher)
 
 **1942** — Piętnastu abonentów w miejscowej sieci telefonicznej. [91](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
 
@@ -2243,6 +2247,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 269. [F. Mertinat, Die Glocken der evangelischen Kirchen in der Grenzmark](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108) · DE  
    „Grenzmärkische Heimatblätter” 18 (1942), s. 122, hasło Domslaff. Dwa dzwony z 1930 roku przy kaplicy. Elbląska Biblioteka Cyfrowa. — Odczyt ze skanu · XII 2026
+
+270. [Pommersches Güter-Adreßbuch, 1939](https://archive.org/details/PommerschesAdressbuecher) · DE  
+   S. XXXIV, spółdzielnie powiatu człuchowskiego, nr 6: Spar- und Darlehnskasse, Domslaff. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
