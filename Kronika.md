@@ -18,7 +18,9 @@ Sprawozdanie z 1828 r., koniec s. 82 i początek s. 83. Nazwa Domslaw w drugi
 
 Gminna historia wywodzi nazwę od imienia Domasław i sięga z początkami osady XIII stulecia. Datowane formy, jakie przytacza, są późniejsze. Około 1400 roku pojawia się *Domeslaw*, w latach 1414–1438 *Domislov*. Po 1466 roku wieś należała do starostwa hamersztyńskiego z siedzibą w dzisiejszym Czarnem. W Domisławiu Górnym zachował się układ owalnicy. Drogi otaczają wydłużony środek dawnej wsi. [1](https://czarne.pl/solectwo-domislaw.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35)
 
-Z 1408 roku pochodzi jeszcze jeden zapis. W księdze wydatków podskarbiego krzyżackiego w Malborku, przy pobycie w Czarnem, wieś nazwano *Thomasloff*. Znamy go z omówienia w szczecińskim czasopiśmie z 1901 roku. [71](https://archive.org/details/rcin.org.pl.WA303_9537_C14-1901-7_MGPGA_19509/page/n9/mode/1up)
+Z 1408 roku pochodzi jeszcze jeden zapis. W księdze wydatków podskarbiego krzyżackiego w Malborku, przy pobycie w Czarnem, wieś nazwano *Thomasloff*. Omówiło go szczecińskie czasopismo z 1901 roku. [71](https://archive.org/details/rcin.org.pl.WA303_9537_C14-1901-7_MGPGA_19509/page/n9/mode/1up)
+
+Sam wpis mówi więcej. W sierpniu 1408 roku wielki mistrz Ulrich von Jungingen przyjechał do dzisiejszego Czarnego na zjazd z księciem słupskim. Thyrman z Domisławia dostał od niego wtedy sześć grzywien. Powodu nie zapisano. Nazwisko pasuje do rycerza, od którego zakon przejął wieś w 1425 roku. Czy to ten sam człowiek, czy jego krewny, nie wiemy. [245](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=515)
 
 Program gminy podaje, że w XIV wieku Zakon nadał wieś rycerzom Thyrmenowi i Grelemu. Obaj wracają w dokumencie z 1425 roku. Lorencz Grelle i Hannos Tyrmann otrzymali wtedy od Zakonu dobra Paglau, czyli Pawłowo pod Chojnicami, w zamian za Domisław. Friedrich Lorentz wnioskował stąd, że wieś przeszła w bezpośrednie władanie Zakonu i mogła zostać na nowo osadzona jako chłopska. Przywileju lokacyjnego na to nie znał. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft66.22823998/page/n56/mode/1up)
 
@@ -832,6 +834,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **ok. 1400** — Zapis Domeslaw. [1](https://czarne.pl/solectwo-domislaw.html)
 
 **1408** — Zapis Thomasloff w krzyżackiej księdze wydatków. [71](https://archive.org/details/rcin.org.pl.WA303_9537_C14-1901-7_MGPGA_19509/page/n9/mode/1up)
+
+**VIII 1408** — Thyrman z Domisławia dostał od wielkiego mistrza sześć grzywien. [245](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=515)
 
 **1425** — Grelle i Tyrmann oddają Domisław Zakonowi w zamian za Paglau. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft66.22823998/page/n56/mode/1up)
 
@@ -2095,6 +2099,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 244. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
    S. XXIX, lista zamawiających: „Die Dorfschule zu Domslaff”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+245. [Das Marienburger Tresslerbuch der Jahre 1399–1409, wyd. E. Joachim, 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=515) · DE  
+   S. 499: Thyrman zu Thomasloff, sierpień 1408 roku. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
