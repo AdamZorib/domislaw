@@ -305,7 +305,7 @@ Obie rodziny są na liście udziałowców przyszłej kolei z przełomu 1869 i 18
 
 Spis maturzystów gimnazjum w Szczecinku, wydany w 1907 r. Nagłówek tabeli i pozycja 420. [132](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n43/mode/1up)
 
-Rodzina została we wsi na dłużej. W kwietniu 1876 roku poznańska gazeta podała wiadomość o ślubie Amande Klamroth z Domisławia z Erichem Herrmannem. W czerwcu 1895 roku właściciela dóbr Klamrotha z Domisławia ponownie wybrano do synodu powiatowego jako przedstawiciela parafii Landeck, dzisiejszego Lędyczka. [133](https://archive.org/details/jbc.bj.uj.edu.pl.0222_NDIGCZAS040439_106771652/page/n5/mode/1up) [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399/page/n5/mode/1up)
+Rodzina została we wsi na dłużej. W kwietniu 1876 roku poznańska gazeta podała wiadomość o ślubie Amande Klamroth z Domisławia z Erichem Herrmannem. W czerwcu 1895 roku właściciela dóbr Klamrotha z Domisławia ponownie wybrano do synodu powiatowego jako przedstawiciela parafii Landeck, dzisiejszego Lędyczka. W 1901 roku właściciel dóbr Klamroth został zastępcą naczelnika okręgu urzędowego Krummensee. [246](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) [133](https://archive.org/details/jbc.bj.uj.edu.pl.0222_NDIGCZAS040439_106771652/page/n5/mode/1up) [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_149_257399/page/n5/mode/1up)
 
 18 lipca 1888 roku urodziła się w Domisławiu Elisabeth Klamroth, także córka właściciela dóbr. Przez osiem lat uczyła się w Domisławiu i Landeck, potem przez trzy lata w miejskiej wyższej szkole żeńskiej w Bydgoszczy. Może mieszkała tam u Helmuta, ale to tylko przypuszczenie. [135](https://archive.org/details/kpbc.umk.pl.193_bromberg_programm_1904_1905_207145/page/n19/mode/1up)
 
@@ -409,7 +409,7 @@ Kilka tygodni po pożarze zarząd dóbr poprosił o przesunięcie drogi biegną
 
 Pod koniec grudnia 1893 roku wśród inwentarza na folwarku Domslaff wybuchła pryszczyca. Na targi w Czarnem nie wolno było przyprowadzać bydła ani świń. Stacja w Czarnem nie mogła też przyjmować do transportu bydła, świń i owiec. [140](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_001_246640/page/n4/mode/1up)
 
-Bernsten miał Domisław najpóźniej we wrześniu 1888 roku. Prosił wtedy o trzy miesiące zwłoki w zapłacie podatku od gorzelni. Pismo trafiło aż do Rady Związkowej w Berlinie, gdzie w druku nazwano go Bernsteinem. [215](https://www.digitale-sammlungen.de/de/view/bsb11503152?page=198) W październiku 1890 roku gazeta wymieniła go wśród właścicieli dóbr, którzy zatrzymali się w gdańskim hotelu. [208](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703904/page/n2/mode/1up) Był znanym hodowcą. W październiku 1892 roku, pół roku przed pożarem, minister rolnictwa przyznał mu za bydło nagrodę państwową, żelazny medalion z wizerunkami krów. W tym samym miesiącu założyciele nowego niemieckiego związku hodowców świń powierzyli mu, wraz z innymi, przygotowanie statutu. [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_237_245993/page/n1/mode/1up) [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_242_245998/page/n2/mode/1up)
+Bernsten miał Domisław najpóźniej we wrześniu 1888 roku. Prosił wtedy o trzy miesiące zwłoki w zapłacie podatku od gorzelni. Pismo trafiło aż do Rady Związkowej w Berlinie, gdzie w druku nazwano go Bernsteinem. [215](https://www.digitale-sammlungen.de/de/view/bsb11503152?page=198) W październiku 1890 roku gazeta wymieniła go wśród właścicieli dóbr, którzy zatrzymali się w gdańskim hotelu. [208](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703904/page/n2/mode/1up) Był znanym hodowcą. W październiku 1892 roku, pół roku przed pożarem, minister rolnictwa przyznał mu za bydło nagrodę państwową, żelazny medalion z wizerunkami krów. W tym samym miesiącu założyciele nowego niemieckiego związku hodowców świń powierzyli mu, wraz z innymi, przygotowanie statutu. Projekt napisał z dyrektorem owczarni Behmerem z Berlina. Członkowie mieli prowadzić dokładne księgi zwierząt i wpuszczać do nich kontrolerów. Związek chciał w ten sposób pilnować uczciwości w hodowli i handlu. [249](https://www.digitale-sammlungen.de/de/view/bsb11662020?page=18) [108](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_237_245993/page/n1/mode/1up) [109](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_242_245998/page/n2/mode/1up)
 
 Berlińska gazeta giełdowa zażartowała z tej nagrody. Wiadomość przysłał jej sam majątek, więc redakcja wydrukowała ją pod tytułem „Zasłudze jej korona!” i wzięła w cudzysłów „bydłohodowlane zasługi” oraz „wizerunki bydła” na żelaznym medalionie. [216](https://www.digitale-sammlungen.de/de/view/bsb11461114?page=200) Dwa lata później Bernsten zakończył artykuł w gazecie rolniczej słowami „Dixi et Salami!”, przekręcając łacińskie „powiedziałem i ocaliłem duszę”. „Kladderadatsch” odpisał, że ten pan należy chyba do ludzi, którym „wszystko kiełbasa”, czyli wszystko jedno. [217](https://www.digitale-sammlungen.de/de/view/bsb11464408?page=502)
 
@@ -421,7 +421,7 @@ We wsi mieszkał też wynalazca. 13 września 1911 roku złożono we Włoszech w
 
 W 1896 roku Bernsten zaszczepił swoje stado przeciw różycy, groźnej chorobie świń. Zastrzyki robił powiatowy weterynarz Peters z Człuchowa. W trzech turach dostało je 445 zwierząt, dziewięć z nich padło. Właściciel opisał próbę w prasie rolniczej, a pismo weterynaryjne streściło artykuł i wytknęło, że nie wszystkie padłe sztuki zbadano. Do lata 1898 roku zaszczepił inną surowicą, Lorenza, ponad dwa tysiące świń. Według sprawozdania ze zjazdu hodowców tym razem nie stracił żadnej. [110](https://archive.org/details/deutsche-tierarztliche-wochenschrift-5.1897) [111](https://archive.org/details/deutsche-tierarztliche-wochenschrift-6.1898/page/n364/mode/1up)
 
-Bernsten lubił spory. W 1897 roku w długiej serii artykułów zaatakował wielkie towarzystwo ubezpieczające od gradu, choć sam był jego członkiem. Zarzucał mu, że sprzyja małym rolnikom kosztem dużych i za dużo wydaje na zarząd. Pismo ubezpieczycieli odpowiedziało, że wymyśla „wszystko, co możliwe i niemożliwe”. [232](https://www.digitale-sammlungen.de/de/view/bsb11850630?page=101)
+Bernsten lubił spory. W 1897 roku w długiej serii artykułów zaatakował wielkie towarzystwo ubezpieczające od gradu, choć sam był jego członkiem. Zarzucał mu, że sprzyja małym rolnikom kosztem dużych i za dużo wydaje na zarząd. Pismo ubezpieczycieli odpowiedziało, że wymyśla „wszystko, co możliwe i niemożliwe”. Zarzuty zbadała jednak komisja. Bernsten pisał, że agenci i dyrektor generalny zarabiają za dużo, a biura mają za drogie. Na początku 1899 roku ogłoszono wynik: wszystkie zarzuty uznano za bezzasadne. [247](https://www.digitale-sammlungen.de/de/view/bsb12024429?page=32) [232](https://www.digitale-sammlungen.de/de/view/bsb11850630?page=101)
 
 Pokłócił się też z aptekarzem. Siegfried Riess z Hammersteinu dawał majątkowi 25 procent rabatu na leki. W 1896 roku chciał tę umowę zmienić. Potem wyrwał z książeczki z rachunkami kilka kartek, przepisał je na nowo i pozwał Bernstena o 9,05 marki. Sam trafił przed sąd w Chojnicach za niszczenie dokumentów. Prokurator żądał dwóch miesięcy więzienia, ale sąd go uniewinnił, bo chodziło o drobną sumę. [231](https://www.digitale-sammlungen.de/de/view/bsb11853818?page=469)
 
@@ -434,6 +434,8 @@ Dziesięć lat później na zebraniu w tym samym mieście grożono mu, bo był �
 Antysemici opisali te wybory po swojemu. Ich pismo twierdziło, że to Bernsten wystawił liberalnego kandydata Wagnera, żeby odebrać mandat posłowi Hilgendorfowi. Powodem miała być uraza. Gdy Bernsten starał się o miejsce w sejmiku powiatowym, Hilgendorf miał mu odpowiedzieć, że nie poprze Żyda, dopóki zna choć jednego odpowiedniego chrześcijanina. To relacja wrogiego mu pisma, więc trzeba ją czytać ostrożnie. [236](https://archive.org/details/bub_gb_iDwZAAAAYAAJ/page/n358)
 
 Wiosną 1898 roku Bernsten zażądał, żeby piekarnie, cukiernie i gospody wywieszały informację, czy używają margaryny, czy czystego masła. Piekarz z Grudziądza odpowiedział mu w gazecie. Skoro tak, niech właściciel Domisławia ustawi przy polach tablice z informacją, czym je nawozi. Klienci rzeźników też chętnie by się dowiedzieli, czym karmi świnie. [93](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85529166/page/n2/mode/1up)
+
+Sam sprzedawał masło daleko poza okolicę. Jesienią 1900 roku pismo dla gospodyń podało czytelniczkom adresy, pod którymi można je zamówić. Za funt z Domisławia trzeba było zapłacić 1,40 marki z dostawą. Mleczarnia z Gubina brała 1,30, a pewien majątek w Prusach Wschodnich od 1 do 1,20. [248](https://www.digitale-sammlungen.de/de/view/bsb12059011?page=350)
 
 Latem 1899 roku przedsiębiorca budowlany P. Tschierschke szukał od piętnastu do dwudziestu ludzi do obróbki kamienia brukowego. Pracowali w składzie Neuberge koło Domisławia. Rok wcześniej, we wrześniu 1898 roku, wolna była posada nauczyciela w miejscowej szkole ewangelickiej. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_182_259427/page/n10/mode/1up) [100](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376643/page/n2/mode/1up)
 
@@ -2080,28 +2082,40 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
    S. 128, poz. 470: „Domslaff”, właściciel hrabia Unruh, 26 włók, 136 mieszkańców. S. 23: właściciel mieszka w Warszawie. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
 
 238. [Walther Maas, Zur Siedlungskunde Westpreußens 1466–1772, 1958](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=84) · DE  
-   S. 76, nr 492, „Domslaff”. Za Karlem Kasiskem (wieś pusta w 1410 roku) i A. Blankem (dane z 1564 roku). Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 76, nr 492, „Domslaff”. Za Karlem Kasiskem (wieś pusta w 1410 roku) i A. Blankem (dane z 1564 roku). — Odczyt ze skanu · XII 2026
 
 239. [Walther Maas, Mittelalterliche und spätere Siedlungsräume. Dargestellt am Schlochauer Land, 1956](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383) · DE  
-   „Zeitschrift für Ostforschung” 5, s. 369 i 374: „1410 wüst, Neugründung 1564”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   „Zeitschrift für Ostforschung” 5, s. 369 i 374: „1410 wüst, Neugründung 1564”. — Odczyt ze skanu · XII 2026
 
 240. [Georg Liebscher, Anbau-Versuche mit verschiedenen Roggensorten, 1896](https://www.digitale-sammlungen.de/de/view/bsb11795085?page=38) · DE  
-   S. 32, próba nr 13: Bernsten, dominium Domslaff. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 32, próba nr 13: Bernsten, dominium Domslaff. — Odczyt ze skanu · XII 2026
 
 241. [Gazzetta Ufficiale del Regno d’Italia, nr 214, 10 IX 1912](https://archive.org/details/19120910_214/page/n9) · IT  
    S. 5294, wykaz patentów rolniczych: „Zillmer Ferdinando, a Domslaff (Germania)”, wniosek z 13 IX 1911 r., nr rejestru 119841. — Odczyt ze skanu · XII 2026
 
 242. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 4, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) · DE  
-   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. — Odczyt ze skanu · XII 2026
 
 243. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
-   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. — Odczyt ze skanu · XII 2026
 
 244. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
-   S. XXIX, lista zamawiających: „Die Dorfschule zu Domslaff”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. XXIX, lista zamawiających: „Die Dorfschule zu Domslaff”. — Odczyt ze skanu · XII 2026
 
 245. [Das Marienburger Tresslerbuch der Jahre 1399–1409, wyd. E. Joachim, 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=515) · DE  
-   S. 499: Thyrman zu Thomasloff, sierpień 1408 roku. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 499: Thyrman zu Thomasloff, sierpień 1408 roku. — Odczyt ze skanu · XII 2026
+
+246. [Amtsblatt für den Regierungsbezirk Marienwerder, 1901](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=315) · DE  
+   S. 295: Retzlaff z Falkenwalde naczelnikiem okręgu urzędowego Krummensee, Klamroth z Domslaff zastępcą. — Odczyt ze skanu · XII 2026
+
+247. [„Württembergisches Wochenblatt für Landwirtschaft”, 1899](https://www.digitale-sammlungen.de/de/view/bsb12024429?page=32) · DE  
+   S. 38: wynik komisji, która sprawdziła zarzuty Bernstena. — Odczyt ze skanu · XII 2026
+
+248. [„Haus, Hof und Garten”, 1900](https://www.digitale-sammlungen.de/de/view/bsb12059011?page=350) · DE  
+   S. 350: masło z dominium Domslaff po 1,40 marki. — Odczyt ze skanu · XII 2026
+
+249. [„Sächsische landwirtschaftliche Zeitschrift”, 1893](https://www.digitale-sammlungen.de/de/view/bsb11662020?page=18) · DE  
+   S. 4: projekt statutu związku hodowców świń. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
