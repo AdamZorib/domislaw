@@ -197,6 +197,8 @@ W części opisowej tej samej książki Domisław stoi obok dóbr hamersztyński
 
 Jak królewska domena trafiła do hrabiego? Goldbeck wyjaśnia to kilka stron wcześniej. Po rozbiorze w zamku w Czarnem urządzono urząd królewskich dóbr. W 1787 roku król pruski oddał zamek i kilka miejscowości Unruhowi, bo dawny starosta potrafił dowieść, że kupił je za własne pieniądze. Czy dotyczyło to także Domisławia, książka nie mówi. [128](https://archive.org/details/10000859bsb/page/n192/mode/1up)
 
+Wróćmy do pytania o kościół. Mapa Schroettera, zmierzona w terenie w latach 1796–1802, ma w środku Domisławia znak kościoła. Taki sam jest przy Nadziejewie. Możliwe więc, że budynek jeszcze wtedy stał. Dwór leżał na wschodnim końcu wsi, a około kilometra na południe był folwark. Jego nazwę czytamy jako *Jaequatz*, ale nie mamy pewności. [323](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [Zobacz mapę nałożoną na dzisiejsze zdjęcie](https://adamzorib.github.io/czarne/okolica-1800.html#domislaw).
+
 Domisław Unruh miał osobno i wcześniej. Już 18 maja 1768 roku król pozwolił Wedelstedtom odstąpić mu wieś. [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm) Pruska lista właścicieli z 1774 roku też zapisuje ją jako jego dobra, trzynaście lat przed zwrotem zamku. Dawny starosta hamersztyński, hrabia von Unruh, miał wtedy 52 lata i mieszkał w Warszawie. Lista podaje przy nim imię Uhland. Opracowanie historyków gminy nazywa ostatniego starostę Aleksandrem. Aleksandrem jest też we wpisie z 1768 roku. Najpewniej chodzi o tego samego człowieka, ale skąd różnica imion, nie wiemy. [137](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27) [1](https://czarne.pl/solectwo-domislaw.html) [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm)
 
 ![Dobra hrabiego Unruha](assets/gold77.webp)
@@ -2557,6 +2559,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 322. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
    Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
+
+323. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
