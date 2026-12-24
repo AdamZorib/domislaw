@@ -920,6 +920,8 @@ Sprawa wróciła w grudniu. Ten sam właściciel miał też gorzelnię w Bińczu
 
 Program gminy rozróżnia m.in. cmentarz ewangelicki w owalnicy, kryptę za pałacem i cmentarz rodzinny w parku dworskim w Dolnym. W niemieckim opracowaniu opartym na karcie z czerwca 1990 roku mowa o miejscu za pałacem, przy strumieniu. Opisy nie są w pełni zgodne w kwestii rodzaju pochówków. Przy porównywaniu pomocne są numery działek z dokumentu z 2025 roku. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [51](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf#page=11)
 
+W 1990 roku na cmentarz trudno było wejść, tak zarósł czarnym bzem i jaśminowcem. Kwadratowy teren otaczał kamienny cokół z otoczaków. Leżały tam szczątki wielu nagrobków. Niektóre miały kształt pnia drzewa. Rosły dwie lipy, dwa jesiony i trzy świerki. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
+
 W 2002 roku proboszcz z Krzemieniewa chciał utworzyć kolejny cmentarz obok kościoła. Jan Radzikowski mówił dziennikarzowi o obawach związanych z pobliską studnią głębinową. W artykule jest też zdjęcie Ryszarda Borko pokazującego teren. Była to dyskusja nad pomysłem. [48](https://bibliotekacyfrowa.eu/Content/67392/PDF/74117.pdf#page=1)
 
 ![Dwór w Dolnym, pałac w Górnym](assets/plan11.jpg)
