@@ -122,6 +122,8 @@ Dobra trzymali wtedy dożywotnio Piotr Tuchołka, pisarz ziemski województwa po
 
 18 marca 1672 roku król potwierdził prawo do sołectwa we wsi „Domysław” Dawidowi Schniderowi i jego żonie Ewie. Jej nazwisko brzmiało chyba Sonnenborg. Pisarz zaliczył wieś do starostwa człuchowskiego, a nie do Czarnego. Mimo to chodzi najpewniej o nasz Domisław. [212](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2012/pages/PL_1_4_3-12_0135.htm)
 
+W 1749 roku Domisław był jedną z czterech filii Czarnego, obok Nadziejewa, Sokola i Łoży. Parafię prowadził Marcin Kazimierz Dega, kanonik z Kamienia. Miał więc pięć kościołów, a wikarego żadnego. Wytknął to arcybiskup Krzysztof Szembek, gdy objechał te strony. Kazał znaleźć pomocnika w dwa miesiące i odprawiać mszę w filiach także w zwykłe dni. [317](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) Czy do Domisławia zaczęto wtedy przyjeżdżać częściej, nie wiemy.
+
 Odrębność wsi widać też w lustracjach, czyli spisach dóbr królewskich. W 1565 roku Domisław należał do starostwa hamersztyńskiego razem z Czarnem, Nadziejewem, Falkenwalde i opustoszałą już Dembienitzą. W latach 1624 i 1765 zapisano go już osobno, jako wieś oddaną w wieczystą dzierżawę. Znamy te wpisy z niemieckiego opracowania z 1938 roku. [119](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n99/mode/1up) Dokumenty z królewskiej kancelarii mówią co innego. W 1621 roku wieś dostali na całe życie Zalewscy, a w 1635 roku Zalewski wziął ją w dzierżawę na dwadzieścia lat. W latach 1720–1768 na każdą znaną nam zmianę posiadacza musiał zgodzić się król. Skąd ta różnica, nie wiemy. [1](https://czarne.pl/solectwo-domislaw.html) [5](https://www.agad.gov.pl/inwentarze/4SumariuszMK182.pdf#page=6) [189](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0244.htm) [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm) W 1664 roku Domysław też opisano osobno. Tę dwudziestoletnią dzierżawę nazwano wtedy emfiteuzą i zapisano, że wygasła w 1655 roku. Może stąd wzięły się słowa o wieczystej dzierżawie, bo tak zwykle tłumaczy się emfiteuzę. [258](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [151](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_017_62_236492/page/n221/mode/1up) W rejestrze podatkowym z 1682 roku Domslaff stoi obok wsi szlacheckich. Autor opracowania uznał, że wieś była wtedy zapewne nadana komuś z łaski króla. [152](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) Komu, nie podał. W 1695 roku mieszkał tu Henryk Weyher, a od 1720 roku wieś przechodziła między Weyherami. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [189](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0244.htm) [188](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0040.htm)
 
 ## 1700–1800 · Krawcowa, która prowadziła szkołę
@@ -747,6 +749,8 @@ W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludno�
 
 W gminnym zarysie nazwa Domisław występuje już w 1946 roku. W urzędowym wykazie z 15 marca 1947 roku można ją znaleźć pod koniec prawej kolumny na drugiej stronie. Wykaz wojewódzki ogłoszony w Szczecinie 28 kwietnia podaje ją pod numerem 16. [136](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) W obu drukach obok nazwy stoi końcówka dopełniacza i przymiotnik *domisławski*. [36](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=2) [1](https://czarne.pl/solectwo-domislaw.html)
 
+Wcześniej po polsku pisano Domysław. Tak jest w skorowidzu do polskiej mapy wojskowej z 1920 roku. Osobny wiersz ma tam nawet stacja: Domysław Dw., czyli dworzec. [318](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) Dzisiejsza nazwa różni się od tamtej jedną literą.
+
 ![Domisław między Dominkiem a Grzmiącą](assets/nazwa.jpg)
 
 Monitor Polski, nr 37, poz. 297. Kolejność na stronie wynika z dawnych nazw niemieckich. [36](https://www.monitorpolski.gov.pl/M1947037000001.pdf#page=2)
@@ -827,7 +831,11 @@ W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powst
 
 Na 12 listopada 1967 roku zapowiedziano w PGR koncert. Miał przyjechać czterdziestoosobowy zespół uczniów Średniej Szkoły Muzycznej z Koszalina. Okazją była pięćdziesiąta rocznica rewolucji w Rosji. [273](https://bibliotekacyfrowa.eu/Content/66943/PDF/72774.pdf#page=4)
 
-W 1970 roku wieś liczyła 472 mieszkańców. W opisie lat siedemdziesiątych pojawiają się sklep Gminnej Spółdzielni, w skrócie GS, podstawówka, Międzykółkowa Baza Maszynowa i PGR z gorzelnią. Gospodarstwo państwowe użytkowało 947 hektarów, indywidualni rolnicy 497. W bazie wypożyczano sprzęt do uprawy i transportu. [1](https://czarne.pl/solectwo-domislaw.html)
+W 1970 roku wieś liczyła 472 mieszkańców. W opisie lat siedemdziesiątych pojawiają się sklep Gminnej Spółdzielni, w skrócie GS, podstawówka, Międzykółkowa Baza Maszynowa i PGR z gorzelnią. W bazie wypożyczano sprzęt do uprawy i transportu. [1](https://czarne.pl/solectwo-domislaw.html)
+
+Domisław był wtedy wsią rolników. Na 947 hektarów ziemi ornej gospodarze uprawiali w 1970 roku 497, czyli trochę więcej niż połowę. Pozostałe 450 hektarów należało do PGR i innych gospodarstw uspołecznionych. [319](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Gminny opis wpisał 947 hektarów samemu PGR. To pomyłka. W roczniku statystycznym powiatu jest to suma dla całej wsi.
+
+W żadnej innej wsi gromady Sierpowo rolnicy nie mieli tyle ziemi. Najlepszej, klasy III, było w Domisławiu 105 hektarów, z tego 43 u gospodarzy. Kółko rolnicze miało każde z czterech sołectw gromady. [319](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 W latach osiemdziesiątych gospodynie z Domisławia śpiewały w Pomorzankach, siedemnastoosobowym chórze z Czarnego. Haftowały spódnice i serdaki, a tekstów uczyły się przy pracy w polu. Na próby chodziły po obrządku. „To dla nas wielki zaszczyt, że ludzie klaszczą”, mówiła w 1985 roku Stefania Kręcigłowa z Domisławia. [306](https://bibliotekacyfrowa.eu/Content/3509/Image001.pdf#page=8)
 
@@ -1043,6 +1051,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1746** — Johann Gottfried Dittmer z Domisławia obywatelem Gdańska. [107](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft73.23588689/page/n127/mode/1up)
 
+**1749** — Domisław jest jedną z czterech filii parafii w Czarnem. [317](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec)
+
 **1751** — Uwolnienie rodziny Zalewskich z poddaństwa. [1](https://czarne.pl/solectwo-domislaw.html)
 
 **20 II 1762** — Ernst Teodor Weyher może odstąpić Domisław Wedelstedtom. [187](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0298.htm)
@@ -1252,6 +1262,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1970** — 472 mieszkańców. [1](https://czarne.pl/solectwo-domislaw.html)
 
 **lato 1970** — Przyszłe studentki słupskiej uczelni pracują w lesie i urządzają we wsi wieczór poezji. [300](https://bibliotekacyfrowa.eu/Content/70568/PDF/76743.pdf#page=3)
+
+**1970** — Rolnicy uprawiają w Domisławiu 497 z 947 hektarów ziemi ornej. [319](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 **29 IX 1971** — Uchwała o połączeniu gromad Sierpowo i Wyczechy. [37](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
@@ -2517,6 +2529,15 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 316. [Jan Korytkowski, Arcybiskupi gnieźnieńscy, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) · PL  
    Poznań 1888, s. 94–95. Dziesięciny arcybiskupa z lat 1510–1511. Domysław, 8 łanów. — Odczyt ze skanu · XII 2026
+
+317. [Georg Schwengel, Ad historiam ecclesiasticam Pomeraniae apparatus pauper](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) · PL  
+   Wyd. Toruń 1912–1915, po łacinie. S. 468–469: filie Czarnego w 1749 roku. S. 471–478: dekret arcybiskupa Krzysztofa Szembeka dla archidiakonatu kamieńskiego. — Odczyt ze skanu · XII 2026
+
+318. [Skorowidz polsko-niemiecki i niemiecko-polski miejscowości województwa pomorskiego i w. m. Gdańska](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) · PL  
+   Zakład Kartograficzny Dowództwa Okręgu Generalnego, Poznań 1920, s. 107. Domslaf: „Domysław, Domosław”. Dworzec: „Domysław Dw.” — Odczyt ze skanu · XII 2026
+
+319. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
+   Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 151: ziemia orna według wsi i klas w 1970 roku. S. 69–71 i 172: gromada Sierpowo. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
