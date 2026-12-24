@@ -725,6 +725,8 @@ Odprawa towarów na stacji miała dwa numery: 30 w sieci Domisławia i 130 w sie
 
 Według autorów historii gminy w październiku 1939 roku do Domisławia Dolnego skierowano 50 polskich jeńców Stalagu II B Hammerstein. Do 1942 roku mieli tu pracować jako jeńcy, potem jako robotnicy przymusowi. W latach 1942–1944 pracowało też 50 jeńców francuskich. W 1943 roku dołączyło 20 jugosłowiańskich. Autorzy wiążą odzyskanie wolności z lutym 1945 roku. [1](https://czarne.pl/solectwo-domislaw.html)
 
+Dokładny dzień podała po latach gazeta. W lutym 1970 roku „Głos Słupski” wydrukował kalendarz zajęcia miejscowości w 1945 roku. Domisław stoi w nim pod datą 25 lutego, a wieś miała zająć radziecka 19. Armia. Kalendarz ułożono na podstawie dwóch książek o wojnie. Redakcja uprzedziła, że daty w opisach bywają różne. [320](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
 Te grupy pracowały w różnych okresach. Nie sumujemy ich jako obsady jednego dnia. W dostępnych opisach nie ma imiennego wykazu ludzi skierowanych do Domisławia ani podstaw, by przypisać im konkretne stanowiska na kolei. [1](https://czarne.pl/solectwo-domislaw.html)
 
 ![Numer 130 w sieci Loosen](assets/telefon.webp)
@@ -850,6 +852,8 @@ Na 1969 rok zaplanowano w Domisławiu sklep z nawozami. Pomieszczenie dawało k�
 W kwietniu 1969 roku gazeta wydrukowała list młodego rolnika z Domisławia. Gospodarzył na 12 hektarach. Krowy i koń mu padły, dach obory był w bardzo złym stanie, a na nawozy i zwierzęta musiał wziąć pożyczkę. Prosił, żeby gromadzka rada w Sierpowie pomogła mu z podatkiem. Powiat odmówił. Przypomniał, że rok wcześniej umorzył mu 2725 złotych i dał ulgę po gradobiciu. Zgodził się tylko przesunąć termin pierwszej raty. Autor artykułu pytał, czy to wystarczy. [297](https://bibliotekacyfrowa.eu/Content/69760/PDF/74742.pdf#page=5)
 
 Na 7 października 1969 roku zapowiedziano w Domisławiu przerwę w prądzie, od siódmej do piętnastej. Podłączano nową stację transformatorową. Ogłoszenie osobno wymienia Domisław Wieś i Domisław Dworzec. [298](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4)
+
+W marcu 1985 roku gazeta wymieniła najlepszych rolników gminy za poprzedni rok. Teodor Miły z Domisławia był wśród trzech, którzy odstawili najwięcej mleka. Przy zbożu pochwalono Zbigniewa Gawina i Wiesława Lipińskiego. [321](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3342)
 
 W styczniu 1973 roku gazeta upomniała firmę ELWOD z Koszalina. Przez dwa miesiące nie odpowiadała na prośby mieszkańców Domisławia, żeby naprawić uszkodzony wodociąg. [303](https://bibliotekacyfrowa.eu/Content/71391/PDF/77485-0001.pdf#page=3)
 
@@ -1224,6 +1228,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1942** — Piętnastu abonentów w miejscowej sieci telefonicznej. [91](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
 
 **II 1945** — Według historii gminy pracujący tu jeńcy i robotnicy przymusowi odzyskują wolność. [1](https://czarne.pl/solectwo-domislaw.html)
+
+**25 II 1945** — Zajęcie wsi przez radziecką 19. Armię według kalendarza z „Głosu Słupskiego”. [320](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **I 1947** — Tartak w wykazie przedsiębiorstw przejmowanych przez państwo. [142](https://archive.org/details/jbc.bj.uj.edu.pl.0001_NDIGCZAS038538_106406080/page/n8/mode/1up)
 
@@ -2538,6 +2544,12 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 319. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
    Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 151: ziemia orna według wsi i klas w 1970 roku. S. 69–71 i 172: gromada Sierpowo. — Odczyt ze skanu · XII 2026
+
+320. [„Głos Słupski”, kalendarz zajęcia miejscowości w 1945 roku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   24 II 1970, nr 55, s. 5. Ułożony na podstawie książek Bolesława Dolaty i Edmunda Kosiarza. Domisław pod datą 25 lutego. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+321. [„Głos Pomorza”, o rolnikach indywidualnych w gminie Czarne](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3342) · PL  
+   18 III 1985, s. 8. Wyniki skupu za poprzedni rok. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
