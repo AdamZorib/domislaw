@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `na
 
 ## ok. 1400–1699 · Po ile groszy od włóki
 
-W 1570 roku poborca policzył w Domisławiu sześciu zagrodników. Trzech wpisał do rachunku po cztery grosze, trzech po dwa. Pod spodem dopisał sąsiednią wieś. W ten sposób zachowała się wiadomość, dokąd mieszkańcy Raciniewa chodzili do kościoła. [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
+W 1570 roku poborca policzył w Domisławiu sześciu zagrodników. Trzech wpisał do rachunku po cztery grosze, trzech po dwa. Pod spodem dopisał sąsiednią wieś. W ten sposób zachowała się wiadomość, dokąd mieszkańcy [Raciniewa](https://adamzorib.github.io/raciniewo/) chodzili do kościoła. [3](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=250)
 
 > **W tej kronice**Max Dörschlag w tczewskim spisie uczniówWypadek balonu przy majątkuKto kupił dobra w 1906 rokuPrzedszkole zakładowe i szkoła po wojnie
 
@@ -34,7 +34,7 @@ W pierwszej połowie XV wieku okolicę zniszczyła wojna. W 1433 roku kraj nis
 
 Kto brał wtedy dochody ze wsi? Mówią o tym krótkie wpisy w Metryce Koronnej, czyli w księgach królewskiej kancelarii. Król zapisywał komuś pieniądze na mieście lub wsi. Kto chciał przejąć takie dobra, musiał spłacić poprzednika. W czerwcu 1478 roku Czarne z młynem trzymał Jerzy Tworkowski. Kazimierz Jagiellończyk pozwolił wtedy Mikołajowi Kościeleckiemu wykupić od niego miasto. [171](http://agadd2.home.net.pl/metrykalia/MK/0014/PL_1_4_1-014_0024.html) Najpewniej do tego nie doszło, bo w 1484 roku król zapisał Tworkowskiemu na Czarnem 200 florenów. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up)
 
-3 maja 1499 roku Jan Olbracht pozwolił Kasprowi Knutowi wykupić z rąk Tworkowskiego miasto i trzy wsie: Domisław, Nadziejewo i Sokole. Wykup doszedł do skutku najpóźniej w czerwcu 1501 roku. Kasper zapłacił Tworkowskiemu 200 florenów, a król zapisał mu na mieście tę samą sumę. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) 15 czerwca 1502 roku król Aleksander oddał te dobra Kasprowi i jego bratu Piotrowi na całe życie, razem z Białym Borem. Wstawił się za nimi kardynał Fryderyk, brat króla. Nazwę pisano wtedy prawie tak jak dziś, *Domislaw*. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) [149](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
+3 maja 1499 roku Jan Olbracht pozwolił Kasprowi Knutowi wykupić z rąk Tworkowskiego miasto i trzy wsie: Domisław, [Nadziejewo](https://adamzorib.github.io/nadziejewo/) i Sokole. Wykup doszedł do skutku najpóźniej w czerwcu 1501 roku. Kasper zapłacił Tworkowskiemu 200 florenów, a król zapisał mu na mieście tę samą sumę. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) 15 czerwca 1502 roku król Aleksander oddał te dobra Kasprowi i jego bratu Piotrowi na całe życie, razem z Białym Borem. Wstawił się za nimi kardynał Fryderyk, brat króla. Nazwę pisano wtedy prawie tak jak dziś, *Domislaw*. [148](https://archive.org/details/matricularumreg02krakgoog/page/n192/mode/1up) [149](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
 Knutowie mogli te dobra stracić. W lutym 1503 roku zgodę na ich wykupienie dostał Piotr Górski, dzierżawca Człuchowa. Najpewniej jej nie wykorzystał, bo 9 grudnia 1504 roku Kasper nadal trzymał miasto i trzy wsie. Król dopisał mu na nich 100 florenów węgierskich za wierną służbę. [149](https://archive.org/details/matricularumreg00krakgoog/page/n90/mode/1up)
 
@@ -391,7 +391,7 @@ Gdzie stała szkoła, mapa z 1935 roku nie mówi. Przy rozstaju, na skraju wsi, 
 
 ### August Nitz i 54 uczniów
 
-Urodzony 28 listopada 1854 roku August Nitz kształcił się w seminarium nauczycielskim w Malborku. Przy nazwie seminarium widnieje rok 1876. W schematyzmie z 1887 roku jest jedynym nauczycielem jednoklasowej szkoły ewangelickiej w Domisławiu. Patronat sprawował miejscowy majątek. W opisie pojawia się również pastor Müller z Lędyczka. [15](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90) [16](https://poewangelicku.pl/przewodnik/de/schulen.html)
+Urodzony 28 listopada 1854 roku August Nitz kształcił się w seminarium nauczycielskim w Malborku. Przy nazwie seminarium widnieje rok 1876. W schematyzmie z 1887 roku jest jedynym nauczycielem jednoklasowej szkoły ewangelickiej w Domisławiu. Patronat sprawował miejscowy majątek. W opisie pojawia się również pastor Müller z [Lędyczka](https://adamzorib.github.io/ledyczek/). [15](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90) [16](https://poewangelicku.pl/przewodnik/de/schulen.html)
 
 W lipcu tego samego roku posada w Domisławiu była wolna. Kandydaci, ewangelicy, mieli zgłaszać się do inspektora Gernera w Debrznie. [314](https://bibliotekacyfrowa.eu/Content/84152/90120.pdf#page=2) Nitz najpewniej właśnie wtedy odchodził ze wsi. Jego syn Hugo urodził się tu niecałe trzy lata wcześniej.
 
@@ -541,13 +541,13 @@ Gminny program podaje, że w latach 1890–1918 między Górnym a Dolnym transpo
 
 ## 1900–1945 · Wspólna stacja kilku wsi
 
-Gdzie kończyła się droga do pociągu z Łoży i Wyczech? W obu hasłach leksykonu Meyersa podano Domslaff. Z Łoży cztery kilometry, z Wyczech nieco mniej. [26](https://www.meyersgaz.org/place/20095045) [27](https://www.meyersgaz.org/place/10549038)
+Gdzie kończyła się droga do pociągu z [Łoży](https://adamzorib.github.io/loza/) i [Wyczech](https://adamzorib.github.io/wyczechy/)? W obu hasłach leksykonu Meyersa podano Domslaff. Z Łoży cztery kilometry, z Wyczech nieco mniej. [26](https://www.meyersgaz.org/place/20095045) [27](https://www.meyersgaz.org/place/10549038)
 
 ![Z Łoży na kolej](assets/meyers.webp)
 
 Drugie hasło Loosen w leksykonie. W trzecim wierszu E 4 km Domslaff. [26](https://www.meyersgaz.org/place/20095045)
 
-W grudniu 1911 roku wydział prowincjonalny przyznał powiatowi człuchowskiemu 18 292 marki na przedłużenie szosy z Gockowa przez Wyczechy i Domisław do Krzemieniewa. Na mapie obie osie komunikacyjne spotykają się przy stacji. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up) [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
+W grudniu 1911 roku wydział prowincjonalny przyznał powiatowi człuchowskiemu 18 292 marki na przedłużenie szosy z [Gockowa](https://adamzorib.github.io/gockowo/) przez Wyczechy i Domisław do [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/). Na mapie obie osie komunikacyjne spotykają się przy stacji. [25](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_301_166463/page/n6/mode/1up) [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
 
 ![18 292 marki na szosę](assets/pr.jpg)
 
