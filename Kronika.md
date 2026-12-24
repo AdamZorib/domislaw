@@ -18,6 +18,8 @@ Sprawozdanie z 1828 r., koniec s. 82 i początek s. 83. Nazwa Domslaw w drugi
 
 Gminna historia wywodzi nazwę od imienia Domasław i sięga z początkami osady XIII stulecia. Datowane formy, jakie przytacza, są późniejsze. Około 1400 roku pojawia się *Domeslaw*, w latach 1414–1438 *Domislov*. Po 1466 roku wieś należała do starostwa hamersztyńskiego z siedzibą w dzisiejszym Czarnem. W Domisławiu Górnym zachował się układ owalnicy. Drogi otaczają wydłużony środek dawnej wsi. [1](https://czarne.pl/solectwo-domislaw.html) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35)
 
+Jeśli wieś istniała już w XIII wieku, podlegała najpewniej kasztelanowi ze Szczytna. Był to urzędnik pomorskiego księcia. Zakon odkupił jego okręg w 1312 roku. [322](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Dokumentów z tamtych czasów jest niewiele i żaden, który znamy, nie wymienia Domisławia. Zebraliśmy je na stronie [Zanim przyszli Krzyżacy](https://adamzorib.github.io/czarne/kasztelania.html).
+
 Z 1408 roku pochodzi jeszcze jeden zapis. W księdze wydatków podskarbiego krzyżackiego w Malborku, przy pobycie w Czarnem, wieś nazwano *Thomasloff*. Omówiło go szczecińskie czasopismo z 1901 roku. [71](https://archive.org/details/rcin.org.pl.WA303_9537_C14-1901-7_MGPGA_19509/page/n9/mode/1up)
 
 Sto lat później ktoś w Gnieźnie usłyszał nazwę całkiem po polsku. W spisie dziesięcin arcybiskupa z lat 1510–1511 stoi „Domysław, 8 łanów”. Na Pomorzu płacono po sześć groszy od łanu, więc cała wieś oddawała 48 groszy. [316](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) W 1565 roku uprawianych włók było już 36.
@@ -2552,6 +2554,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 321. [„Głos Pomorza”, o rolnikach indywidualnych w gminie Czarne](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3342) · PL  
    18 III 1985, s. 8. Wyniki skupu za poprzedni rok. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+322. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
+   Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
