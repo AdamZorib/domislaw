@@ -735,6 +735,8 @@ Odprawa towarów na stacji miała dwa numery: 30 w sieci Domisławia i 130 w sie
 
 Według autorów historii gminy w październiku 1939 roku do Domisławia Dolnego skierowano 50 polskich jeńców Stalagu II B Hammerstein. Do 1942 roku mieli tu pracować jako jeńcy, potem jako robotnicy przymusowi. W latach 1942–1944 pracowało też 50 jeńców francuskich. W 1943 roku dołączyło 20 jugosłowiańskich. Autorzy wiążą odzyskanie wolności z lutym 1945 roku. [1](https://czarne.pl/solectwo-domislaw.html)
 
+Jeńcy z okolicy spotykali się na stacji w Domisławiu. Francuz Jean Massé pracował w majątku w Sierpowie i odwoził tu plony. 1 listopada 1942 roku napisał do żony o czterdziestu wagonach ziemniaków, po piętnaście ton każdy. Na stacji spotykał innych jeńców. Jednego znał chyba ze swojej wsi. [Jego listy opisuje kronika Sierpowa](https://adamzorib.github.io/sierpowo/#masse). [328](http://stalag2b.free.fr/Masse.html) Zobacz też, [gdzie jeszcze pracowali jeńcy](https://adamzorib.github.io/czarne/jency.html).
+
 Dokładny dzień podała po latach gazeta. W lutym 1970 roku „Głos Słupski” wydrukował kalendarz zajęcia miejscowości w 1945 roku. Domisław stoi w nim pod datą 25 lutego, a wieś miała zająć radziecka 19. Armia. Kalendarz ułożono na podstawie dwóch książek o wojnie. Redakcja uprzedziła, że daty w opisach bywają różne. [320](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 Te grupy pracowały w różnych okresach. Nie sumujemy ich jako obsady jednego dnia. W dostępnych opisach nie ma imiennego wykazu ludzi skierowanych do Domisławia ani podstaw, by przypisać im konkretne stanowiska na kolei. [1](https://czarne.pl/solectwo-domislaw.html)
@@ -1242,6 +1244,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1939** — We wsi działa spółdzielcza kasa oszczędności i pożyczek. [270](https://archive.org/details/PommerschesAdressbuecher)
 
 **1942** — Piętnastu abonentów w miejscowej sieci telefonicznej. [91](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
+
+**1 XI 1942** — Jeniec z Sierpowa pisze o czterdziestu wagonach ziemniaków na stacji. [328](http://stalag2b.free.fr/Masse.html)
 
 **II 1945** — Według historii gminy pracujący tu jeńcy i robotnicy przymusowi odzyskują wolność. [1](https://czarne.pl/solectwo-domislaw.html)
 
@@ -2588,6 +2592,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 327. [„Der Kreis Schlochau”, Kilonia 1976, opis wsi](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) · DE  
    Książka dawnych mieszkańców powiatu, opracowanie Manfred Vollack i Heinrich Lemke, za stroną Heimatkreis Schlochau. Hasło Domslaff: sprzedaż majątku w 1927 roku i liczba osad. Rok danych najpewniej 1939. — Opracowanie wtórne · XII 2026
+
+328. [Jean Massé, listy i notes z niewoli, 1940–1945](http://stalag2b.free.fr/Masse.html) · FR  
+   List z 1 XI 1942 r. o ziemniakach ładowanych na stacji. Fragmenty opublikowała wnuczka jeńca na stronie o Stalagu II B. Po francusku. Odczyt ze strony internetowej. — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
