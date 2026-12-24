@@ -199,6 +199,8 @@ Jak królewska domena trafiła do hrabiego? Goldbeck wyjaśnia to kilka stron wc
 
 Wróćmy do pytania o kościół. Mapa Schroettera, zmierzona w terenie w latach 1796–1802, ma w środku Domisławia znak kościoła. Taki sam jest przy Nadziejewie. Możliwe więc, że budynek jeszcze wtedy stał. Dwór leżał na wschodnim końcu wsi, a około kilometra na południe był folwark. Jego nazwę czytamy jako *Jaequatz*, ale nie mamy pewności. [323](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [Zobacz mapę nałożoną na dzisiejsze zdjęcie](https://adamzorib.github.io/czarne/okolica-1800.html#domislaw).
 
+Następną dokładną mapę zaczęto mierzyć dopiero w 1874 roku. Znaku kościoła w Domisławiu już na niej nie ma. Sam brak niczego nie przesądza, bo arkusz pomija też kościoły w Bińczu i Raciniewie, które wtedy stały. [326](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz wieś na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#domislaw).
+
 Domisław Unruh miał osobno i wcześniej. Już 18 maja 1768 roku król pozwolił Wedelstedtom odstąpić mu wieś. [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm) Pruska lista właścicieli z 1774 roku też zapisuje ją jako jego dobra, trzynaście lat przed zwrotem zamku. Dawny starosta hamersztyński, hrabia von Unruh, miał wtedy 52 lata i mieszkał w Warszawie. Lista podaje przy nim imię Uhland. Opracowanie historyków gminy nazywa ostatniego starostę Aleksandrem. Aleksandrem jest też we wpisie z 1768 roku. Najpewniej chodzi o tego samego człowieka, ale skąd różnica imion, nie wiemy. [137](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/27) [1](https://czarne.pl/solectwo-domislaw.html) [184](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2032/pages/PL_1_4_3-32_0027.htm)
 
 ![Dobra hrabiego Unruha](assets/gold77.webp)
@@ -290,6 +292,8 @@ W maju 1841 roku G. Dörschlag podpisał w Domisławiu ogłoszenie o sprzeda�
 Pomaga tu wykaz dóbr rycerskich Prus z 1857 roku. Przy Domslaff stoi „Hr. Dörschlag (1855)”. Autor wyjaśnia, że rok po nazwisku oznacza czas osobistego posiadania. Ten Dörschlag był więc właścicielem najpewniej od 1855 roku. Nazwiska zebrano według stanu z początku 1856 roku, a dla dużej części dóbr późniejsze zmiany właścicieli uzupełniono. Dlaczego pod koniec 1857 roku z Domisławiem łączono Holder-Eggera, wciąż nie wiemy. Kto miał dobra tuż przed 1855 rokiem, wykaz nie podaje. [179](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) Nie wiemy też, kiedy i komu oddali Domisław Unruhowie.
 
 W czerwcu 1874 roku Dörschlag zdobył na wystawie w Człuchowie pierwszą nagrodę za bydło, a jego owca okazała się najlepszą w swojej klasie. W kwietniu 1881 roku z powodu choroby szukał dzierżawcy na osiemnaście lat. Opisał 929 hektarów, nową gorzelnię parową, młyn i stado owiec rambouillet. Do objęcia gospodarstwa potrzeba było 50 000 talarów. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77297514/page/n2/mode/1up) [76](https://archive.org/details/jbc.bj.uj.edu.pl.0155_NDIGCZAS042923_110113695/page/n3/mode/1up)
+
+Mapa sztabowa, do której teren mierzono w tym samym 1874 roku, pokazuje przy drodze między wsią a dworem wiatrak. Może to młyn, który Dörschlag wymieniał w ogłoszeniu o dzierżawie. W latach trzydziestych XX wieku już go tam nie było. [326](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg)
 
 W 1874 roku wyznaczono też urzędników stanu cywilnego. Gmina i dobra w Domisławiu trafiły do okręgu Krummensee, czyli Krzemieniewa. Urzędnikiem został baron von Ledebur z Breitenfelde, dzisiejszego Sierpowa. Jego zastępcą był Dörschlag, właściciel dóbr w Domisławiu i ich naczelnik. [193](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
@@ -1124,6 +1128,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1874** — Posiadłość w Domisławiu wśród sześciu majątków na sprzedaż. [92](https://archive.org/details/jbc.bj.uj.edu.pl.0190_NDIGCZAS040439_106756344/page/n4/mode/1up)
 
 **1874** — Dörschlag zastępcą urzędnika stanu cywilnego w okręgu Krummensee. [193](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
+
+**1874** — Wiatrak między wsią a dworem na mapie sztabowej. [326](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg)
 
 **1876** — Max Dörschlag z Domisławia trafia do szkoły w Tczewie. [54](https://kpbc.umk.pl/Content/217556/PDF/dirschau_programm_1902_330_002.pdf#page=15)
 
@@ -2574,6 +2580,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 325. [Wojciech Prussak, Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Debrzno (0200)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0200objasnienia.pdf) · PL  
    Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a i A. Rok wiercenia, głębokość i użytkownik każdej studni. — Odczyt ze skanu · XII 2026
+
+326. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · DE  
+   Pomiar pruskiego Sztabu Generalnego z 1874 roku, wydanie 1877, druk z 1917 roku z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
