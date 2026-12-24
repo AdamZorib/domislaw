@@ -839,6 +839,8 @@ Na 12 listopada 1967 roku zapowiedziano w PGR koncert. Miał przyjechać czterdz
 
 W 1970 roku wieś liczyła 472 mieszkańców. W opisie lat siedemdziesiątych pojawiają się sklep Gminnej Spółdzielni, w skrócie GS, podstawówka, Międzykółkowa Baza Maszynowa i PGR z gorzelnią. W bazie wypożyczano sprzęt do uprawy i transportu. [1](https://czarne.pl/solectwo-domislaw.html)
 
+To samo miejsce pokazuje mapa ze stanem na 1986 rok. Na wschodnim końcu Domisławia Górnego jest PGR „nasienno-hodowlany”, gorzelnia ze znakiem komina i silosy. Przy głównej ulicy podpisano szkołę. [324](https://www.geoportal.gov.pl/pl/dane/mapy/) [Co z tego zostało, widać na dzisiejszym zdjęciu](https://adamzorib.github.io/czarne/rok-1986.html#domislaw).
+
 Domisław był wtedy wsią rolników. Na 947 hektarów ziemi ornej gospodarze uprawiali w 1970 roku 497, czyli trochę więcej niż połowę. Pozostałe 450 hektarów należało do PGR i innych gospodarstw uspołecznionych. [319](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Gminny opis wpisał 947 hektarów samemu PGR. To pomyłka. W roczniku statystycznym powiatu jest to suma dla całej wsi.
 
 W żadnej innej wsi gromady Sierpowo rolnicy nie mieli tyle ziemi. Najlepszej, klasy III, było w Domisławiu 105 hektarów, z tego 43 u gospodarzy. Kółko rolnicze miało każde z czterech sołectw gromady. [319](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
@@ -973,6 +975,8 @@ Na początku 2025 roku było ich 310, na koniec 288. To różnica 22 osób w rej
 Spis powszechny z marca 2011 roku wykazał w Domisławiu 373 osoby: 184 mężczyzn i 189 kobiet. Spis liczy mieszkańców, a nie meldunki, więc obu liczb nie można zestawiać wprost. [176](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
 W Domisławiu Górnym starzeje się wodociąg. Raport za 2025 rok wymienia tę sieć jako przykład miejsca częstych awarii. Do wymiany jest około 1400 metrów rur. Projekt był gotowy, a budowę przewidywano na 2026 rok. [177](https://bip.czarne.pl/pobierz/13669)
+
+Najstarszą datowaną studnię dla wsi wywiercono w 1964 roku. Miała 75,5 metra. Następne powstały w 1973 i 1986 roku, a dwie dla zakładu rolnego Wyczechy w 1976 i 1987 roku. Woda stoi w nich około trzydziestu metrów pod ziemią. [325](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0200objasnienia.pdf)
 
 Kanalizację zaczęto budować w marcu 2010 roku właśnie w Domisławiu. Potem miały być Bińcze i Krzemieniewo. Zaplanowano 32 kilometry rur dla około 700 rodzin za ponad 6 milionów złotych. Prace miały się skończyć w sierpniu 2011 roku. [291](https://bibliotekacyfrowa.eu/Content/82622/89617.pdf#page=14)
 
@@ -1262,6 +1266,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IV 1961** — Gorzelnia PGR na liście zakładów przyjmujących zagrożone ziemniaki. [153](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116153/page/n5/mode/1up)
 
 **1 VIII 1962** — Zakaz polowań na dziki w nadleśnictwie Domisław. [154](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038477_106116201/page/n0/mode/1up)
+
+**1964** — Głęboka studnia dla wsi, 75,5 metra. [325](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0200objasnienia.pdf)
 
 **19 IV 1967** — Domisław wśród wsi wybranych do rozbudowy usług. [157](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
@@ -2562,6 +2568,12 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 323. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
    Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
+
+324. [Mapa topograficzna 1∶10 000, układ 1965, arkusz Czarne Południowe](https://www.geoportal.gov.pl/pl/dane/mapy/) · PL  
+   Główny Urząd Geodezji i Kartografii, stan na 1986 rok według skorowidza map. Oglądana w usłudze przeglądania Geoportalu. — Odczyt ze skanu · XII 2026
+
+325. [Wojciech Prussak, Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Debrzno (0200)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0200objasnienia.pdf) · PL  
+   Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a i A. Rok wiercenia, głębokość i użytkownik każdej studni. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
