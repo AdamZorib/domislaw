@@ -241,7 +241,7 @@ Na prawej stronie widnieje 250 mieszkańców. Wszyscy w rubryce ewangelików. [1
 
 ### Siedemnaście domów wśród trzydziestu siedmiu budynków
 
-W wierszu poświęconym Domisławiowi w podręczniku Jacobsona jest 37 budynków. W następnej rubryce z tej liczby wyodrębniono 17 mieszkalnych. Pozostałą dwudziestkę łatwo zamienić w nieistniejące domy, jeżeli patrzy się na liczby po oderwaniu ich od nagłówka tabeli. Dla całej miejscowości podano 250 osób, wszystkie wyznania ewangelickiego. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210)
+W wierszu poświęconym Domisławiowi w podręczniku Jacobsona jest 37 budynków. W następnej rubryce z tej liczby wyodrębniono 17 mieszkalnych. Pozostałą dwudziestkę łatwo zamienić w nieistniejące domy, jeżeli patrzy się na liczby po oderwaniu ich od nagłówka tabeli. Dla całej miejscowości podano 250 osób, wszystkie wyznania ewangelickiego. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210) W grudniu 1867 roku spis naliczył 237 osób, a cztery lata później 271, też w 17 domach. [329](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
 W 1885 roku wykazano już 18 zamieszkanych budynków. Na pierwszy rzut oka przybył jeden dom. Starsza książka podaje jednak liczbę budynków mieszkalnych, a spis pyta o faktycznie zamieszkane. Więcej o warunkach życia mówi rozłożenie rodzin między zabudowaniami w samej wsi i na terenie dóbr. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210) [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
@@ -1365,7 +1365,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1821 | 104 | Wieś, rok wydania słownika. Nie wiadomo, czy z folwarkiem. [129](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n299/mode/1up) |
 | 1848 | 50 | Osiem domów, rok wydania leksykonu Huhna. Liczba najpewniej niepełna. [138](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n1151/mode/1up) |
 | 1858 | 132 | Majątek i wieś, rok wydania książki. Liczba podejrzanie niska, może niepełna. [95](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
-| 1868 | 250 | Wieś i majątek, rok wydania książki. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210) |
+| przed 1867 | 250 | Wieś i majątek. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210) |
+| 1867 | 237 | 79 we wsi i 158 w dobrach. [329](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 271 | 17 domów. 83 we wsi i 188 w dobrach. [329](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 254 | 80 w gminie i 174 w dobrach. [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1890 | 360 | 81 w gminie i 279 w dobrach. [260](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
 | 1895 | 380 | 87 w gminie i 293 w dobrach. [315](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
@@ -2597,6 +2599,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 328. [Jean Massé, listy i notes z niewoli, 1940–1945](http://stalag2b.free.fr/Masse.html) · FR  
    List z 1 XI 1942 r. o ziemniakach ładowanych na stacji. Fragmenty opublikowała wnuczka jeńca na stronie o Stalagu II B. Po francusku. Odczyt ze strony internetowej. — Strona internetowa · XII 2026
+
+329. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   Königliches Statistisches Bureau, Berlin 1874. S. 484–485, nr 22, i s. 486–487, nr 110 „Domslaf”: wieś 83 osoby, dobra 188, razem 17 domów; w 1867 roku 79 i 158 osób. Dobra stoją na obrazie 500. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
