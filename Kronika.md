@@ -377,9 +377,9 @@ W książce z 1890 roku jest tabela, która podaje, ile osób z każdej gminy i 
 
 Autor książki, Karl Kaerger, porównał te liczby z dochodem z ziemi. Wyszło mu, że wyjeżdżano głównie z gmin biednych. Domisław do tej reguły nie pasował. Dochód z ziemi w przeliczeniu na mieszkańca był tu najwyższy w całym powiecie, 35,6 marki, a mimo to wyjeżdżał co dwudziesty człowiek. Dlaczego, książka nie wyjaśnia. W tak małej gminie wystarczała do tego jedna rodzina. Jak wyglądała sama praca, opisujemy w [Kronice Krzemieniewa](https://adamzorib.github.io/krzemieniewo/#saksy). [256](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
-## 1887–1900 · Dzieci przy rozstaju, podróżni przy torach
+## 1887–1900 · Dzieci w ławkach, podróżni przy torach
 
-Na dawnej mapie wystarczy znaleźć dwie litery „Sch.” i pójść wzrokiem na północ. Po drodze mija się folwark. Kreskę drogi przecina pod skosem kolej. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
+Gdzie stała szkoła, mapa z 1935 roku nie mówi. Przy rozstaju, na skraju wsi, widać litery „Sch.”, ale legenda tłumaczy je jako *Scheune*, stodoła. Dworzec znaleźć łatwo. Droga prowadzi do niego na północ, obok folwarku. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
 
 ### August Nitz i 54 uczniów
 
@@ -701,9 +701,9 @@ Według historii gminy w 1910 roku stanęła nowa szkoła. 1 maja 1927 roku uczy
 
 Strona 71, nr 81. Przy słowie Domslaff odszukaj kolumny 9, 10 i 11. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
-![Szkoła, wieś, folwark i dworzec](assets/mapa.webp)
+![Wieś, folwark i dworzec](assets/mapa.webp)
 
-Arkusz Ruthenberg 2368, fragment. U góry Bf. Domslaff, na dole Sch. i Gut. Numerowane punkty znajdziesz na mapie poniżej. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
+Arkusz Ruthenberg 2368, fragment. U góry dworzec, czyli Bf. Domslaff, na dole majątek, czyli Gut. Numerowane punkty znajdziesz na mapie poniżej. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
 
 ### Piętnaście telefonów i numer 130
 
@@ -1518,6 +1518,8 @@ Dla badań nad majątkiem osobna sygnatura **55/907/0/3.2.2.3.5/12744**. W tytul
 
 ## Mapa okolicy
 
+[Mapa i dzisiejsze zdjęcie lotnicze w jednym kadrze, z suwakiem →](https://adamzorib.github.io/czarne/wtedy-i-dzis.html#domislaw)
+
 ### Domisław (Domslaff)
 
 Tu spotykają się dwie drogi przez historię okolicy. Na linii z Chojnic do Szczecinka znajduje się stacja. Z południa na północ biegnie droga od wsi przez folwark do torów. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg) [21](https://jbc.bj.uj.edu.pl/Content/520751/NDIGCZAS023658_77463258.pdf#page=8)
@@ -1552,9 +1554,9 @@ Kroniki okolicy
 
 Wybierz numer albo nazwę. Bok dużego kwadratu siatki to kilometr w terenie. Numery wskazują okolicę znaków. Nie wyznaczają przebiegu kolejki gospodarczej.
 
-### Szkoła przy rozstaju (Sch. · Schule)
+### Stodoła przy rozstaju (Sch. · Scheune)
 
-Odszukaj skrót Sch. po lewej stronie szosy. Droga od szkoły prowadzi ku zabudowaniom wsi. Arkusz pokazuje sytuację po budowie szkoły odnotowanej w 1910 roku.
+Odszukaj skrót Sch. po lewej stronie szosy. Do grudnia 2026 roku czytaliśmy go w tej kronice jako szkołę. To był błąd. Legenda arkusza podaje *Scheune*, stodoła, a szkoła w Biernatce jest na tej samej mapie podpisana całym słowem *Schule*. Gdzie stała szkoła z 1910 roku, nadal nie wiemy.
 
 ### Majątek na skraju wsi (Gut)
 
