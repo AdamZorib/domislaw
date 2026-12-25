@@ -1179,11 +1179,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 XII 1895** — Spis: 87 osób w gminie i 293 w dobrach, z tego 68 na folwarku. [315](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
+**6 VII 1897** — Adam Janta-Połczyński broni w „Dzienniku Poznańskim” zarzutów Bernstena wobec ubezpieczycieli. [262](https://polona.pl/preview/630463fd-5a8b-4167-a8bc-e77783027378)
+
 **2 IX 1897** — Majątek ogłasza sprzedaż zboża z wysyłką z Czarnego. [19](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_205_264719/page/n7/mode/1up)
 
 **1 XII 1897** — Otwarcie przystanku dla ładunków wagonowych. [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528781/page/n4/mode/1up)
-
-**6 VII 1897** — Adam Janta-Połczyński broni w „Dzienniku Poznańskim” zarzutów Bernstena wobec ubezpieczycieli. [262](https://polona.pl/preview/630463fd-5a8b-4167-a8bc-e77783027378)
 
 **1 I 1898** — Początek ruchu podróżnych i bagażu. [81](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528844/page/n5/mode/1up)
 
