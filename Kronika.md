@@ -948,6 +948,12 @@ W 1993 roku mieszkańcy wyczekiwali robót melioracyjnych. Informacja o Domis�
 
 W maju 1999 roku prasa opisała losy pasieki z Debrzna. Mieczysław Kaszuba przywiózł pszczoły na pożytek w pobliżu pól. „Głos Pomorza” pisał o stratach w siedemdziesięciu rodzinach pszczelich. Pszczelarz podejrzewał związek z pracami polowymi. Przedstawiciel gospodarstwa zakwestionował tę wersję. W opublikowanym materiale nie ma wyniku badania rozstrzygającego spór. Został w nim za to obraz wędrownej pasieki i współzależności gospodarujących na tej samej ziemi ludzi. [69](https://bibliotekacyfrowa.eu/Content/13660/8207-0001.pdf#page=1)
 
+### Pociągi miały zniknąć w grudniu
+
+W lipcu 2004 roku urząd marszałkowski w Szczecinie zapowiadał likwidację linii z Chojnic do Szczecinka. Od grudnia pociągów mogło nie być także w Domisławiu. [354](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78242) Co mówili o tym mieszkańcy sąsiednich wsi, opisuje kronika [Bińcza](https://adamzorib.github.io/bincze/).
+
+Pociągi zostały, ale niepewność trwała. W marcu 2006 roku pociągi na tej linii miały w nowym rozkładzie znak, że mogą zostać zlikwidowane. Na debacie w Człuchowie przewodniczący sejmiku Piotr Stanke gwarantował, że linia będzie utrzymana. [355](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81575) W rozkładzie z grudnia 2008 roku pociągi do Szczecinka stawały w Domisławiu między innymi o 5.51, 7.03 i 16.38. [365](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589)
+
 ### Sadza z gorzelni
 
 Jesienią 2006 roku mieszkańcy skarżyli się na komin gorzelni. W oknach zakładano siatki, a dzieci wracały z piaskownicy czarne od sadzy. Trudno było wysuszyć pranie. Komin nie dymił tylko w maju i czerwcu. Radny Krzysztof Mróz pytał o niego na sesjach rady. Właściciel tłumaczył, że była awaria, dokumenty ma w porządku, a w kotłowni pali słomą. Burmistrz zapowiedział, że zawiadomi inspektorat ochrony środowiska. [282](https://bibliotekacyfrowa.eu/Content/81639/89251.pdf#page=4)
@@ -986,7 +992,11 @@ Domisław grał w tenisa stołowego. W listopadzie 2000 roku na turnieju w Człu
 
 Jesienią 2006 roku stół stanął w odnowionej świetlicy. Do turnieju zgłosiło się dwudziestu zawodników, w tym dwie kobiety. Wygrał Mariusz Pogarzeff. [285](https://bibliotekacyfrowa.eu/Content/81637/89249.pdf#page=14)
 
-Drużyna Czarni Domisław grała w czwartej lidze wojewódzkiej. W styczniu 2009 roku miała za sobą jedenaście meczów i 22 punkty, czyli komplet. Mecze u siebie rozgrywała w hali Zespołu Szkół w Czarnem. [286](https://bibliotekacyfrowa.eu/Content/82324/89552.pdf#page=15) Czy awansowała do trzeciej ligi, nie wiemy.
+Domisław miał też drużynę ligową, Czarnych. Za 2006 rok wyróżniono ją w powiecie za dobre wyniki w czwartej lidze i za popularyzowanie tenisa stołowego. [356](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82046) Jesienią 2007 roku Czarni pokonali w Czarnem ZSP Bytów 10:1 i prowadzili w swojej grupie. [357](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82269) Potem przegrali w Bytowie z drużyną „Jedynki” 6:10 i spadli na drugie miejsce. [358](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82270)
+
+W styczniu 2008 roku zaczęli grać o wejście do trzeciej ligi. Czekało ich dwanaście meczów. [360](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82492) W lutym wygrali z Kmiecinem 10:6, a potem jeszcze jeden mecz 10:0. [361](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82496) Wiosną do zera pokonali też Redę i drużynę ze Straszyna. [362](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82501) [363](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82503) Zostało spotkanie w Kmiecinie, wyznaczone na 19 kwietnia. Od niego zależał układ tabeli. [363](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82503) Wyniku nie znaleźliśmy. Awansu najpewniej nie było, bo w listopadzie 2008 roku gazeta nadal pisała o drużynie czwartoligowej. [364](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82586)
+
+W następnym sezonie drużyna nadal grała w czwartej lidze wojewódzkiej. W styczniu 2009 roku miała za sobą jedenaście meczów i 22 punkty, czyli komplet. Mecze u siebie rozgrywała w hali Zespołu Szkół w Czarnem. [286](https://bibliotekacyfrowa.eu/Content/82324/89552.pdf#page=15) W marcu 2010 roku gazeta wspomniała o zawodniku, który grał w czwartoligowych Czarnych. [368](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82616) Wiadomości o awansie do trzeciej ligi nie znaleźliśmy.
 
 ### Świetlica i cztery mieszkania
 
@@ -1026,7 +1036,11 @@ W Domisławiu Górnym starzeje się wodociąg. Raport za 2025 rok wymienia tę s
 
 Najstarszą datowaną studnię dla wsi wywiercono w 1964 roku. Miała 75,5 metra. Następne powstały w 1973 i 1986 roku, a dwie dla zakładu rolnego Wyczechy w 1976 i 1987 roku. Woda stoi w nich około trzydziestu metrów pod ziemią. [325](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0200objasnienia.pdf)
 
-Kanalizację zaczęto budować w marcu 2010 roku właśnie w Domisławiu. Potem miały być Bińcze i Krzemieniewo. Zaplanowano 32 kilometry rur dla około 700 rodzin za ponad 6 milionów złotych. Prace miały się skończyć w sierpniu 2011 roku. [291](https://bibliotekacyfrowa.eu/Content/82622/89617.pdf#page=14)
+W grudniu 2008 roku koło Domisławia, [Kijna](https://adamzorib.github.io/kijno/), Sierpowa, Biernatki i Raciniewa miało stanąć nawet pięćdziesiąt wiatraków. [366](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591) Rok później gazeta napisała, że w ostatnich miesiącach temat ucichł. [367](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471)
+
+Kanalizację Domisławia gazeta nazwała „sztandarową inwestycją” gminy na 2008 rok. Wstępnie liczono ponad 2,5 miliona złotych. Tak drogo, bo trzeba było ułożyć rurociąg do [Wyczech](https://adamzorib.github.io/wyczechy/), długi na pięć albo sześć kilometrów. [359](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82479) W grudniu tego roku burmistrz ogłosił, że gmina dostała na kanalizację unijne pieniądze. [365](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589) Roboty opóźniły się jeszcze przez zmiany w przepisach o ochronie środowiska. [291](https://bibliotekacyfrowa.eu/Content/82622/89617.pdf#page=14)
+
+Kanalizację zaczęto budować w marcu 2010 roku właśnie w Domisławiu. Potem miały być Bińcze i Krzemieniewo. Zaplanowano 32 kilometry rur dla około 700 rodzin za ponad 6 milionów złotych. Prace miały się skończyć w sierpniu 2011 roku. [291](https://bibliotekacyfrowa.eu/Content/82622/89617.pdf#page=14)
 
 Zimą kłopotem bywa droga. W grudniu 2010 roku dyrektor powiatowych dróg wspominał, że na odcinku z Czarnego przez Krzemieniewo do Domisławia zaspy miewały półtora metra. [292](https://bibliotekacyfrowa.eu/Content/82663/89826.pdf#page=3)
 
@@ -1387,6 +1401,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 2002** — Zwycięstwo w turnieju sołectw. [49](https://bibliotekacyfrowa.eu/Content/67406/mPDF/74138-0001.pdf#page=8)
 
+**VII 2004** — Zapowiedź likwidacji pociągów z Chojnic do Szczecinka, także w Domisławiu. Linia przetrwała. [354](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78242)
+
 **2005** — Świetlica w trakcie remontu. [180](https://bip.czarne.pl/dokumenty/2096)
 
 **28 I 2005** — Stefania Bona, najstarsza mieszkanka gminy, świętuje w Domisławiu 95. urodziny. [275](https://bibliotekacyfrowa.eu/Content/81767/89154.pdf#page=2)
@@ -1394,6 +1410,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 2006** — Otwarcie wyremontowanej świetlicy i turniej siedmiu wsi. Domisław zajmuje trzecie miejsce. [277](https://bibliotekacyfrowa.eu/Content/81625/89237.pdf#page=4)
 
 **27 X 2006** — Mieszkańcy skarżą się w gazecie na sadzę z komina gorzelni. [282](https://bibliotekacyfrowa.eu/Content/81639/89251.pdf#page=4)
+
+**I–IV 2008** — Czarni Domisław grają o wejście do trzeciej ligi tenisa stołowego. [360](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82492)
 
 **23 I 2009** — Tenisiści stołowi Czarnych Domisław wygrywają w czwartej lidze jedenaście meczów z rzędu. [286](https://bibliotekacyfrowa.eu/Content/82324/89552.pdf#page=15)
 
@@ -2728,6 +2746,51 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 353. [„Der Gesellige”, Grudziądz, nr 289, 10 XII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_289_232330/page/n2) · DE  
    Wiadomość z Człuchowa z 8 grudnia: uczniowie zimowej szkoły rolniczej oglądają majątek. W gazecie nazwa „Dernslaff”, a właściciel „Bernstein”. — Odczyt ze skanu · XII 2026
+
+354. [„Dziennik Człuchowski”, Chcemy pociągu](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78242) · PL  
+   30 VII 2004, nr 31, s. 1 i 3. Zapowiedź likwidacji linii Chojnice–Szczecinek. — Tekst rozpoznany maszynowo · XII 2026
+
+355. [„Dziennik Człuchowski”, debata o linii Chojnice–Szczecinek](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81575) · PL  
+   24 III 2006, s. 3. Obietnica przewodniczącego sejmiku województwa. — Tekst rozpoznany maszynowo · XII 2026
+
+356. [„Dziennik Człuchowski”, sportowcy i trenerzy powiatu 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82046) · PL  
+   30 III 2007, s. 18. Wyróżnienie dla drużyny Czarni Domisław. — Tekst rozpoznany maszynowo · XII 2026
+
+357. [„Dziennik Człuchowski”, Czarni rozgromili bytowian](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82269) · PL  
+   9 XI 2007, s. 14. Mecz czwartej ligi tenisa stołowego. — Tekst rozpoznany maszynowo · XII 2026
+
+358. [„Dziennik Człuchowski”, Czarni ulegli](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82270) · PL  
+   16 XI 2007, s. 14. Porażka drużyny z Domisławia w Bytowie. — Tekst rozpoznany maszynowo · XII 2026
+
+359. [„Dziennik Człuchowski”, inwestycje gminy Czarne](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82479) · PL  
+   11 I 2008, s. 5. Kanalizacja Domisławia w planach na 2008 rok. — Tekst rozpoznany maszynowo · XII 2026
+
+360. [„Dziennik Człuchowski”, baraże o trzecią ligę tenisa stołowego](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82492) · PL  
+   1 II 2008, s. 15. Pierwszy z dwunastu meczów Czarnych Domisław. — Tekst rozpoznany maszynowo · XII 2026
+
+361. [„Dziennik Człuchowski”, IV liga tenisa. Zwycięstwo](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82496) · PL  
+   29 II 2008, s. 10. Dwa wygrane mecze w Czarnem. — Tekst rozpoznany maszynowo · XII 2026
+
+362. [„Dziennik Człuchowski”, Czarni Domisław pokonali Redę](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82501) · PL  
+   4 IV 2008, s. 11. Wynik 10:0. — Tekst rozpoznany maszynowo · XII 2026
+
+363. [„Dziennik Człuchowski”, mecz Czarnych Domisław w Kmiecinie](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82503) · PL  
+   18 IV 2008, nr 16, s. 15. Zapowiedź meczu, od którego zależał układ tabeli. — Tekst rozpoznany maszynowo · XII 2026
+
+364. [„Dziennik Człuchowski”, turniej tenisa stołowego w Człuchowie](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82586) · PL  
+   21 XI 2008, s. 15. Podpis o czwartoligowej drużynie z Domisławia. — Tekst rozpoznany maszynowo · XII 2026
+
+365. [„Dziennik Człuchowski”, połowa kadencji burmistrza Czarnego i rozkład jazdy](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82589) · PL  
+   12 XII 2008, s. 3 i 6. Unijne pieniądze na kanalizację. Odjazdy pociągów z Człuchowa. — Tekst rozpoznany maszynowo · XII 2026
+
+366. [„Dziennik Człuchowski”, Przyjdzie z wiatrem](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591) · PL  
+   24 XII 2008, nr 52, s. 4. Wiatraki w okolicach Domisławia i czterech innych wsi. — Tekst rozpoznany maszynowo · XII 2026
+
+367. [„Dziennik Człuchowski”, Wiatraki zakręcą się u nas](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) · PL  
+   31 XII 2009, nr 53, s. 6. Gdzie firmy chcą stawiać elektrownie wiatrowe. — Tekst rozpoznany maszynowo · XII 2026
+
+368. [„Dziennik Człuchowski”, doroczne turnieje tenisa stołowego](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82616) · PL  
+   5 III 2010, nr 9, s. 14. Wzmianka o zawodniku czwartoligowych Czarnych Domisław. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
