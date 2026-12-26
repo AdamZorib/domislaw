@@ -589,7 +589,7 @@ Plan sieci elektrowni Lottin nad Gwdą, według stanu z 1 lipca 1906 roku, nie 
 
 ### Następca tronu wsiada na konia
 
-W piątek 13 września 1912 roku o wpół do ósmej rano następca tronu Wilhelm wyjechał samochodem z poligonu pod Czarnem. W Domisławiu przesiadł się na konia i poprowadził swój pułk huzarów na manewry pod Biskupnicę. Wcześniejsze dni spędził w kwaterze, przeziębiony. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1/mode/1up)
+W piątek 13 września 1912 roku o wpół do ósmej rano następca tronu Wilhelm wyjechał samochodem z poligonu pod Czarnem. W Domisławiu przesiadł się na konia i poprowadził swój pułk huzarów na manewry pod Biskupnicę. Od kilku dni był przeziębiony i po ćwiczeniach nie wychodził z kwatery. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716/page/n1/mode/1up)
 
 ### Mleczarz, który pisał z wojska
 
