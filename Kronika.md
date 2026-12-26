@@ -289,15 +289,15 @@ Najwcześniejszy znany ślad Dörschlaga prowadzi do Stralsundu. W styczniu 184
 
 W maju 1841 roku G. Dörschlag podpisał w Domisławiu ogłoszenie o sprzedaży innego majątku, Gemel. W listopadzie 1857 roku w gdańskim hotelu zatrzymał się właściciel dóbr Holder-Egger, przy którym zapisano Domslaff. Sześć lat później ojcem syna urodzonego we wsi był C. Dörschlag. To on najpewniej jest także ojcem Maxa. Nie wiemy, jak dzielili się własnością ludzie wymienieni w 1841 i 1857 roku. [72](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67174907/page/n7/mode/1up) [74](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67603561/page/n2/mode/1up) [73](https://archive.org/details/jbc.bj.uj.edu.pl.0453_NDIGCZAS041932_112228105/page/n7/mode/1up)
 
-Pomaga tu wykaz dóbr rycerskich Prus z 1857 roku. Przy Domslaff stoi „Hr. Dörschlag (1855)”. Autor wyjaśnia, że rok po nazwisku oznacza czas osobistego posiadania. Ten Dörschlag był więc właścicielem najpewniej od 1855 roku. Nazwiska zebrano według stanu z początku 1856 roku, a dla dużej części dóbr późniejsze zmiany właścicieli uzupełniono. Dlaczego pod koniec 1857 roku z Domisławiem łączono Holder-Eggera, wciąż nie wiemy. Kto miał dobra tuż przed 1855 rokiem, wykaz nie podaje. [179](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) Nie wiemy też, kiedy i komu oddali Domisław Unruhowie.
+Pomaga tu wykaz dóbr rycerskich Prus z 1857 roku. Przy Domslaff stoi „Hr. Dörschlag (1855)”. Autor wyjaśnia, że rok po nazwisku oznacza czas osobistego posiadania. Ten Dörschlag był więc właścicielem najpewniej od 1855 roku. Miał na imię Carl. W czerwcu tego roku berlińska gazeta podała wiadomość o jego zaręczynach z Elfriede Otto z Breitenfelde, dzisiejszego Sierpowa. [348](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OGW56ZM2N22X373TFTJEXSGTKKWZDNDK?issuepage=4) Nazwiska zebrano według stanu z początku 1856 roku, a dla dużej części dóbr późniejsze zmiany właścicieli uzupełniono. Dlaczego pod koniec 1857 roku z Domisławiem łączono Holder-Eggera, wciąż nie wiemy. Kto miał dobra tuż przed 1855 rokiem, wykaz nie podaje. [179](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) Nie wiemy też, kiedy i komu oddali Domisław Unruhowie.
 
-W czerwcu 1874 roku Dörschlag zdobył na wystawie w Człuchowie pierwszą nagrodę za bydło, a jego owca okazała się najlepszą w swojej klasie. W kwietniu 1881 roku z powodu choroby szukał dzierżawcy na osiemnaście lat. Opisał 929 hektarów, nową gorzelnię parową, młyn i stado owiec rambouillet. Do objęcia gospodarstwa potrzeba było 50 000 talarów. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77297514/page/n2/mode/1up) [76](https://archive.org/details/jbc.bj.uj.edu.pl.0155_NDIGCZAS042923_110113695/page/n3/mode/1up)
+Pod koniec 1872 roku Dörschlag wystawił na licytację około 400 mórg sosnowego lasu. [330](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZO6EWS25RNQM7KUL3LHMUOOBIT5ZH76S?issuepage=10) W czerwcu 1874 roku zdobył na wystawie w Człuchowie pierwszą nagrodę za bydło, a jego owca okazała się najlepszą w swojej klasie. W kwietniu 1881 roku z powodu choroby szukał dzierżawcy na osiemnaście lat. Opisał 929 hektarów, nową gorzelnię parową, młyn i stado owiec rambouillet. Do objęcia gospodarstwa potrzeba było 50 000 talarów. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77297514/page/n2/mode/1up) [76](https://archive.org/details/jbc.bj.uj.edu.pl.0155_NDIGCZAS042923_110113695/page/n3/mode/1up)
 
 Mapa sztabowa, do której teren mierzono w tym samym 1874 roku, pokazuje przy drodze między wsią a dworem wiatrak. Może to młyn, który Dörschlag wymieniał w ogłoszeniu o dzierżawie. W latach trzydziestych XX wieku już go tam nie było. [326](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg)
 
 W 1874 roku wyznaczono też urzędników stanu cywilnego. Gmina i dobra w Domisławiu trafiły do okręgu Krummensee, czyli Krzemieniewa. Urzędnikiem został baron von Ledebur z Breitenfelde, dzisiejszego Sierpowa. Jego zastępcą był Dörschlag, właściciel dóbr w Domisławiu i ich naczelnik. [193](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
-Dörschlagów było stać na kuracje. W czerwcu 1869 roku do uzdrowiska Bad Kissingen w Bawarii przyjechała Elfride Dörschlag z Domisławia z córeczką. To najpewniej żona właściciela. Na liście gości tuż za nią jest Agnes Dörschlag, właścicielka dóbr z Pomorza Przedniego. [229](https://archive.org/details/bub_gb_2flDAAAAcAAJ/page/n128)
+Dörschlagów było stać na kuracje. W czerwcu 1869 roku do uzdrowiska Bad Kissingen w Bawarii przyjechała Elfride Dörschlag z Domisławia z córeczką. To żona właściciela, z domu Otto. [349](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3DUB3QIRBABNWX7RAFYRVGGPGIE4AGFV?issuepage=7) Na liście gości tuż za nią jest Agnes Dörschlag, właścicielka dóbr z Pomorza Przedniego. [229](https://archive.org/details/bub_gb_2flDAAAAcAAJ/page/n128)
 
 Agnes Dörschlag wyszła za mąż 24 lipca 1877 roku w Domisławiu. Panem młodym był Georg von Hertzberg z Bahrenbusch. [227](https://www.digitale-sammlungen.de/de/view/bsb11352273?page=119)
 
@@ -519,6 +519,12 @@ Dziewięć lat później, 13 września 1911 roku złożono we Włoszech wniosek 
 
 Wiosną 1901 roku Bernsten stracił pieniądze przez człowieka, któremu ufał bez zastrzeżeń. Dał rachmistrzowi Grohemu 1500 marek w banknotach do wysłania władzom w Kwidzynie. Grohe zaniósł list na dworzec i zniknął. Bernsten zapytał telegraficznie, czy przesyłka dotarła. Dotarła. Pod wieczór przyszła druga depesza. W kopercie były tylko skrawki papieru. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520490/page/n1/mode/1up)
 
+5 października 1901 roku na folwarku spłonął murowany dom. Mieszkało w nim osiem rodzin robotników. Uratowały tylko trochę rzeczy, a straciły dobytek wart około 6000 marek. Duże straty miał też majątek. Wiatr był silny i ogień zagrażał całemu podwórzu, ale udało się go ugasić. Skąd się wziął, nie wiedziano. [331](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YV3M7ON4EFSMSPDVDFN7O7XQ6FV46Y7V?issuepage=11)
+
+30 czerwca 1902 roku o wpół do jedenastej na stacji wysiadł pruski minister rolnictwa von Podbielski. Bernsten pokazał mu pola, bydło i świnie. Minister bardzo je chwalił. O wpół do trzeciej pojechał dalej, do Lotynia. [332](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LS4VEZ5Q5K6N4CJ6BR4ZVM6O734D2NE4?issuepage=2) Inna gazeta napisała, że był tu tylko godzinę. [333](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N2IS54IXQAMBAWCMHNBQSBHDSAXB653H?issuepage=2)
+
+Nie każdemu ta podróż się podobała. W sierpniu pewien rolnik napisał do gazety, że Lotyń i Domisław mają najlepszą ziemię w swoich powiatach. Minister powinien pojechać tam, gdzie są same piaski, a do kolei i szosy jest osiemnaście kilometrów. [350](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7EM4NW74DJMJSJJ5WDV5BUBGSE6IUONG?issuepage=9)
+
 11 kwietnia 1903 roku wieczorem na przystanku w Domisławiu przetaczano pociąg towarowy. Zderzaki przygniotły hamulcowego Schmidta ze Szczecinka. Czy przeżył, gazeta nie wiedziała. [210](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_088_164252/page/n2/mode/1up)
 
 Latem 1901 roku sąd w Pile skazał na miesiąc więzienia Ernsta Hoffmanna, dwudziestodwuletniego pracownika biurowego. Do 15 czerwca 1901 roku miał on posadę w majątku. Potem mieszkał w pilskim hotelu, podawał się za prawnika i kandydata na oficera i nie płacił rachunków. Z innym zakończeniem odszedł ze służby dawny karbowy Panknin. Karbowy pilnował robotników w majątku. W 1899 roku dostał państwową odznakę honorową. [113](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520679/page/n1/mode/1up) [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1899_180_160946/page/n4/mode/1up)
@@ -571,7 +577,17 @@ Dzień wypadku podała gazeta z Gdańska. Według korespondencji z Człuchowa 
 
 ### Komu bank sprzedał dobra
 
-Katalog archiwum w Pile wymienia akta zakupu majątku z lat 1903–1904. Dwa lata później pojawia się wiadomość, która podaje obie strony sprzedaży. Według korespondencji z Człuchowa datowanej na 12 czerwca 1906 roku berliński Landbank sprzedał dobra Domslaff. Gazeta w Bydgoszczy opublikowała tę wiadomość dwa dni później. [23](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=36&_Seria_delta=100&_Seria_id_serii=486248&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3)
+Katalog archiwum w Pile wymienia akta zakupu majątku z lat 1903–1904. Kto chciał wtedy kupić Domisław, nie wiemy. Właściciel zmienił się dopiero w 1905 roku. [23](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=36&_Seria_delta=100&_Seria_id_serii=486248&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+Jesienią 1905 roku Domisław kupił od Bernstena berliński Landbank, bank, który handlował ziemią. Było to około 3580 mórg z gorzelnią. Bernstenowi bank sprzedał majątek Koselwitz na Górnym Śląsku, około 3400 mórg. To dzisiejsze Kozłowice koło Gorzowa Śląskiego. Gazety pisały o tym na początku listopada. [334](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FYGR3FOUPHHWRLBVYSOJWU3CDUM7DYM?issuepage=13)
+
+![Bank kupuje Domisław](assets/bank05.webp)
+
+Berlińska gazeta z 5 listopada 1905 roku. Landbank kupuje Domisław, a Bernstenowi sprzedaje Koselwitz na Górnym Śląsku. [334](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FYGR3FOUPHHWRLBVYSOJWU3CDUM7DYM?issuepage=13)
+
+Bank szukał kupca. W marcu 1906 roku ogłaszał, że jest tu chlew na 600 świń, nowoczesna gorzelnia i mleczarnia na 3000 litrów mleka dziennie. Dwór i folwark można było kupić osobno. [335](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SYLJV3N2YDH6R6PKV6HO4UDBIGH3LLVX?issuepage=8)
+
+W czerwcu kupiec się znalazł. Według korespondencji z Człuchowa datowanej na 12 czerwca 1906 roku berliński Landbank sprzedał dobra Domslaff. Gazeta w Bydgoszczy opublikowała tę wiadomość dwa dni później. [23](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=36&_Seria_delta=100&_Seria_id_serii=486248&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3)
 
 Nabywcą był Gustav Schreiber z Montwy w powiecie strzeleńskim, zapisanym w druku jako *Kreis Strelno*. Areał określono na około 875 hektarów. Na skanie trzeba przeczytać także początek następnej kolumny. Kto poprzestanie na dolnym brzegu strony, dowie się o sprzedaży i nazwie banku, ale straci nazwisko właściciela i powierzchnię. [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3)
 
@@ -583,7 +599,9 @@ Koniec drugiej szpalty. Pod nagłówkiem Besitzwechsel widnieją nazwy Landbank 
 
 Początek trzeciej szpalty. Dwa wiersze kończą zdanie o sprzedaży dóbr Gustavowi Schreiberowi. [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3)
 
-Jeszcze w 1903 roku właścicielem był Max Bernsten. Bank nabył więc dobra między 1903 a 1906 rokiem, a dokładną datę mogą przynieść akta z Piły. Schreiber lub jego następcy nie utrzymali majątku długo. W grudniu 1917 roku Domisław wymieniono wśród dóbr powiatu, które w ostatnim czasie zmieniły właściciela. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html) [23](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=36&_Seria_delta=100&_Seria_id_serii=486248&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3) [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1/mode/1up) [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35)
+Schreiber miał majątek długo, choć najpewniej próbował go sprzedać. W marcu 1912 roku ogłosił w gazecie z Halle, że ma na sprzedaż dobra w Prusach Zachodnich: około 3500 mórg i wspaniały pałac w starym parku. Chciał dwóch milionów marek. [336](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7XPOKSEQP6MNW6SVQJMN4K2OXBMYCD7W?issuepage=3) Nazwy nie podał, ale wielkość pasuje do Domisławia.
+
+W grudniu 1917 roku gazeta wymieniła Domisław wśród dóbr, które w ostatnim czasie zmieniły właściciela. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1/mode/1up) Głównego majątku to najpewniej nie dotyczyło. W lutym 1918 roku Schreiber sprzedawał stąd kilka tysięcy cetnarów sadzeniaków. [346](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UW7C4HWJN666FYBUIMDNSD2YJ3IQXTEZ?issuepage=11) Jako właściciel dóbr podpisywał się jeszcze jesienią 1920 roku. [340](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C4GRMAIO54BZOKYI2TAIZQRG6X7VU3UI?issuepage=14) Może chodziło o część ziemi albo o drugi, mniejszy majątek we wsi.
 
 Plan sieci elektrowni Lottin nad Gwdą, według stanu z 1 lipca 1906 roku, nie pokazuje w Domisławiu transformatora. Miały je między innymi Nadziejewo i Bińcze. To nie dowodzi, że prądu nie było we wsi później. [126](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up)
 
@@ -687,11 +705,29 @@ S. 18. Dwanaście zamieszkanych budynków, 19 gospodarstw domowych, 122 osoby, w
 
 S. 20. W spisie z 1925 roku 269 osób, z tego 238 ewangelików i 31 katolików. Pod tabelą dopisano dworzec jako osobne miejsce zamieszkania. [28](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
+### Majątek po drugiej stronie granicy
+
+Po pierwszej wojnie światowej Domisław został w Niemczech, a Kujawy znalazły się w Polsce. Schreiber miał ziemię po obu stronach nowej granicy. W powiecie inowrocławskim należało do niego 1400 mórg, dobrych pod buraki. W październiku 1920 roku szukał kogoś, kto da mu za nie majątek w Niemczech. [340](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C4GRMAIO54BZOKYI2TAIZQRG6X7VU3UI?issuepage=14) Czy się zamienił, nie wiemy. W tym samym miesiącu zaręczyła się jego najstarsza córka. Narzeczony, Hermann Udo Meyer, był oficerem artylerii. [351](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AS6BVATHOES5CS67PP5EZF3V2TWBLNWJ?issuepage=4) W grudniu 1923 roku Hermann Meyer z Domisławia ogłosił narodziny syna. [352](https://www.deutsche-digitale-bibliothek.de/newspaper/item/36DFUASUMEGXYK2VXWBI2535273MHBD4?issuepage=4) To najpewniej ten sam człowiek.
+
+Obok dworu był we wsi drugi duży majątek. Jesienią 1912 roku gazeta podała, że Randow sprzedał tu około 600 mórg Marquardtowi z [Debrzna](https://adamzorib.github.io/debrzno/). Dostał 262 000 marek. [337](https://www.deutsche-digitale-bibliothek.de/newspaper/item/56IHLVN6PM77VOJR5XUACDAFO3FICE7N?issuepage=10) W 1919 roku właścicielem 570 mórg był Schumann, a pół roku później sam pisał o 600 morgach. [347](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FOUC2RJL3MYTO5TGAXO5ZE4PUURPKET2?issuepage=4) Najpewniej to ta sama ziemia. Czy dawniej należała do Klamrothów, nie wiemy. Schumann szukał ucznia, który chciał poznać pracę na roli. Uczeń miał mu płacić 100 marek miesięcznie za naukę i jedzenie i przywieźć własną pościel i bieliznę. [339](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IGXQN2YABFRYJOUIA655ZAOTPMWRFWJX?issuepage=4) Jeszcze w 1939 roku urzędowa lista wymieniała wjazd do majątku Schumanna. [255](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=169)
+
+W lipcu 1919 roku ogłaszał się także Holzrichter. Potrzebował czterech młodych ludzi do żniw. Mieli być silni i mieć narodowe poglądy. Obiecywał mieszkanie, dobre jedzenie i od 40 do 60 marek kieszonkowego, zależnie od pracy. [338](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTF3J4XSOFK4I425IRCTATV7LMMJKWLM?issuepage=4) Według gminy rok później dwór w Dolnym zbudował Holzenbach. Czy to ten sam człowiek, a nazwisko ktoś przekręcił, nie wiemy.
+
 ### Czterdzieści trzy nowe gospodarstwa
 
 Skok z 391 do 487 mieszkańców w osiem lat ma prawdopodobne wyjaśnienie. W 1928 roku spółka osadnicza Grenzmarksiedlung z Piły podzieliła majątek o powierzchni 923 hektarów na 43 gospodarstwa. Rok później powstała tu samodzielna gmina ewangelicka. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.50.6860238/page/n6/mode/1up) [29](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [31](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=607)
 
-Trochę inne liczby podaje książka dawnych mieszkańców powiatu, wydana w Kilonii w 1976 roku. Według niej majątek sprzedano spółce osadniczej już w 1927 roku i powstały 42 nowe gospodarstwa. Odtąd ziemię mieli tu głównie średni i więksi gospodarze. Cała gmina liczyła 1585 hektarów. [327](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland)
+Trochę inne liczby podaje książka dawnych mieszkańców powiatu, wydana w Kilonii w 1976 roku. Według niej majątek sprzedano spółce osadniczej już w 1927 roku i powstały 42 nowe gospodarstwa. Odtąd ziemię mieli tu głównie średni i więksi gospodarze. Cała gmina liczyła 1585 hektarów. [327](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland)
+
+Osadników szukano daleko stąd. W kwietniu 1928 roku gazeta z Buchau w Szwabii zapraszała katolików do Domisławia. Czekały na nich 22 miejsca. Zwykłe gospodarstwo miało mieć od 15 do 20 hektarów. Planowano też mniejsze działki dla rzemieślników i robotników. W nowym domu miały być co najmniej cztery pokoje i kuchnia. Autor pisał, że można tu założyć „własną szwabską wieś”. [341](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QCMVEUXMS4ZISZULFTQJAW7FU5YYFUCC?issuepage=3) W maju podobna wiadomość ukazała się w Westfalii. Tam mowa była o 36 gospodarstwach. [342](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M7MUHDNUUT7J3QAYF7RKTOUFEE3JV5TL?issuepage=3) Dlaczego liczby się różnią, nie wiemy.
+
+Kto w końcu przyjechał? W marcu 1930 roku osadnicy napisali do ministra rolnictwa, że większość z nich straciła swoje gospodarstwa na wschodzie. [345](https://www.deutsche-digitale-bibliothek.de/newspaper/item/34AYQ7JXWGTVBNDEHS3MM7ALZ3QDEPKX?issuepage=3) Chodziło najpewniej o ziemie, które po wojnie przypadły Polsce. Czy przyjechał też ktoś ze Szwabii albo z Westfalii, nie wiemy.
+
+![„Siedlungsstellen an Katholiken”](assets/szwabia28.webp)
+
+Po polsku: gospodarstwa dla katolików. Gazeta z Buchau w Szwabii z 3 kwietnia 1928 roku. Nazwa Domslaff jest w trzecim i siódmym wierszu. [341](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QCMVEUXMS4ZISZULFTQJAW7FU5YYFUCC?issuepage=3)
+
+Na początek trzeba było wpłacić co najmniej 6000 marek. Na zwierzęta i narzędzia potrzebował osadnik jeszcze 4600 albo 5000 marek. Potem co roku spłacał ziemię. W kwietniu gazeta pisała średnio o 20 markach od morgi, [341](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QCMVEUXMS4ZISZULFTQJAW7FU5YYFUCC?issuepage=3) w maju o 20,50. [342](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M7MUHDNUUT7J3QAYF7RKTOUFEE3JV5TL?issuepage=3) W listopadzie gazeta ze Stuttgartu podała już tylko 13 marek i trzy pierwsze lata bez opłat. Pisała jednak o wszystkich osiedlach spółki, nie tylko o Domisławiu. [343](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GW4RY67V3ECHTF6UTEJ3Z3MMJZ2VRFLF?issuepage=1) Tutaj trzech lat bez opłat najpewniej nie było. W marcu 1930 roku osadnicy pisali, że pracują od roku, a renta jest już do zapłaty. [345](https://www.deutsche-digitale-bibliothek.de/newspaper/item/34AYQ7JXWGTVBNDEHS3MM7ALZ3QDEPKX?issuepage=3)
 
 Ewangelicy mieli też we wsi kaplicę. W 1930 roku firma Schilling z Apoldy odlała dla niej dwa dzwony z brązu. Większy ważył około 150 kilogramów, mniejszy 85. Wisiały na osobnym rusztowaniu obok kaplicy. Dzwoniono na nabożeństwa, śluby i pogrzeby. Spis dzwonów, który o tym mówi, wydrukowano w 1942 roku. [269](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108) Gdzie stała kaplica i kiedy zniknęła, jeszcze nie wiemy. Dzisiejszą kaplicę świętej Katarzyny zbudowano dopiero w latach 1990–1991.
 
@@ -699,7 +735,7 @@ Ewangelicy mieli też we wsi kaplicę. W 1930 roku firma Schilling z Apoldy odla
 
 Zestawienie z grudnia 1931 r. Domslaff otwiera listę majątków podzielonych w 1928 roku. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.50.6860238/page/n6/mode/1up)
 
-Osadnicy szybko znaleźli się w kłopotach. W marcu 1930 roku skarżyli się w gazecie, że gospodarstwo o powierzchni 56 mórg musi co roku oddać 1300 marek renty, 300 podatku i 200 ubezpieczenia, a na nawozy wydać kolejny tysiąc. Zbiory warte były niespełna 2000. Część przestała płacić. Spółka pozwała ich i jesienią 1931 roku sąd w Pile nakazał spłatę wraz z odsetkami. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS012491_1930_062/page/n2/mode/1up) [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.43.17177580/page/n7/mode/1up)
+Osadnicy szybko znaleźli się w kłopotach. W marcu 1930 roku skarżyli się w gazecie, że gospodarstwo o powierzchni 56 mórg musi co roku oddać 1300 marek renty, 300 podatku i 200 ubezpieczenia, a na nawozy wydać kolejny tysiąc. Z tego rachunku wychodzi około 23 marek renty od morgi, więcej, niż zapowiadały gazety w 1928 roku. Zbiory warte były niespełna 2000. Część przestała płacić. Spółka pozwała ich i jesienią 1931 roku sąd w Pile nakazał spłatę wraz z odsetkami. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS012491_1930_062/page/n2/mode/1up) [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.43.17177580/page/n7/mode/1up)
 
 O osadnikach mówiono nawet w Reichstagu. 25 czerwca 1930 roku komunistyczny poseł Putz opowiedział, że był w Bińczu i Domisławiu, dwóch „wzorcowych osiedlach” założonych latem 1929 roku. Osadnikom obiecano ziemię dobrą pod koniczynę i łąki koszone dwa razy w roku. Zastali, jak mówił, lotny piasek i pokrzywy. Rentę zapowiedziano na 14,10 marki za morgę, a w umowie miało być 17,80. Putz atakował rząd, więc jego słowa trzeba czytać ostrożnie. Skargę na wysokie renty znamy jednak także z gazety. [224](https://www.digitale-sammlungen.de/de/view/bsb00000112?page=575) [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS012491_1930_062/page/n2/mode/1up)
 
@@ -721,7 +757,7 @@ Od 1 marca 1928 roku z Domisławiem mógł się połączyć telefonicznie nawet 
 
 W książce telefonicznej z 1942 roku Domisław ma własną sieć i piętnastu abonentów. Są wśród nich urząd parafii ewangelickiej, gospoda Alberta Schachta, burmistrz i rolnik Paul Stahlke oraz Löscher, gospodarz na resztówce, czyli na tym, co zostało z podzielonego majątku. Kilka numerów należało do sąsiednich miejscowości, od Sierpowa po Krzemieniewo. [91](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
 
-W 1939 roku wieś miała własną kasę oszczędności i pożyczek. Była spółdzielnią, więc należała do swoich członków. Z sześciu takich kas i banków w naszej okolicy pozostałe działały w Czarnem, Olszanowie, Gwieździnie, Rzeczenicy i Krępsku. [270](https://archive.org/details/PommerschesAdressbuecher)
+Wieś miała własną kasę oszczędności i pożyczek. Statut uchwalono 17 marca 1929 roku. Kasa miała przyjmować oszczędności i pożyczać pieniądze, kupować dla rolników potrzebne towary i sprzedawać ich plony. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GKFWA5SNMCFJ6TQMZOGJ5LV4ILADDUUZ?issuepage=19) Była spółdzielnią, więc należała do swoich członków. Działała jeszcze w 1939 roku. Z sześciu takich kas i banków w naszej okolicy pozostałe działały w Czarnem, Olszanowie, Gwieździnie, Rzeczenicy i Krępsku. [270](https://archive.org/details/PommerschesAdressbuecher)
 
 Pod numerem 27 zapisano *Landjahrlager*. [91](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up) Tak nazywano obozy, do których państwo nazistowskie wysyłało młodzież po szkole na kilka miesięcy pracy na wsi i politycznego wychowania. Ilu młodych ludzi przebywało w Domisławiu i w którym budynku, na razie nie wiadomo.
 
@@ -1131,6 +1167,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1871** — Ewangelicy z Domisławia na stałe przy kościele w Sierpowie. [191](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=638)
 
+**3 XII 1872** — Zapowiedziana licytacja około 400 mórg lasu. [330](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZO6EWS25RNQM7KUL3LHMUOOBIT5ZH76S?issuepage=10)
+
 **VII 1874** — Posiadłość w Domisławiu wśród sześciu majątków na sprzedaż. [92](https://archive.org/details/jbc.bj.uj.edu.pl.0190_NDIGCZAS040439_106756344/page/n4/mode/1up)
 
 **1874** — Dörschlag zastępcą urzędnika stanu cywilnego w okręgu Krummensee. [193](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
@@ -1201,7 +1239,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IV 1901** — Rachmistrz majątku ucieka z 1500 markami. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520490/page/n1/mode/1up)
 
+**5 X 1901** — Pożar domu ośmiu rodzin robotników. [331](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YV3M7ON4EFSMSPDVDFN7O7XQ6FV46Y7V?issuepage=11)
+
+**30 VI 1902** — Minister rolnictwa ogląda majątek Bernstena. [332](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LS4VEZ5Q5K6N4CJ6BR4ZVM6O734D2NE4?issuepage=2)
+
 **1903–1904** — Daty akt dotyczących zakupu dóbr w Domisławiu. [23](https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=36&_Seria_delta=100&_Seria_id_serii=486248&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal)
+
+**XI 1905** — Gazety piszą, że berliński Landbank kupił Domisław od Bernstena. [334](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FYGR3FOUPHHWRLBVYSOJWU3CDUM7DYM?issuepage=13)
 
 **14 VI 1906** — Prasa donosi o sprzedaży majątku Gustavowi Schreiberowi. [56](https://kpbc.umk.pl/Content/276784/Publikacja-117884.pdf#page=3)
 
@@ -1225,13 +1269,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1920** — Dwór w Domisławiu Dolnym. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35)
 
+**X 1920** — Schreiber chce zamienić majątek na Kujawach na majątek w Niemczech. [340](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C4GRMAIO54BZOKYI2TAIZQRG6X7VU3UI?issuepage=14)
+
 **1927** — 41 uczniów według spisu szkolnego. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
 **1928** — Podział dóbr na 43 gospodarstwa osadnicze. [88](https://archive.org/details/dlibra.bibliotekaelblaska.pl.50.6860238/page/n6/mode/1up)
 
 **1 III 1928** — Do Domisławia można zadzwonić z Krakowa. [250](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS001737_1928_058/page/n12/mode/1up)
 
+**IV 1928** — Gazeta ze Szwabii zaprasza osadników. [341](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QCMVEUXMS4ZISZULFTQJAW7FU5YYFUCC?issuepage=3)
+
 **1929** — Samodzielna gmina ewangelicka. [31](https://westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=607)
+
+**17 III 1929** — Statut kasy oszczędności i pożyczek. [344](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GKFWA5SNMCFJ6TQMZOGJ5LV4ILADDUUZ?issuepage=19)
 
 **1930** — Dwa dzwony z Apoldy dla kaplicy ewangelickiej. [269](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108)
 
@@ -2602,6 +2652,75 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 329. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
    Königliches Statistisches Bureau, Berlin 1874. S. 484–485, nr 22, i s. 486–487, nr 110 „Domslaf”: wieś 83 osoby, dobra 188, razem 17 domów; w 1867 roku 79 i 158 osób. Dobra stoją na obrazie 500. — Odczyt ze skanu · XII 2026
+
+330. [Berliner Börsen-Zeitung, 15 XI 1872](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ZO6EWS25RNQM7KUL3LHMUOOBIT5ZH76S?issuepage=10) · DE  
+   S. 10, ogłoszenie C. Dörschlaga: licytacja około 400 mórg sosnowego lasu 3 grudnia. — Odczyt ze skanu · XII 2026
+
+331. [Deutsche Tageszeitung, 7 X 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YV3M7ON4EFSMSPDVDFN7O7XQ6FV46Y7V?issuepage=11) · DE  
+   S. 11: pożar domu robotników na folwarku. — Odczyt ze skanu · XII 2026
+
+332. [Berliner Neueste Nachrichten, 1 VII 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LS4VEZ5Q5K6N4CJ6BR4ZVM6O734D2NE4?issuepage=2) · DE  
+   S. 2: minister rolnictwa von Podbielski w Domisławiu 30 czerwca. Nazwisko Bernstena wydrukowano z błędem. — Odczyt ze skanu · XII 2026
+
+333. [Der Tag, Berlin, 1 VII 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/N2IS54IXQAMBAWCMHNBQSBHDSAXB653H?issuepage=2) · DE  
+   S. 2: ta sama wizyta ministra, według tej gazety trwała godzinę. — Tekst rozpoznany maszynowo · XII 2026
+
+334. [Berliner Börsen-Zeitung, 5 XI 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7FYGR3FOUPHHWRLBVYSOJWU3CDUM7DYM?issuepage=13) · DE  
+   S. 13: Landbank kupuje Domslaff od Maxa Bernstena i sprzedaje mu majątek Koselwitz. — Odczyt ze skanu · XII 2026
+
+335. [Deutsche Tageszeitung, 7 III 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SYLJV3N2YDH6R6PKV6HO4UDBIGH3LLVX?issuepage=8) · DE  
+   S. 8: ogłoszenie Landbanku, który sprzedaje Domslaff. Opis pól i budynków. — Odczyt ze skanu · XII 2026
+
+336. [Saale-Zeitung, Halle, 28 III 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7XPOKSEQP6MNW6SVQJMN4K2OXBMYCD7W?issuepage=3) · DE  
+   S. 3, drugi dodatek: ogłoszenie G. Schreibera z Domslaff: majątek w Prusach Zachodnich z pałacem, dwa miliony marek. — Tekst rozpoznany maszynowo · XII 2026
+
+337. [Deutsche Tageszeitung, 24 XI 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/56IHLVN6PM77VOJR5XUACDAFO3FICE7N?issuepage=10) · DE  
+   S. 10: Randow sprzedaje około 600 mórg w Domslaff Marquardtowi z Pr. Friedland. — Odczyt ze skanu · XII 2026
+
+338. [Deutsche Tageszeitung, 26 VII 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UTF3J4XSOFK4I425IRCTATV7LMMJKWLM?issuepage=4) · DE  
+   S. 4: Holzrichter, właściciel dóbr w Domslaff, szuka czterech młodych ludzi do żniw. — Odczyt ze skanu · XII 2026
+
+339. [Deutsche Tageszeitung, 16 X 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IGXQN2YABFRYJOUIA655ZAOTPMWRFWJX?issuepage=4) · DE  
+   S. 4: Schumann z Domslaff szuka ucznia do gospodarstwa, które ma 570 mórg. — Odczyt ze skanu · XII 2026
+
+340. [Deutsche Tageszeitung, 17 X 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/C4GRMAIO54BZOKYI2TAIZQRG6X7VU3UI?issuepage=14) · DE  
+   S. 14: G. Schreiber z Domslaff chce zamienić majątek na Kujawach na majątek w Niemczech. — Odczyt ze skanu · XII 2026
+
+341. [Buchauer Zeitung, 3 IV 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QCMVEUXMS4ZISZULFTQJAW7FU5YYFUCC?issuepage=3) · DE  
+   S. 3: gospodarstwa dla katolickich osadników w Domslaff. Zachęta do założenia tu szwabskiej wsi. — Odczyt ze skanu · XII 2026
+
+342. [Bürener Zeitung, 12 V 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M7MUHDNUUT7J3QAYF7RKTOUFEE3JV5TL?issuepage=3) · DE  
+   S. 3: 36 gospodarstw w Domslaff dla osadników z powiatu Büren w Westfalii. Warunki, ziemia, odległości. — Odczyt ze skanu · XII 2026
+
+343. [Stuttgarter neues Tagblatt, 2 XI 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GW4RY67V3ECHTF6UTEJ3Z3MMJZ2VRFLF?issuepage=1) · DE  
+   S. 1: artykuł o prowincji Grenzmark. Warunki spółki „Grenzmark-Siedlung” dla wszystkich osiedli, wśród nich Domslaff. — Odczyt ze skanu · XII 2026
+
+344. [Deutscher Reichsanzeiger, 1 VI 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GKFWA5SNMCFJ6TQMZOGJ5LV4ILADDUUZ?issuepage=19) · DE  
+   S. 19, rejestr spółdzielni sądu w Czarnem: kasa oszczędności i pożyczek w Domslaff, statut z 17 marca 1929 roku. — Odczyt ze skanu · XII 2026
+
+345. [Beckumer Volks-Zeitung, 12 III 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/34AYQ7JXWGTVBNDEHS3MM7ALZ3QDEPKX?issuepage=3) · DE  
+   S. 3: list osadników z Domslaff do pruskiego ministra rolnictwa. Piszą, skąd pochodzą i ile muszą płacić. — Tekst rozpoznany maszynowo · XII 2026
+
+346. [Deutsche Tageszeitung, 23 II 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UW7C4HWJN666FYBUIMDNSD2YJ3IQXTEZ?issuepage=11) · DE  
+   S. 11: Schreiber, dobra Domslaff, ma na sprzedaż 5–6 tysięcy cetnarów sadzeniaków odmiany „Silesia”. — Tekst rozpoznany maszynowo · XII 2026
+
+347. [Deutsche Tageszeitung, 31 III 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FOUC2RJL3MYTO5TGAXO5ZE4PUURPKET2?issuepage=4) · DE  
+   S. 4: Schumann z Domslaff znowu szuka ucznia. Tym razem pisze, że majątek ma 600 mórg. — Tekst rozpoznany maszynowo · XII 2026
+
+348. [National-Zeitung, Berlin, 1 VI 1855](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OGW56ZM2N22X373TFTJEXSGTKKWZDNDK?issuepage=4) · DE  
+   S. 4: zaręczyny Elfriede Otto z Breitenfelde i Carla Doerschlaga z Domslaff. — Odczyt ze skanu · XII 2026
+
+349. [Berlinische Nachrichten, 25 IX 1863](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3DUB3QIRBABNWX7RAFYRVGGPGIE4AGFV?issuepage=7) · DE  
+   S. 7: C. Dörschlag z Domslaff ogłasza narodziny syna. Żona Elfriede, z domu Otto. — Tekst rozpoznany maszynowo · XII 2026
+
+350. [Deutsche Tageszeitung, 9 VIII 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7EM4NW74DJMJSJJ5WDV5BUBGSE6IUONG?issuepage=9) · DE  
+   S. 9: list rolnika o podróży ministra. Wymienia Lottin i Domslaff. — Tekst rozpoznany maszynowo · XII 2026
+
+351. [Deutsche Tageszeitung, 19 X 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AS6BVATHOES5CS67PP5EZF3V2TWBLNWJ?issuepage=4) · DE  
+   S. 4: zaręczyny najstarszej córki Gustava Schreibera z Hermannem Udo Meyerem. — Tekst rozpoznany maszynowo · XII 2026
+
+352. [Berliner Börsen-Zeitung, 8 XII 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/36DFUASUMEGXYK2VXWBI2535273MHBD4?issuepage=4) · DE  
+   Narodziny syna Hermanna Meyera z Domslaff. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
