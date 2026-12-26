@@ -1443,7 +1443,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1821 | 104 | Wieś, rok wydania słownika. Nie wiadomo, czy z folwarkiem. [129](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n299/mode/1up) |
 | 1848 | 50 | Osiem domów, rok wydania leksykonu Huhna. Liczba najpewniej niepełna. [138](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n1151/mode/1up) |
 | 1858 | 132 | Majątek i wieś, rok wydania książki. Liczba podejrzanie niska, może niepełna. [95](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
-| przed 1867 | 250 | Wieś i majątek. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210) |
+| 1864 | 250 | Wieś i majątek. Druk z 1868 roku, liczby ze spisu z 3 grudnia 1864 roku. [11](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=210) |
 | 1867 | 237 | 79 we wsi i 158 w dobrach. [329](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 271 | 17 domów. 83 we wsi i 188 w dobrach. [329](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 254 | 80 w gminie i 174 w dobrach. [14](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
