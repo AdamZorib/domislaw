@@ -173,7 +173,9 @@ W indeksie Reubena Drefsa do pruskiego katastru z lat 1772–1773 wieś kryje si
 
 Oba zestawy mają po 25 wierszy. Powtarzają się osoby o identycznym zapisie, a niektóre podobne nazwiska mogą oznaczać różnych ludzi. Zestawiliśmy wybrane odczyty do porównania. Ich tożsamość można potwierdzić dopiero w rękopisach i metrykach. [7](https://www.odessa3.org/collections/land/wprussia/) [8](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt) [9](https://www.odessa3.org/collections/land/wprussia/link/kk-c.txt) [10](https://www.odessa3.org/collections/land/wprussia/link/kk-s2.txt)
 
-Wszystkich mieszkańców, a nie tylko głowy rodzin, policzył z odpisów katastru Georg Dabinnus. W Domisławiu było ich 136, na 26 włókach. Właściciel, starosta hrabia Unruh, mieszkał w Warszawie. [237](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138)
+Wszystkich mieszkańców, a nie tylko głowy rodzin, policzył z odpisów katastru Georg Dabinnus. W Domisławiu było ich 136, na 26 włókach. Właściciel, starosta hrabia Unruh, mieszkał w Warszawie. [237](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138)
+
+Co jeszcze zapisano w katastrze, podaje atlas Łukasza Sikorry. W marcu 1773 roku mieszkało tu dwunastu gospodarzy i dwóch czynszowników. Trzynasty gospodarz siedział na ziemi księdza. Oprócz niego wszyscy byli luteranami. [6](https://poewangelicku.pl/przewodnik/dziedzictwo/de/domysl-cmentarz.html)
 
 ### Karczma, kuźnia i pięćdziesiąt owiec
 
