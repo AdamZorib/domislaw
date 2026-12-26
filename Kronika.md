@@ -907,7 +907,9 @@ W 1988 roku wśród kandydujących do rady wymieniono Grażynę Jastrzębowską,
 
 W lipcu 1967 roku szykowano w Domisławiu punkt skupu zboża. Magazyn w Czarnem mieścił 250 ton, a z samych umów z rolnikami spodziewano się około 500. Gminna Spółdzielnia wynajęła więc garaże Kółka Rolniczego. Reporter zauważył, że stoją w szczerym polu, a droga do nich jest trudna nawet dla wozu konnego. [272](https://bibliotekacyfrowa.eu/Content/66687/PDF/72699.pdf#page=3)
 
-Na 1969 rok zaplanowano w Domisławiu sklep z nawozami. Pomieszczenie dawało kółko rolnicze, a sprzedawać miała Gminna Spółdzielnia. [296](https://bibliotekacyfrowa.eu/Content/69672/PDF/74700-0001.pdf#page=9)
+W lutym 1968 roku PGR w Domisławiu ogłosił, że sprzeda konie rolnikom. Na sobotę 10 lutego, na dziesiątą rano, wyznaczono sprzedaż czterech koni roboczych i pięciu źrebaków starszych niż rok. Kto chciał kupić, musiał przynieść zaświadczenie z gromadzkiej rady. Miało z niego wynikać, że ma ziemię i potrzebuje konia do własnego gospodarstwa. [377](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68160)
+
+Na 1969 rok zaplanowano w Domisławiu sklep z nawozami. Pomieszczenie dawało kółko rolnicze, a sprzedawać miała Gminna Spółdzielnia. [296](https://bibliotekacyfrowa.eu/Content/69672/PDF/74700-0001.pdf#page=9)
 
 W kwietniu 1969 roku gazeta wydrukowała list młodego rolnika z Domisławia. Gospodarzył na 12 hektarach. Krowy i koń mu padły, dach obory był w bardzo złym stanie, a na nawozy i zwierzęta musiał wziąć pożyczkę. Prosił, żeby gromadzka rada w Sierpowie pomogła mu z podatkiem. Powiat odmówił. Przypomniał, że rok wcześniej umorzył mu 2725 złotych i dał ulgę po gradobiciu. Zgodził się tylko przesunąć termin pierwszej raty. Autor artykułu pytał, czy to wystarczy. [297](https://bibliotekacyfrowa.eu/Content/69760/PDF/74742.pdf#page=5)
 
@@ -936,6 +938,16 @@ Jesienią 1970 roku szkolne koło Ligi Ochrony Przyrody z Domisławia nagrodzono
 W 1971 roku kierowca Edward Lończyk z Domisławia wygrał radio tranzystorowe. Rozlosowano je wśród kierowców, którzy po drodze podwozili dzieci. W całym konkursie przewieziono ich 45 tysięcy. [302](https://bibliotekacyfrowa.eu/Content/71385/PDF/77438.pdf#page=2)
 
 W czerwcu 1985 roku szkolna kasa oszczędności z Domisławia wygrała w województwie wśród 39 małych szkół. Drugie było Sierpowo. Obie szkoły miały reprezentować Słupskie w konkursie krajowym. [305](https://bibliotekacyfrowa.eu/Content/3427/Image001.pdf#page=8)
+
+### Kartka bez pieczątki
+
+W październiku 1986 roku gazeta wydrukowała list inwalidy wojennego z Domisławia. W Szczecinku poszedł do sklepu mięsnego. Miał prawo kupować bez kolejki, ale sprzedawczyni odmówiła. Mięso było wtedy na kartki, a na jego kartce brakowało pieczątki tamtejszego urzędu. [378](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3461)
+
+W listopadzie gazeta wydrukowała odpowiedzi urzędów. Prawa do zakupów bez kolejki nikt nie podważał. Kartki na mięso realizowano jednak tam, gdzie ktoś mieszkał albo pracował. Przyjezdny musiał najpierw pójść po pieczątkę. Władze Szczecinka wprowadziły ten wymóg w 1984 roku. Tłumaczyły, że mieszkańcy i radni protestowali, bo niektórzy nadużywali prawa do zakupów bez kolejki. Redakcja zauważyła, że pieczątka trochę to prawo ogranicza. Żartowała też, że może kiedyś kłopotem będzie nadmiar mięsa. [378](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3461)
+
+### Sekretarka za ladą
+
+Sklep spożywczy w Domisławiu należał do gminnej spółdzielni z Czarnego. W grudniu 1987 roku „Głos Pomorza” wydrukował o niej pochwalny artykuł. Według gazety, gdy brakowało sprzedawczyni, nie wieszano kartki, że zamknięte. Szukano zastępstwa w biurze. Tak za ladą w Domisławiu stanęła sekretarka prezesa spółdzielni. „Z początku byłyśmy zaskoczone”, przyznała. „Zresztą, żadna praca nie hańbi”. [379](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3838)
 
 ### Kto budował kaplicę
 
@@ -1369,6 +1381,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **19 X 1967** — „Głos Słupski” opisuje pożar stodoły PGR i straty 900 tysięcy złotych. [62](https://bibliotekacyfrowa.eu/Content/66946/PDF/72777.pdf#page=3)
 
+**10 II 1968** — Na ten dzień PGR zapowiada sprzedaż koni rolnikom. [377](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68160)
+
 **17 IV 1969** — Gazeta drukuje list młodego rolnika z Domisławia, który prosi o ulgę w podatku. [297](https://bibliotekacyfrowa.eu/Content/69760/PDF/74742.pdf#page=5)
 
 **V 1969** — PGR szuka do obory pracownika z rodziną. [375](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69839)
@@ -1391,7 +1405,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1986** — Szkoła w Domisławiu prowadzi cztery klasy. [63](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8)
 
+**2 X 1986** — Gazeta drukuje list inwalidy wojennego z Domisławia, któremu nie sprzedano mięsa. [378](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3461)
+
 **25 VI 1987** — Prasa opisuje pomoc mieszkańców przy rozbudowie szkoły w Krzemieniewie. [67](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
+
+**XII 1987** — Gazeta pisze, że w sklepie w Domisławiu sprzedawała w zastępstwie sekretarka prezesa spółdzielni. [379](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3838)
 
 **27 V 1988** — Nauczycielka Grażyna Jastrzębowska na liście kandydatów. [39](https://bibliotekacyfrowa.eu/Content/4628/Image001.pdf#page=10)
 
@@ -2833,6 +2851,15 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 376. [„Głos Pomorza”, W tej bibliotece każdy znajdzie coś interesującego](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8) · PL  
    6 II 1986, s. 8. Biblioteka w Czarnem i jej wypożyczalnie we wsiach, także w Domisławiu. — Odczyt ze skanu · XII 2026
+
+377. [„Głos Słupski”, ogłoszenie PGR Domisław](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68160) · PL  
+   2 II 1968, nr 29, s. 4. Sprzedaż koni rolnikom, wyznaczona na 10 lutego. — Tekst rozpoznany maszynowo · XII 2026
+
+378. [„Głos Pomorza”, „Bez pieczątki ani rusz...”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3461) · PL  
+   13 XI 1986, nr 265, s. 5. Odpowiedzi urzędów na list inwalidy wojennego z Domisławia, wydrukowany 2 października. — Tekst rozpoznany maszynowo · XII 2026
+
+379. [„Głos Pomorza”, reportaż o gminnej spółdzielni w Czarnem](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3838) · PL  
+   12–13 XII 1987, nr 291, s. 6. Między innymi o zastępstwach w sklepach. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
