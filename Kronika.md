@@ -497,7 +497,7 @@ Bernsten sam zajmował się polityką. 11 lutego 1893 roku przemawiał w Bydgosz
 
 Dziesięć lat później na zebraniu w tym samym mieście grożono mu, bo był Żydem. Przed wyborami w czerwcu 1903 roku przemawiał tam antysemita Böckler. Bernsten zapytał, co właściwie ma się stać i czy chcą robić tak jak w Kiszyniowie. Kilka tygodni wcześniej doszło tam do pogromu. Z sali odpowiedziano: „Tak jest, my też to zrobimy!”. Padły groźby, że tym razem nie wróci zdrowy do Domisławia. Böckler wygrał wybory w okręgu. Opisał to list do berlińskiej gazety, przedrukowany przez stowarzyszenie do walki z antysemityzmem. [220](https://www.digitale-sammlungen.de/de/view/bsb00000907?page=235)
 
-Antysemici opisali te wybory po swojemu. Ich pismo twierdziło, że to Bernsten wystawił liberalnego kandydata Wagnera, żeby odebrać mandat posłowi Hilgendorfowi. Powodem miała być uraza. Gdy Bernsten starał się o miejsce w sejmiku powiatowym, Hilgendorf miał mu odpowiedzieć, że nie poprze Żyda, dopóki zna choć jednego odpowiedniego chrześcijanina. To relacja wrogiego mu pisma, więc trzeba ją czytać ostrożnie. [236](https://archive.org/details/bub_gb_iDwZAAAAYAAJ/page/n358)
+Antysemici opisali te wybory po swojemu. Ich pismo twierdziło, że to Bernsten wystawił liberalnego kandydata Wagnera, żeby odebrać mandat posłowi Hilgendorfowi. Powodem miała być uraza. Gdy Bernsten starał się o miejsce w sejmiku powiatowym, Hilgendorf miał mu odpowiedzieć, że nie poprze Żyda, dopóki zna choć jednego odpowiedniego chrześcijanina. To relacja wrogiego mu pisma, więc trzeba ją czytać ostrożnie. [236](https://archive.org/details/bub_gb_iDwZAAAAYAAJ/page/n358) W pierwszej turze Hilgendorf dostał 3225 głosów, a Wagner 2550. Obaj odpadli. [371](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_145_164332/page/n1)
 
 Wiosną 1898 roku Bernsten zażądał, żeby piekarnie, cukiernie i gospody wywieszały informację, czy używają margaryny, czy czystego masła. Piekarz z Grudziądza odpowiedział mu w gazecie. Skoro tak, niech właściciel Domisławia ustawi przy polach tablice z informacją, czym je nawozi. Klienci rzeźników też chętnie by się dowiedzieli, czym karmi świnie. [93](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85529166/page/n2/mode/1up)
 
@@ -521,7 +521,7 @@ Dziewięć lat później, 13 września 1911 roku złożono we Włoszech wniosek 
 
 ### Rachmistrz, oszust i karbowy
 
-Wiosną 1901 roku Bernsten stracił pieniądze przez człowieka, któremu ufał bez zastrzeżeń. Dał rachmistrzowi Grohemu 1500 marek w banknotach do wysłania władzom w Kwidzynie. Grohe zaniósł list na dworzec i zniknął. Bernsten zapytał telegraficznie, czy przesyłka dotarła. Dotarła. Pod wieczór przyszła druga depesza. W kopercie były tylko skrawki papieru. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520490/page/n1/mode/1up)
+Wiosną 1901 roku Bernsten stracił pieniądze przez człowieka, któremu ufał bez zastrzeżeń. Dał rachmistrzowi Grohemu 1500 marek w banknotach do wysłania władzom w Kwidzynie. Grohe zaniósł list na dworzec i zniknął. Bernsten zapytał telegraficznie, czy przesyłka dotarła. Dotarła. Pod wieczór przyszła druga depesza. W kopercie były tylko skrawki papieru. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520490/page/n1/mode/1up) Szukano go listem gończym. [369](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_097_163669/page/n4) We wrześniu złapano go w Münster w Westfalii. [370](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_223_163815/page/n2) Jaki dostał wyrok, nie wiemy.
 
 5 października 1901 roku na folwarku spłonął murowany dom. Mieszkało w nim osiem rodzin robotników. Uratowały tylko trochę rzeczy, a straciły dobytek wart około 6000 marek. Duże straty miał też majątek. Wiatr był silny i ogień zagrażał całemu podwórzu, ale udało się go ugasić. Skąd się wziął, nie wiedziano. [331](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YV3M7ON4EFSMSPDVDFN7O7XQ6FV46Y7V?issuepage=11)
 
@@ -1258,6 +1258,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **5 III 1901** — W Wilhelmsburgu ukazuje się wiadomość o wypadku balonu przy majątku. [55](https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344894_19010305.pdf#page=4)
 
 **IV 1901** — Rachmistrz majątku ucieka z 1500 markami. [94](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77520490/page/n1/mode/1up)
+
+**IX 1901** — Zbiegły rachmistrz złapany w Münster. [370](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_223_163815/page/n2)
 
 **5 X 1901** — Pożar domu ośmiu rodzin robotników. [331](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YV3M7ON4EFSMSPDVDFN7O7XQ6FV46Y7V?issuepage=11)
 
@@ -2793,6 +2795,15 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 368. [„Dziennik Człuchowski”, doroczne turnieje tenisa stołowego](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82616) · PL  
    5 III 2010, nr 9, s. 14. Wzmianka o zawodniku czwartoligowych Czarnych Domisław. — Tekst rozpoznany maszynowo · XII 2026
+
+369. [„Die Presse”, Toruń, nr 97, 26 IV 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_097_163669/page/n4) · DE  
+   List gończy za rachmistrzem Grohém. — Odczyt ze skanu · XII 2026
+
+370. [„Die Presse”, Toruń, nr 223, 22 IX 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_223_163815/page/n2) · DE  
+   Wiadomość z Chojnic z 20 września: Grohé złapany w Münster. — Odczyt ze skanu · XII 2026
+
+371. [„Die Presse”, Toruń, nr 145, 24 VI 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_145_164332/page/n1) · DE  
+   Urzędowy wynik pierwszej tury wyborów w okręgu Człuchów-Złotów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
