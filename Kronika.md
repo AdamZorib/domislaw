@@ -329,7 +329,7 @@ Książka adresowa wydana w Norymberdze w 1885 roku wciąż podaje jako właś
 
 Dörschlagowie nie byli jedynymi właścicielami ziemi w Domisławiu. W kwietniu 1865 roku do gimnazjum w Szczecinku przyjęto Helmuta Klamrotha. Urodził się 15 marca 1851 roku w Człuchowie, a jego ojciec miał dobra w Domisławiu. Maturę Helmut zdał 4 sierpnia 1870 roku, na przyspieszonym egzaminie wojennym bez części pisemnej. W 1907 roku mieszkał w Bydgoszczy i był radcą podatkowym. [132](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n43/mode/1up)
 
-Obie rodziny są na liście udziałowców przyszłej kolei z przełomu 1869 i 1870 roku. C. Dörschlag zapisał się na tysiąc talarów, a E. Klamroth na dwieście. Czy zapłacili, nie wiemy, bo wielu podpisanych po cichu zwolniono z wpłaty. [207](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
+Obie rodziny są na liście udziałowców przyszłej kolei z przełomu 1869 i 1870 roku. C. Dörschlag zapisał się na tysiąc talarów, a E. Klamroth na dwieście. Czy zapłacili, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [207](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
 ![Helmut Klamroth, syn właściciela z Domisławia](assets/klamroth.webp)
 
@@ -2235,7 +2235,7 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
    Poz. 94, s. 140–141. Zarządzenie wojewody o rokach urzędowych, czyli wyjazdowych dyżurach starostów, w życie od 1 VIII 1948 r. Cierznie: drugi czwartek miesiąca, godz. 10. — Odczyt ze skanu · XII 2026
 
 207. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) · DE  
-   S. 37–57. Poz. 263: E. Klamroth, właściciel dóbr, 200 talarów. Poz. 432: C. Doerschlag, właściciel dóbr rycerskich, 1000 talarów. W druku „Damslaff”. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+   S. 37–57. Poz. 263: E. Klamroth, właściciel dóbr, 200 talarów. Poz. 432: C. Doerschlag, właściciel dóbr rycerskich, 1000 talarów. W druku „Damslaff”. Podpisy zbierano po odezwie z listopada 1869 r., listę oddano ministrowi w kwietniu 1870 r. Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
 
 208. [Danziger Zeitung, nr 18552 z 17 X 1890 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81703904/page/n2/mode/1up) · DE  
    Lista gości hotelowych: „Bernstens a. Domslaff” wśród właścicieli dóbr rycerskich. — Odczyt ze skanu · XII 2026
