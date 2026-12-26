@@ -515,7 +515,7 @@ W grudniu 1895 roku gazeta z Grudziądza ogłosiła, że agentem pocztowym zos
 
 ### Dwaj wynalazcy
 
-W lutym 1902 roku branżowe pismo wymieniło wśród zgłoszeń patentowych zamek zatrzaskowy Friedricha Bergera z Domisławia. Czym Berger zajmował się na co dzień, nie wiemy. [235](https://archive.org/details/metallarbeiter2819unse/page/n133)
+W lutym 1902 roku branżowe pismo wymieniło wśród zgłoszeń patentowych zamek zatrzaskowy Friedricha Bergera z Domisławia. [235](https://archive.org/details/metallarbeiter2819unse/page/n133) W maju gazeta z Torunia podała, że patent przyznano. [372](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_112_163944/page/n4) Czym Berger zajmował się na co dzień, nie wiemy.
 
 Dziewięć lat później, 13 września 1911 roku złożono we Włoszech wniosek o patent Ferdinanda Zillmera z Domisławia. Chodziło o dodatek do siewnika rzędowego, który od razu przykrywał ziarno ziemią. W 1912 roku włoska gazeta urzędowa ogłosiła, że patent przyznano, na jeden rok. Kim był Zillmer i czy urządzenie ktoś produkował, nie wiemy. [241](https://archive.org/details/19120910_214/page/n9)
 
@@ -1262,6 +1262,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1901** — Zbiegły rachmistrz złapany w Münster. [370](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_223_163815/page/n2)
 
 **5 X 1901** — Pożar domu ośmiu rodzin robotników. [331](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YV3M7ON4EFSMSPDVDFN7O7XQ6FV46Y7V?issuepage=11)
+
+**V 1902** — Gazeta podaje, że Friedrich Berger dostał patent na zamek. [372](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_112_163944/page/n4)
 
 **30 VI 1902** — Minister rolnictwa ogląda majątek Bernstena. [332](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LS4VEZ5Q5K6N4CJ6BR4ZVM6O734D2NE4?issuepage=2)
 
@@ -2804,6 +2806,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 371. [„Die Presse”, Toruń, nr 145, 24 VI 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_145_164332/page/n1) · DE  
    Urzędowy wynik pierwszej tury wyborów w okręgu Człuchów-Złotów. — Odczyt ze skanu · XII 2026
+
+372. [„Die Presse”, Toruń, nr 112, 15 V 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_112_163944/page/n4) · DE  
+   Lista patentów z Prus Wschodnich i Zachodnich: „auf ein Fallenschloß für Friedrich Berger in Domslaff (Westpr.) ein Patent ertheilt worden”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
