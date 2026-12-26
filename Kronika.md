@@ -457,7 +457,9 @@ Grabowski pełnił tę funkcję krótko. Już w grudniu tego samego roku zastąp
 
 Świnie z Domisławia ceniono już w 1887 roku. W sierpniu towarzystwo rolnicze z Człuchowa potrzebowało jedenastu knurów na swoje stacje. Jako dobre miejsca zakupu polecono dwa majątki: Domisław i jeden na Pomorzu. [311](https://bibliotekacyfrowa.eu/Content/84189/90159.pdf#page=3) Bernsten przejął więc chlewnię, która miała już dobrą opinię, albo zaczął hodowlę wcześniej, niż wiemy.
 
-W marcu 1893 roku spłonęły tu dwie duże stajnie, a w nich 125 cennych świń i krowa. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.068.10132728/page/n2/mode/1up)
+Jesienią 1890 roku przyjechali tu najpewniej uczniowie zimowej szkoły rolniczej z Człuchowa. Gazeta wydrukowała nazwę majątku jako „Dernslaff”, a właściciela nazwała Bernsteinem. Chodziło najpewniej o Domisław i Maxa Bernstena. Według gazety był to jeden z największych majątków w powiecie. Na stacji czekały na chłopców wozy. Na której, nie podano. [353](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_289_232330/page/n2) Przystanek w Domisławiu otwarto dopiero siedem lat później. [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528781/page/n4/mode/1up) Właściciela nie było, więc oprowadzał ich administrator Klawitter. Pól nie dało się już oglądać, ale gazeta chwaliła piękne bydło i urządzenia gospodarstwa. Goście dostali śniadanie, a po zwiedzaniu obiad. [353](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_289_232330/page/n2)
+
+W marcu 1893 roku spłonęły tu dwie duże stajnie, a w nich 125 cennych świń i krowa. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.068.10132728/page/n2/mode/1up)
 
 Kilka tygodni po pożarze stajni zarząd dóbr poprosił o przesunięcie drogi biegnącej przy podwórzu majątku w stronę Heinrichswalde, dzisiejszego Uniechowa. Miała się odsunąć o około 18 metrów. Wniosek ogłosił 1 maja 1893 roku naczelnik okręgu Retzlaff z sąsiedniego Falkenwalde. Mieszkańcy mieli cztery tygodnie na sprzeciw. Powodu nie podano, nie wiemy też, czy drogę przełożono. [97](https://archive.org/details/pbc.gda.pl.Nr_20_76023/page/n5/mode/1up)
 
@@ -1198,6 +1200,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1889** — Bernsten zdobywa w Chojnicach pierwszą nagrodę za buhaja i trzy medale. [312](https://bibliotekacyfrowa.eu/Content/85060/91977.pdf#page=3)
 
 **1890** — Książka o robotnikach sezonowych: z gminy Domisław cztery osoby wyjeżdżają „na saksy”. [256](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+
+**Jesień 1890** — Uczniowie szkoły rolniczej z Człuchowa oglądają majątek, najpewniej w Domisławiu. [353](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_289_232330/page/n2)
 
 **1 XII 1890** — Spis: 81 osób w gminie i 279 w dobrach. Dwór ma o 105 mieszkańców więcej niż pięć lat wcześniej. [260](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
@@ -2721,6 +2725,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 352. [Berliner Börsen-Zeitung, 8 XII 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/36DFUASUMEGXYK2VXWBI2535273MHBD4?issuepage=4) · DE  
    Narodziny syna Hermanna Meyera z Domslaff. — Tekst rozpoznany maszynowo · XII 2026
+
+353. [„Der Gesellige”, Grudziądz, nr 289, 10 XII 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_289_232330/page/n2) · DE  
+   Wiadomość z Człuchowa z 8 grudnia: uczniowie zimowej szkoły rolniczej oglądają majątek. W gazecie nazwa „Dernslaff”, a właściciel „Bernstein”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
