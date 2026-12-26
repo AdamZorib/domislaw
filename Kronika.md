@@ -22,11 +22,11 @@ Jeśli wieś istniała już w XIII wieku, podlegała najpewniej kasztelanowi ze 
 
 Z 1408 roku pochodzi jeszcze jeden zapis. W księdze wydatków podskarbiego krzyżackiego w Malborku, przy pobycie w Czarnem, wieś nazwano *Thomasloff*. Omówiło go szczecińskie czasopismo z 1901 roku. [71](https://archive.org/details/rcin.org.pl.WA303_9537_C14-1901-7_MGPGA_19509/page/n9/mode/1up)
 
-Sto lat później ktoś w Gnieźnie usłyszał nazwę całkiem po polsku. W spisie dziesięcin arcybiskupa z lat 1510–1511 stoi „Domysław, 8 łanów”. Na Pomorzu płacono po sześć groszy od łanu, więc cała wieś oddawała 48 groszy. [316](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) W 1565 roku uprawianych włók było już 36.
+Sam wpis mówi więcej. W sierpniu 1408 roku wielki mistrz Ulrich von Jungingen przyjechał do dzisiejszego Czarnego na zjazd z księciem słupskim. Thyrman z Domisławia dostał od niego wtedy sześć grzywien. Powodu nie zapisano. Nazwisko pasuje do rycerza, od którego zakon przejął wieś w 1425 roku. Czy to ten sam człowiek, czy jego krewny, nie wiemy. [245](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=515)
 
-Sam wpis mówi więcej. W sierpniu 1408 roku wielki mistrz Ulrich von Jungingen przyjechał do dzisiejszego Czarnego na zjazd z księciem słupskim. Thyrman z Domisławia dostał od niego wtedy sześć grzywien. Powodu nie zapisano. Nazwisko pasuje do rycerza, od którego zakon przejął wieś w 1425 roku. Czy to ten sam człowiek, czy jego krewny, nie wiemy. [245](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=515)
+W 1410 roku Domisław miał stać pusty. Tak napisał geograf Walther Maas, powołując się na historyka Karla Kasiskego. W tamtym roku Zakon walczył z Polską pod Grunwaldem, ale czy wieś zniszczyła wojna, Maas nie mówi. Uważał, że wieś założono potem drugi raz i że w spisach podatkowych wraca dopiero w 1564 roku. Osiemnastu chłopów, zobowiązanych do pracy na folwarku, uprawiało wtedy 36 włók. Włóka to dawna miara ziemi, w tych stronach około siedemnastu hektarów. [238](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=84) [239](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383)
 
-W 1410 roku Domisław miał stać pusty. Tak napisał geograf Walther Maas, powołując się na historyka Karla Kasiskego. W tamtym roku Zakon walczył z Polską pod Grunwaldem, ale czy wieś zniszczyła wojna, Maas nie mówi. Uważał, że wieś założono potem drugi raz i że w spisach podatkowych wraca dopiero w 1564 roku. Osiemnastu chłopów, zobowiązanych do pracy na folwarku, uprawiało wtedy 36 włók. Włóka to dawna miara ziemi, w tych stronach około siedemnastu hektarów. [238](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=84) [239](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383)
+Około 1510 roku w Gnieźnie zapisano nazwę całkiem po polsku. W spisie dziesięcin arcybiskupa z lat 1510–1511 stoi „Domysław, 8 łanów”. Na Pomorzu płacono po sześć groszy od łanu, więc cała wieś oddawała 48 groszy. [316](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109) W 1565 roku uprawianych włók było już 36.
 
 Program gminy podaje, że w XIV wieku Zakon nadał wieś rycerzom Thyrmenowi i Grelemu. Obaj wracają w dokumencie z 1425 roku. Lorencz Grelle i Hannos Tyrmann otrzymali wtedy od Zakonu dobra Paglau, czyli Pawłowo pod Chojnicami, w zamian za Domisław. Friedrich Lorentz wnioskował stąd, że wieś przeszła w bezpośrednie władanie Zakonu i mogła zostać na nowo osadzona jako chłopska. Przywileju lokacyjnego na to nie znał. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft66.22823998/page/n56/mode/1up)
 
@@ -459,6 +459,8 @@ Grabowski pełnił tę funkcję krótko. Już w grudniu tego samego roku zastąp
 
 Świnie z Domisławia ceniono już w 1887 roku. W sierpniu towarzystwo rolnicze z Człuchowa potrzebowało jedenastu knurów na swoje stacje. Jako dobre miejsca zakupu polecono dwa majątki: Domisław i jeden na Pomorzu. [311](https://bibliotekacyfrowa.eu/Content/84189/90159.pdf#page=3) Bernsten przejął więc chlewnię, która miała już dobrą opinię, albo zaczął hodowlę wcześniej, niż wiemy.
 
+We wrześniu 1889 roku dwór szukał przez gazetę dwóch osób do pracy w domu. Pokojówce obiecywał 120 marek, a kucharce, która gotowała dla robotników, 108 marek. Za jaki czas, ogłoszenie nie mówi. Najpewniej była to płaca za cały rok. [373](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85135)
+
 Jesienią 1890 roku przyjechali tu najpewniej uczniowie zimowej szkoły rolniczej z Człuchowa. Gazeta wydrukowała nazwę majątku jako „Dernslaff”, a właściciela nazwała Bernsteinem. Chodziło najpewniej o Domisław i Maxa Bernstena. Według gazety był to jeden z największych majątków w powiecie. Na stacji czekały na chłopców wozy. Na której, nie podano. [353](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_289_232330/page/n2) Przystanek w Domisławiu otwarto dopiero siedem lat później. [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528781/page/n4/mode/1up) Właściciela nie było, więc oprowadzał ich administrator Klawitter. Pól nie dało się już oglądać, ale gazeta chwaliła piękne bydło i urządzenia gospodarstwa. Goście dostali śniadanie, a po zwiedzaniu obiad. [353](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_289_232330/page/n2)
 
 W marcu 1893 roku spłonęły tu dwie duże stajnie, a w nich 125 cennych świń i krowa. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.068.10132728/page/n2/mode/1up)
@@ -775,11 +777,11 @@ Odprawa towarów na stacji miała dwa numery: 30 w sieci Domisławia i 130 w sie
 
 Według autorów historii gminy w październiku 1939 roku do Domisławia Dolnego skierowano 50 polskich jeńców Stalagu II B Hammerstein. Do 1942 roku mieli tu pracować jako jeńcy, potem jako robotnicy przymusowi. W latach 1942–1944 pracowało też 50 jeńców francuskich. W 1943 roku dołączyło 20 jugosłowiańskich. Autorzy wiążą odzyskanie wolności z lutym 1945 roku. [1](https://czarne.pl/solectwo-domislaw.html)
 
-Jeńcy z okolicy spotykali się na stacji w Domisławiu. Francuz Jean Massé pracował w majątku w Sierpowie i odwoził tu plony. 1 listopada 1942 roku napisał do żony o czterdziestu wagonach ziemniaków, po piętnaście ton każdy. Na stacji spotykał innych jeńców. Jednego znał chyba ze swojej wsi. [Jego listy opisuje kronika Sierpowa](https://adamzorib.github.io/sierpowo/#masse). [328](http://stalag2b.free.fr/Masse.html) Zobacz też, [gdzie jeszcze pracowali jeńcy](https://adamzorib.github.io/czarne/jency.html).
+Te grupy pracowały w różnych okresach. Nie sumujemy ich jako obsady jednego dnia. W dostępnych opisach nie ma imiennego wykazu ludzi skierowanych do Domisławia ani podstaw, by przypisać im konkretne stanowiska na kolei. [1](https://czarne.pl/solectwo-domislaw.html)
 
-Dokładny dzień podała po latach gazeta. W lutym 1970 roku „Głos Słupski” wydrukował kalendarz zajęcia miejscowości w 1945 roku. Domisław stoi w nim pod datą 25 lutego, a wieś miała zająć radziecka 19. Armia. Kalendarz ułożono na podstawie dwóch książek o wojnie. Redakcja uprzedziła, że daty w opisach bywają różne. [320](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+Jeńcy z okolicy spotykali się na stacji w Domisławiu. Francuz Jean Massé pracował w majątku w Sierpowie i odwoził tu plony. 1 listopada 1942 roku napisał do żony o czterdziestu wagonach ziemniaków, po piętnaście ton każdy. Na stacji spotykał innych jeńców. Jednego znał chyba ze swojej wsi. [Jego listy opisuje kronika Sierpowa](https://adamzorib.github.io/sierpowo/#masse). [328](http://stalag2b.free.fr/Masse.html) Zobacz też, [gdzie jeszcze pracowali jeńcy](https://adamzorib.github.io/czarne/jency.html).
 
-Te grupy pracowały w różnych okresach. Nie sumujemy ich jako obsady jednego dnia. W dostępnych opisach nie ma imiennego wykazu ludzi skierowanych do Domisławia ani podstaw, by przypisać im konkretne stanowiska na kolei. [1](https://czarne.pl/solectwo-domislaw.html)
+Kiedy do Domisławia doszedł front? W lutym 1970 roku „Głos Słupski” wydrukował kalendarz zajęcia miejscowości w 1945 roku. Domisław stoi w nim pod datą 25 lutego, a wieś miała zająć radziecka 19. Armia. Kalendarz ułożono na podstawie dwóch książek o wojnie. Redakcja uprzedziła, że daty w opisach bywają różne. [320](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 ![Numer 130 w sieci Loosen](assets/telefon.webp)
 
@@ -877,7 +879,9 @@ Wiosną 1961 roku w Domisławiu działała gorzelnia. Znalazła się na liście 
 
 Jesienią 1965 roku dyrekcja PGR podziękowała w gazecie szkole w Domisławiu. Uczniowie i kierownictwo szkoły pomogli skończyć wykopki na czas. [271](https://bibliotekacyfrowa.eu/Content/66033/PDF/72193.pdf#page=4)
 
-W maju 1966 roku PGR szukał brygadzisty polowego. Miał być samotny. W ogłoszeniu zapewniano, że sklep i szkoła są na miejscu. [294](https://bibliotekacyfrowa.eu/Content/66214/PDF/72325-0001.pdf#page=4)
+W kwietniu 1966 roku PGR Domisław dał ogłoszenie, że potrzebuje księgowego-kasjera. Kandydat miał być samotny i mieć trzy lata praktyki. [374](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66157)
+
+W maju 1966 roku PGR szukał brygadzisty polowego. Miał być samotny. W ogłoszeniu zapewniano, że sklep i szkoła są na miejscu. [294](https://bibliotekacyfrowa.eu/Content/66214/PDF/72325-0001.pdf#page=4) Trzy lata później było odwrotnie. W maju 1969 roku do obory szukano pracownika z rodziną. Pracować miały co najmniej dwie osoby. Mieszkanie zapewniano. [375](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69839)
 
 PGR Domisław utrzymywał też drogę do gospodarstwa Sokole III. Tak zapisano w spisie według stanu z końca 1966 roku. Gdzie dokładnie leżało Sokole III, wykaz nie podaje. [158](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_107665341/page/n44/mode/1up)
 
@@ -893,7 +897,9 @@ Domisław był wtedy wsią rolników. Na 947 hektarów ziemi ornej gospodarze up
 
 W żadnej innej wsi gromady Sierpowo rolnicy nie mieli tyle ziemi. Najlepszej, klasy III, było w Domisławiu 105 hektarów, z tego 43 u gospodarzy. Kółko rolnicze miało każde z czterech sołectw gromady. [319](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
-W latach osiemdziesiątych gospodynie z Domisławia śpiewały w Pomorzankach, siedemnastoosobowym chórze z Czarnego. Haftowały spódnice i serdaki, a tekstów uczyły się przy pracy w polu. Na próby chodziły po obrządku. „To dla nas wielki zaszczyt, że ludzie klaszczą”, mówiła w 1985 roku Stefania Kręcigłowa z Domisławia. [306](https://bibliotekacyfrowa.eu/Content/3509/Image001.pdf#page=8)
+Na początku 1986 roku w Domisławiu można było wypożyczać książki. Był tu jeden z siedmiu wiejskich punktów biblioteki z Czarnego. Bibliotekarki co miesiąc szykowały dla każdego 200 książek i same je rozwoziły. Własnego samochodu nie miały. [376](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8)
+
+W latach osiemdziesiątych gospodynie z Domisławia śpiewały w Pomorzankach, siedemnastoosobowym chórze z Czarnego. Haftowały spódnice i serdaki, a tekstów uczyły się przy pracy w polu. Na próby chodziły po obrządku. „To dla nas wielki zaszczyt, że ludzie klaszczą”, mówiła w 1985 roku Stefania Kręcigłowa z Domisławia. [306](https://bibliotekacyfrowa.eu/Content/3509/Image001.pdf#page=8)
 
 W 1988 roku wśród kandydujących do rady wymieniono Grażynę Jastrzębowską, nauczycielkę miejscowej szkoły podstawowej. W wykazie dróg z tego samego roku osobną pozycję zajmuje droga z Domisławia Dolnego do Domisławia. W lipcu 1989 roku drużyna wsi pojechała do Sokola na turniej z udziałem ośmiu wsi. [39](https://bibliotekacyfrowa.eu/Content/4628/Image001.pdf#page=10) [40](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) [41](https://bibliotekacyfrowa.eu/Content/4056/Image00007.pdf#page=7)
 
@@ -907,11 +913,11 @@ W kwietniu 1969 roku gazeta wydrukowała list młodego rolnika z Domisławia. Go
 
 Na 7 października 1969 roku zapowiedziano w Domisławiu przerwę w prądzie, od siódmej do piętnastej. Podłączano nową stację transformatorową. Ogłoszenie osobno wymienia Domisław Wieś i Domisław Dworzec. [298](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4)
 
-W marcu 1985 roku gazeta wymieniła najlepszych rolników gminy za poprzedni rok. Teodor Miły z Domisławia był wśród trzech, którzy odstawili najwięcej mleka. Przy zbożu pochwalono Zbigniewa Gawina i Wiesława Lipińskiego. [321](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3342)
+W styczniu 1973 roku gazeta upomniała firmę ELWOD z Koszalina. Przez dwa miesiące nie odpowiadała na prośby mieszkańców Domisławia, żeby naprawić uszkodzony wodociąg. [303](https://bibliotekacyfrowa.eu/Content/71391/PDF/77485-0001.pdf#page=3)
 
-W styczniu 1973 roku gazeta upomniała firmę ELWOD z Koszalina. Przez dwa miesiące nie odpowiadała na prośby mieszkańców Domisławia, żeby naprawić uszkodzony wodociąg. [303](https://bibliotekacyfrowa.eu/Content/71391/PDF/77485-0001.pdf#page=3)
+W październiku 1973 roku poczta w Domisławiu zaczęła obsługiwać także Sokole. Mieszkańcom Sokola się to nie spodobało. W liście do gazety pisali, że Domisław leży na uboczu, prowadzi do niego polna droga, a na autobus czeka się pod gołym niebem. [304](https://bibliotekacyfrowa.eu/Content/73455/PDF/78926.pdf#page=7)
 
-W październiku 1973 roku poczta w Domisławiu zaczęła obsługiwać także Sokole. Mieszkańcom Sokola się to nie spodobało. W liście do gazety pisali, że Domisław leży na uboczu, prowadzi do niego polna droga, a na autobus czeka się pod gołym niebem. [304](https://bibliotekacyfrowa.eu/Content/73455/PDF/78926.pdf#page=7)
+W marcu 1985 roku gazeta wymieniła najlepszych rolników gminy za poprzedni rok. Teodor Miły z Domisławia był wśród trzech, którzy odstawili najwięcej mleka. Przy zbożu pochwalono Zbigniewa Gawina i Wiesława Lipińskiego. [321](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3342)
 
 W marcu 1989 roku na olimpiadzie młodych rolników w Ustce puchar dla najmłodszego uczestnika dostał Krzysztof Mróz z Domisławia. Miał 23 lata, gospodarzył sam na 13,5 hektara i hodował krowy mleczne. [307](https://bibliotekacyfrowa.eu/Content/3934/Image001.pdf#page=8)
 
@@ -1215,6 +1221,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1889** — Bernsten zdobywa w Chojnicach pierwszą nagrodę za buhaja i trzy medale. [312](https://bibliotekacyfrowa.eu/Content/85060/91977.pdf#page=3)
 
+**IX 1889** — Dwór szuka pokojówki i kucharki. Obiecuje 120 i 108 marek. [373](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85135)
+
 **1890** — Książka o robotnikach sezonowych: z gminy Domisław cztery osoby wyjeżdżają „na saksy”. [256](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 **Jesień 1890** — Uczniowie szkoły rolniczej z Człuchowa oglądają majątek, najpewniej w Domisławiu. [353](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_289_232330/page/n2)
@@ -1311,13 +1319,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1931** — Prasa donosi o wyroku w sprawie zaległych rent osadników. [90](https://archive.org/details/dlibra.bibliotekaelblaska.pl.43.17177580/page/n7/mode/1up)
 
-**1934–1935** — Mapa z oznaczeniem stacji i szkoły. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
-
-**1939–1945** — Jeńcy i praca przymusowa w Domisławiu Dolnym. [1](https://czarne.pl/solectwo-domislaw.html)
+**1934–1935** — Mapa z oznaczeniem stacji i majątku. [32](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2368_(976)_Ruthenberg_1934_IfL.jpg)
 
 **25 IV 1939** — Drzewa na starym cmentarzu nad stawem i lipa przy drodze trafiają na listę pomników przyrody. [255](http://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=169)
 
 **1939** — We wsi działa spółdzielcza kasa oszczędności i pożyczek. [270](https://archive.org/details/PommerschesAdressbuecher)
+
+**1939–1945** — Jeńcy i praca przymusowa w Domisławiu Dolnym. [1](https://czarne.pl/solectwo-domislaw.html)
 
 **1942** — Piętnastu abonentów w miejscowej sieci telefonicznej. [91](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
 
@@ -1363,6 +1371,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **17 IV 1969** — Gazeta drukuje list młodego rolnika z Domisławia, który prosi o ulgę w podatku. [297](https://bibliotekacyfrowa.eu/Content/69760/PDF/74742.pdf#page=5)
 
+**V 1969** — PGR szuka do obory pracownika z rodziną. [375](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69839)
+
 **1970** — 472 mieszkańców. [1](https://czarne.pl/solectwo-domislaw.html)
 
 **lato 1970** — Przyszłe studentki słupskiej uczelni pracują w lesie i urządzają we wsi wieczór poezji. [300](https://bibliotekacyfrowa.eu/Content/70568/PDF/76743.pdf#page=3)
@@ -1376,6 +1386,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1985** — Szkolna kasa oszczędności najlepsza w województwie wśród małych szkół. [305](https://bibliotekacyfrowa.eu/Content/3427/Image001.pdf#page=8)
 
 **VII 1985** — Gospodynie z Domisławia śpiewają w chórze Pomorzanki. [306](https://bibliotekacyfrowa.eu/Content/3509/Image001.pdf#page=8)
+
+**II 1986** — We wsi działa punkt z książkami z biblioteki w Czarnem. [376](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8)
 
 **1986** — Szkoła w Domisławiu prowadzi cztery klasy. [63](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8)
 
@@ -1559,7 +1571,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Max Dörschlag** — Wykaz uczniów szkoły w Tczewie · 1876
 
-**C. Dörschlag** — Właściciel dóbr · 1863–1884
+**C. Dörschlag** — Właściciel dóbr · 1855–1884
 
 **G. Dörschlag** — Ogłoszenie z Domisławia · 1841
 
@@ -1569,7 +1581,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Müller z Berlina** — Nabywca dóbr · 1884
 
-**Max Bernsten** — Właściciel dóbr · 1888–1903
+**Max Bernsten** — Właściciel dóbr · 1888–1905
 
 **Grohe** — Rachmistrz majątku · 1901
 
@@ -1654,7 +1666,7 @@ W sieci telefonicznej Loosen numer 138 należał do nauczyciela Willego Blecka z
 
 Kroniki okolicy
 
-## Od szkoły do stacji
+## Od rozstaju do stacji
 
 Wybierz numer albo nazwę. Bok dużego kwadratu siatki to kilometr w terenie. Numery wskazują okolicę znaków. Nie wyznaczają przebiegu kolejki gospodarczej.
 
@@ -2809,6 +2821,18 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 372. [„Die Presse”, Toruń, nr 112, 15 V 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_112_163944/page/n4) · DE  
    Lista patentów z Prus Wschodnich i Zachodnich: „auf ein Fallenschloß für Friedrich Berger in Domslaff (Westpr.) ein Patent ertheilt worden”. — Odczyt ze skanu · XII 2026
+
+373. [„Konitzer Tageblatt”, Dwór szuka służby](https://bibliotekacyfrowa.eu/dlibra/publication/edition/85135) · DE  
+   26 IX 1889, nr 225, s. 4. Ogłoszenie dworu: pokojówka i kucharka dla ludzi. Drugi druk dzień wcześniej, 25 IX. — Tekst rozpoznany maszynowo · XII 2026
+
+374. [„Głos Słupski”, ogłoszenie PGR Domisław](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66157) · PL  
+   26 IV 1966, nr 99, s. 4. Praca dla księgowego-kasjera. — Odczyt ze skanu · XII 2026
+
+375. [„Głos Słupski”, ogłoszenie PGR Domisław](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69839) · PL  
+   6 V 1969, nr 112, s. 4. Praca dla oborowego z rodziną. — Odczyt ze skanu · XII 2026
+
+376. [„Głos Pomorza”, W tej bibliotece każdy znajdzie coś interesującego](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8) · PL  
+   6 II 1986, s. 8. Biblioteka w Czarnem i jej wypożyczalnie we wsiach, także w Domisławiu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
