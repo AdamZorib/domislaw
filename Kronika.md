@@ -26,9 +26,15 @@ Sam wpis mówi więcej. W sierpniu 1408 roku wielki mistrz Ulrich von Jungingen
 
 W 1410 roku Domisław miał stać pusty. Tak napisał geograf Walther Maas, powołując się na historyka Karla Kasiskego. W tamtym roku Zakon walczył z Polską pod Grunwaldem, ale czy wieś zniszczyła wojna, Maas nie mówi. Uważał, że wieś założono potem drugi raz i że w spisach podatkowych wraca dopiero w 1564 roku. Są jednak wcześniejsze wpisy, z 1499 roku i z lat 1510–1511. Osiemnastu chłopów, zobowiązanych do pracy na folwarku, uprawiało w 1564 roku 36 włók. Włóka to dawna miara ziemi, w tych stronach około siedemnastu hektarów. [238](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=84) [239](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=383)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-173)
+
 Program gminy podaje, że w XIV wieku Zakon nadał wieś rycerzom Thyrmenowi i Grelemu. Obaj wracają w dokumencie z 1425 roku. Lorencz Grelle i Hannos Tyrmann otrzymali wtedy od Zakonu dobra Paglau, czyli Pawłowo pod Chojnicami, w zamian za Domisław. Friedrich Lorentz wnioskował stąd, że wieś przeszła w bezpośrednie władanie Zakonu i mogła zostać na nowo osadzona jako chłopska. Przywileju lokacyjnego na to nie znał. [2](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=35) [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft66.22823998/page/n56/mode/1up)
 
 W pierwszej połowie XV wieku okolicę zniszczyła wojna. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. W 1437 roku komisja zakonna objechała komturię człuchowską. We wsiach zakonu zajęta była niewiele ponad jedna czwarta gospodarstw. Ile w Domisławiu, historyk Karl Kasiske nie podaje. [150](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
+
+Około 1445 roku spisano szkody, które w okręgu człuchowskim zrobili Pomorzanie. Z miejscowości katalog archiwum w Berlinie podaje tylko dwie, Domisław i [Rozwory](https://adamzorib.github.io/rozwory/). Wymienia też pomorskie rody: Glasenappów, Massowów i Boninów. Pismo jest mocno uszkodzone. Co się stało w Domisławiu, z opisu nie wynika. [381](https://www.deutsche-digitale-bibliothek.de/item/ZC6E2TULSBH2VXX27H3XB3ECVDRJI32S)
+
+Z tego samego katalogu znamy jednego mieszkańca. 10 grudnia 1453 roku komtur, krzyżacki zarządca zamku w Człuchowie, pisał do wielkiego mistrza o sporze o cztery łany w [Raciniewie](https://adamzorib.github.io/raciniewo/#losen1453). Wśród wymienionych ludzi jest Heine Schonnberg z Domisławia. [382](https://www.deutsche-digitale-bibliothek.de/item/GDJBUMBY24UQ2MULTCRSS47ZWMEAFUJ6) Jaką miał rolę, [opis listu](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-12592) nie mówi.
 
 Około 1510 roku w Gnieźnie zapisano nazwę całkiem po polsku. W spisie dziesięcin arcybiskupa z lat 1510–1511 stoi „Domysław, 8 łanów”. Na Pomorzu płacono po sześć groszy od łanu, więc cała wieś oddawała 48 groszy. [316](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=109)
 
@@ -453,7 +459,7 @@ We wrześniu 1897 roku klient majątku mógł zamówić materiał siewny. Wśró
 
 W lutym 1900 roku ten sam majątek ogłaszał sprzedaż świń hodowlanych. Teraz do ceny wliczano klatkę. Za dwumiesięcznego knurka żądano 45 marek, za loszkę 35. Za czteromiesięczne odpowiednio 85 i 75. Zwierzęta nadawano już ze stacji Domslaff, bo między jednym ogłoszeniem a drugim otwarto przystanek. [22](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_030_260129/page/n6/mode/1up) [80](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85528781/page/n4/mode/1up)
 
-O dostawie na ten przystanek rozstrzygał nawet najwyższy sąd w Lipsku. W lutym 1899 roku handlarz z Halle przysłał koleją do Domisławia czternaście cielnych krów, po 430 marek, dla mieszkańca pobliskiego Gockowa. Jedna przyjechała chora i w maju padła. Kupujący pozwał handlarza w Chojnicach. Handlarz przegrał spór o to, który sąd jest właściwy. [233](https://www.digitale-sammlungen.de/de/view/bsb12080368?page=628)
+O dostawie na ten przystanek rozstrzygał nawet najwyższy sąd w Lipsku. W lutym 1899 roku handlarz z Halle przysłał koleją do Domisławia czternaście cielnych krów, po 430 marek, dla mieszkańca pobliskiego Gockowa. Według kupującego jedna przyjechała chora i w maju padła. Kupujący pozwał handlarza w Chojnicach. Handlarz przegrał spór o to, który sąd jest właściwy. [233](https://www.digitale-sammlungen.de/de/view/bsb12080368?page=628)
 
 Domisławskie świnie trafiały do całej okolicy. Około 1900 roku powiatowe towarzystwo rolnicze miało dziewiętnaście stacji z knurami i brało je z tutejszej hodowli. [234](https://www.digitale-sammlungen.de/de/view/bsb12059028?page=477) Kupowano je i dalej. W maju 1899 roku szpital psychiatryczny w Kocborowie pod Starogardem zaczął własną hodowlę świń. Knura i pięć młodych loch rasy Yorkshire wziął z Domisławia. [266](https://www.digitale-sammlungen.de/de/view/bsb12048174?page=508)
 
@@ -1101,11 +1107,15 @@ Część VI załącznika. Wydatki planowane, nie rozliczenie wykonanych prac. [5
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
-**ok. 1400** — Zapis Domeslaw. [1](https://czarne.pl/solectwo-domislaw.html)
+**ok. 1400** — Wieś zapisana jako Domeslaw. [1](https://czarne.pl/solectwo-domislaw.html)
 
 **VIII 1408** — Thyrman z Domisławia dostał od wielkiego mistrza sześć grzywien. [245](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=515)
 
-**1425** — Grelle i Tyrmann oddają Domisław Zakonowi w zamian za Paglau. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft66.22823998/page/n56/mode/1up)
+**7 XI 1425** — Grelle i Tyrmann oddają Domisław Zakonowi w zamian za Paglau. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft66.22823998/page/n56/mode/1up)
+
+**ok. 1445** — Domisław w spisie szkód, które zrobili Pomorzanie. [381](https://www.deutsche-digitale-bibliothek.de/item/ZC6E2TULSBH2VXX27H3XB3ECVDRJI32S)
+
+**10 XII 1453** — Heine Schonnberg z Domisławia w liście o sporze o łany w Raciniewie. [382](https://www.deutsche-digitale-bibliothek.de/item/GDJBUMBY24UQ2MULTCRSS47ZWMEAFUJ6)
 
 **13 VI 1478** — Jerzy Tworkowski trzyma Czarne, Mikołaj Kościelecki może je wykupić. [171](http://agadd2.home.net.pl/metrykalia/MK/0014/PL_1_4_1-014_0024.html)
 
@@ -1135,7 +1145,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **3 III 1585** — Dożywocie na starostwie dla Doroty z Rembowa, żony Michała Konarskiego. [168](http://agadd2.home.net.pl/metrykalia/MK/0133/PL_1_4_1-133_0385.html)
 
-**11 III 1591** — Ordynacja Joachima Fabriciusa. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79)
+**11 III 1591** — Ordynacja Joachima Fabriciusa na pastora Nadziejewa i Domisławia. [4](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=79)
 
 **1617** — Kościół w Domisławiu w dekanacie czarneńskim. [152](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
@@ -2810,6 +2820,12 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 380. [„Głos Pomorza”, nr 116 (10242), 20 V 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3402) · PL  
    S. 8: Henryk Ostrowski, „Handel w Czarnem – klienci raczej zadowoleni”. — Tekst rozpoznany maszynowo · XII 2026
 
+381. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 27858](https://www.deutsche-digitale-bibliothek.de/item/ZC6E2TULSBH2VXX27H3XB3ECVDRJI32S) · DE  
+   Pismo o szkodach, które Pomorzanie wyrządzili w okręgu człuchowskim, około 1445 r. Z miejscowości katalog podaje „Domslaw” i „Rosenfelde”. Mocno uszkodzone. — Opis w katalogu archiwum · XII 2026
+
+382. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 12592](https://www.deutsche-digitale-bibliothek.de/item/GDJBUMBY24UQ2MULTCRSS47ZWMEAFUJ6) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 10 XII 1453: spór Pawla von Losen z sędzią ziemskim okręgu tczewskiego o służbę z czterech łanów w „Rautenbergu”. Wśród nazwisk Heine Schonnberg z „Dompslaw”. — Opis w katalogu archiwum · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie trzecie, 21 grudnia 2026 r. Niezależna kronika lokalna. Teksty źródłowe w językach niemieckim i łacińskim omówiono po polsku. Daty gazet to daty publikacji. Pochodzenie reprodukcji podano pod skanami i w bibliografii. Obraz otwierający stronę powstał z pomocą AI. Stacja, pociąg, postacie i krajobraz są wyobrażone. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie trzecie, 21 grudnia 2026 r. Niezależna kronika lokalna. Teksty źródłowe w językach niemieckim i łacińskim omówiono po polsku. Daty gazet to daty publikacji. Pochodzenie reprodukcji podano pod skanami i w bibliografii. Obraz otwierający stronę powstał z pomocą AI. Stacja, pociąg, postacie i krajobraz są wyobrażone. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Domisławia, w: Ziemia Czarne, https://adamzorib.github.io/domislaw/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
