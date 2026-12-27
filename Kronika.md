@@ -953,6 +953,8 @@ Ze szkoły w Domisławiu wyszła między innymi Lidia Gierszewska, później dyr
 
 ### Kartka bez pieczątki
 
+W maju 1985 roku gazeta opisała sklepy w Czarnem. W domu towarowym reporter spotkał mieszkankę Domisławia. Butów było dużo, ale nie mogła znaleźć swojego małego rozmiaru. [380](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3402)
+
 W październiku 1986 roku gazeta wydrukowała list inwalidy wojennego z Domisławia. W Szczecinku poszedł do sklepu mięsnego. Miał prawo kupować bez kolejki, ale sprzedawczyni odmówiła. Mięso było wtedy na kartki, a na jego kartce brakowało pieczątki tamtejszego urzędu. [378](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3461)
 
 W listopadzie gazeta wydrukowała odpowiedzi urzędów. Prawa do zakupów bez kolejki nikt nie podważał. Kartki na mięso realizowano jednak tam, gdzie ktoś mieszkał albo pracował. Przyjezdny musiał najpierw pójść po pieczątkę. Władze Szczecinka wprowadziły ten wymóg w 1984 roku. Tłumaczyły, że mieszkańcy i radni protestowali, bo niektórzy nadużywali prawa do zakupów bez kolejki. Redakcja zauważyła, że pieczątka trochę to prawo ogranicza. Żartowała też, że może kiedyś kłopotem będzie nadmiar mięsa. [378](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3461)
@@ -2804,6 +2806,9 @@ Przy każdej pozycji podajemy, co udało się sprawdzić. W katalogach archiwaln
 
 379. [„Głos Pomorza”, reportaż o gminnej spółdzielni w Czarnem](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3838) · PL  
    12–13 XII 1987, nr 291, s. 6. Między innymi o zastępstwach w sklepach. — Tekst rozpoznany maszynowo · XII 2026
+
+380. [„Głos Pomorza”, nr 116 (10242), 20 V 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3402) · PL  
+   S. 8: Henryk Ostrowski, „Handel w Czarnem – klienci raczej zadowoleni”. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
